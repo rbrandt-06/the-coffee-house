@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-12-01 19:49-19:55 (local time)",
+  "tool": "Chrome DevTools MCP, isolated browser context 'signed_out_check' (no cookies, not signed in to Streamlit or GitHub)",
+  "public_url": "https://the-coffee-houseapp.streamlit.app/",
+  "app_frame_url": "https://the-coffee-houseapp.streamlit.app/~/+/",
+  "deployed_from": "github.com/rbrandt-06/the-coffee-house, branch main, commit 3138cd7, entrypoint app/app.py",
+  "cloud_database_modified": false,
+  "official_runs_repeated": false,
+  "checks": {
+    "accessible without signing in (isolated context, no cookies)": true,
+    "no sign-in prompt or password field on the page": true,
+    "served over HTTPS": true,
+    "dashboard loads, no error banner": true,
+    "footer: 'Data source: Cloud MySQL (encrypted connection)'": true,
+    "latest approved sales batch: new_sales_02.csv": true,
+    "inventory as of: Mon 30 Nov 2026": true,
+    "inventory table: 'Showing 20 of 20 ingredients' and 20 rows in the grid": true,
+    "recommended orders: 12 rows, metric 'Ingredients to order now' = 12": true,
+    "estimated ordering cost: $1,677.60 (metric, table caption, and sum of the 12 row costs)": true,
+    "projected waste cost (7 days): $0.00, 'No waste is projected for the next 7 days.'": true,
+    "projected stockouts 12, actual stockouts 10 (match Run 2)": true,
+    "app console (loaded directly at /~/+/): 0 errors, 0 warnings": true,
+    "credential scan of page text and HTML (295,343 bytes, both frames): host/user/password/database values found": 0,
+    "server IP, connection string, password= pattern, Windows user name, account email, traceback in page": false
+  },
+  "displayed_figures": {
+    "Ingredients to order now": "12",
+    "Estimated ordering cost": "$1,677.60",
+    "Projected stockouts (next 7 days)": "12",
+    "Stockouts so far (actual)": "10",
+    "Projected waste cost (7 days)": "$0.00",
+    "Latest approved sales batch": "new_sales_02.csv",
+    "Last successful update": "01 Dec 2026, 08:58"
+  },
+  "recommended_order_costs": {
+    "Espresso Beans": 700.00, "Whole Milk": 288.20, "Oat Milk": 111.00, "Heavy Cream": 15.00,
+    "Matcha Powder": 60.00, "Butter": 66.00, "Eggs": 27.00, "Blueberries": 60.00,
+    "Croissant Dough": 132.00, "Bagels": 32.40, "Cream Cheese": 66.00, "Chai Concentrate": 120.00,
+    "sum": 1677.60
+  },
+  "console_notes": [
+    "App frame: one Chrome 'issue' (not an error): 'No label associated with a form field' (count 8), the known Streamlit data-grid notice also seen locally.",
+    "Streamlit Cloud hosting wrapper (outer page, not the app): failed-resource errors for GET /api/v2/user/details (404, no signed-in viewer) and POST /api/v1/app/event/open (403, analytics for anonymous viewers), plus browser warnings about unrecognized iframe permission-policy features. These come from Streamlit's platform page, not from app/app.py, and do not affect the dashboard."
+  ],
+  "visibility_note": "The app is public: anyone with the URL can view it without signing in. The page is read-only and shows only synthetic data. The Streamlit Cloud toolbar shows 'Fork' and a GitHub link to the public repository.",
+  "screenshots": [
+    "2026-12-01_deployed_public_url_signed_out.png",
+    "2026-12-01_deployed_dashboard_top.png",
+    "2026-12-01_deployed_dashboard_inventory.png",
+    "2026-12-01_deployed_dashboard_footer.png"
+  ]
+}

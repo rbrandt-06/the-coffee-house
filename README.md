@@ -2,6 +2,8 @@
 
 Final project for AI for Business.
 
+**Live dashboard:** https://the-coffee-houseapp.streamlit.app/ (public, read-only, synthetic data, served from Cloud MySQL over an encrypted connection)
+
 ## Problem
 
 A small café manager deals with ingredient shortages, overordering, food waste, and time-consuming manual inventory tracking.
@@ -44,8 +46,8 @@ data/raw  →  checks  →  data/cleaned  →  SQLite (output/)  →  analysis  
 - [x] Cloud MySQL (Phase 2): migrated and verified on 2026-12-01 (14 tables, 22,616 rows, Run 2 results). Evidence is in `work/cloud/`. 89 tests pass.
 - [x] GitHub / Streamlit Community Cloud readiness check (2026-12-01): local Git repository initialized (nothing committed or pushed); exclusions and credential scan verified; requirements pinned
 - [x] Gated cloud publication step `publish-cloud` (step 11 of `/run-pipeline`), tested in sandboxes plus a read-only dry run against the live cloud; personal paths redacted from files intended for GitHub. 103 tests pass (2026-12-01).
-- [ ] GitHub upload (needs approval)
-- [ ] Streamlit Community Cloud deployment (needs approval)
+- [x] GitHub upload (approved by the user, 2026-12-01): https://github.com/rbrandt-06/the-coffee-house. 195 files, verified byte for byte against the local commit, with no sensitive files
+- [x] Streamlit Community Cloud deployment (2026-12-01): https://the-coffee-houseapp.streamlit.app/. Verified in Chrome without signing in: Run 2 figures, an encrypted Cloud MySQL connection, and 0 app console errors (`work/cloud/`)
 
 ## Run locally
 
@@ -282,7 +284,7 @@ Credentials live only in `.env` (for scripts) and `.streamlit/secrets.toml` (for
 
 Verified live in Chrome on 2026-12-01: the footer shows Cloud MySQL (encrypted connection) and all Run 2 figures match MySQL (see `work/cloud/`). The connection is refused if it is not TLS-encrypted. Error messages show only the error type, never connection details.
 
-Not done yet (each needs approval): GitHub upload and Streamlit Community Cloud deployment.
+Deployed on 2026-12-01 at **https://the-coffee-houseapp.streamlit.app/** (see "Deploying to Streamlit Community Cloud" below).
 
 ### Updating the cloud database after a new approved run: `publish-cloud` (step 11)
 
@@ -360,6 +362,19 @@ git check-ignore -v .env .streamlit/secrets.toml output/coffee_house.db
    On the first push Git for Windows opens a browser window to sign in to GitHub. Never paste a token into a file.
 
 ## Deploying to Streamlit Community Cloud
+
+**Live app:** https://the-coffee-houseapp.streamlit.app/, deployed from `rbrandt-06/the-coffee-house`, branch `main`, entrypoint `app/app.py`.
+
+It was verified on 2026-12-01 with Chrome DevTools MCP, in a browser that was not signed in:
+
+- The app is publicly accessible over HTTPS.
+- The footer shows "Cloud MySQL (encrypted connection)".
+- The figures match Run 2: `new_sales_02.csv`, 20 of 20 ingredients, 12 orders, $1,677.60, $0.00 projected waste.
+- The app console has 0 errors, and no credential text appears on the page.
+
+Evidence and screenshots: `work/cloud/2026-12-01_195318_deployed_dashboard_check.json`. Anyone with the link can view the dashboard. It is read-only and shows synthetic data only.
+
+To redeploy or set up from scratch:
 
 1. Sign in at https://share.streamlit.io with GitHub and choose **Create app → Deploy a public app from GitHub**.
 2. Repository `<your-user>/<repo>`, branch `main`, main file path **`app/app.py`**.

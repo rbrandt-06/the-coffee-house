@@ -20,13 +20,14 @@ It then recommends **what** ingredients to order, **when** to order them, and **
 | Phase | Database | Dashboard | Status |
 |---|---|---|---|
 | 1. Local build | SQLite at `output/coffee_house.db` | `streamlit run app/app.py` on localhost | Complete (local copy kept as backup) |
-| 2. Cloud | The user's **assigned** MySQL database on the instructor's server | Streamlit Community Cloud | **Current (started 2026-12-01).** Database migration approved by the user. Deployment and GitHub upload **not yet approved**. |
+| 2. Cloud | The user's **assigned** MySQL database on the instructor's server | Streamlit Community Cloud | **Current (started 2026-12-01).** Database migration approved by the user. GitHub upload and Streamlit deployment completed with the user's approval on 2026-12-01 and verified (`work/cloud/`). Each further push, redeployment or cloud write **still needs its own approval**. |
 
 Phase 2 rules:
 
 - Connect only to the assigned database named in `.env` / `.streamlit/secrets.toml`. Never touch other databases, and never create, alter, drop or write to tables other than this project's 14 tables.
 - Credentials are loaded by scripts and are never read into the conversation, printed, logged or committed. The user changes the password personally.
-- Pushing to a remote repository and deploying the dashboard still require the user's explicit "yes".
+- Repository: https://github.com/rbrandt-06/the-coffee-house (public). Live dashboard: https://the-coffee-houseapp.streamlit.app/ (public, read-only). Both were set up with the user's approval on 2026-12-01.
+- Every push to a remote repository, and every change to the deployment, its settings or its secrets, still requires the user's explicit "yes" in the current conversation. Approval for one push does not cover the next. Streamlit Community Cloud redeploys from `main`, so a push to `main` also changes the live app.
 
 ## 3. Folder rules
 

@@ -15,6 +15,11 @@ The local SQLite database `output/coffee_house.db` was migrated to the user's **
 | `2026-12-01_100917_dryrun_2026-12-01_085538_new_sales_02.json` | **Read-only `publish-cloud --dry-run` of Run 2 against the live cloud.** Gates G1, G2 and G4 passed. The stale-overwrite guard verdict was `identical` (cloud and local ledgers both `new_sales_01`, `new_sales_02`), so there was nothing to publish. A cloud backup was taken and matches the cloud (22,616 rows, per-table SHA-256). Nothing was written to the cloud, and the Run 2 log is byte-identical. |
 | `backups/2026-12-01_100917_…_cloud_before.db` | That backup of the cloud's 14 tables. Git-ignored (`*.db`). |
 | `2026-12-01_100953_verify.json` | Read-only re-verification after the publish-step work and tests: the cloud is still identical to local (14/14 tables, cell check passed, Run 2 confirmed). |
+| `2026-12-01_195318_deployed_dashboard_check.json` | **Deployed app verified in Chrome (Chrome DevTools MCP)** at https://the-coffee-houseapp.streamlit.app/, in an isolated browser context with no sign-in. The page is public and served over HTTPS. The footer shows "Cloud MySQL (encrypted connection)". Batch `new_sales_02.csv`, 20 of 20 ingredients, 12 orders totalling $1,677.60 (row costs add up), and $0.00 projected waste. The app console has 0 errors. A credential scan of the page text and HTML found 0 values. The only console errors come from Streamlit Cloud's hosting wrapper: 404/403 on its own user and analytics endpoints for an anonymous viewer. |
+| `2026-12-01_deployed_public_url_signed_out.png` | Screenshot: the public URL, signed out, header and metrics. |
+| `2026-12-01_deployed_dashboard_top.png` | Screenshot: the app frame, header, metrics and recommended orders. |
+| `2026-12-01_deployed_dashboard_inventory.png` | Screenshot: the Inventory Status table. |
+| `2026-12-01_deployed_dashboard_footer.png` | Screenshot: the deployed footer, "Data source: Cloud MySQL (encrypted connection)". |
 
 The first browser attempt (09:42) was refused with MySQL error 1045 (access denied) because `secrets.toml` did not yet match `.env`. The connection test using `.env` succeeded at that point. After the user corrected the file, the reload connected. The dashboard now shows only the numeric MySQL error code and a fixed hint, never the driver message.
 
