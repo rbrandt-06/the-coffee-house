@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-11-30T20:41:12",
+  "snapshot_date": "2026-11-16",
+  "as_of_date": "2026-11-30",
+  "approved_batches": [
+    "new_sales_01.csv",
+    "new_sales_02.csv"
+  ],
+  "demand_window": [
+    "2026-11-02",
+    "2026-11-29"
+  ],
+  "forecast_horizon": [
+    "2026-11-30",
+    "2026-12-06"
+  ],
+  "status_counts": {
+    "Order Now": 12,
+    "Overstocked": 4,
+    "Monitor": 2,
+    "Sufficient Stock": 2
+  },
+  "shortage_risk_counts": {
+    "High": 12,
+    "No risk": 8
+  },
+  "expiration_risk_counts": {
+    "No risk": 19,
+    "Watch": 1
+  },
+  "order_count": 12,
+  "total_order_cost": 1677.6,
+  "projected_waste_cost_7d": 0.0,
+  "actual_waste_cost_since_snapshot": 215.71,
+  "ingredients_with_actual_unmet_demand": [
+    "ING01",
+    "ING02",
+    "ING03",
+    "ING04",
+    "ING10",
+    "ING14",
+    "ING16",
+    "ING17",
+    "ING18",
+    "ING19"
+  ],
+  "assumptions": {
+    "demand_window_days": 28,
+    "forecast_days": 7,
+    "review_period_days": 7,
+    "overstock_days": 60,
+    "inventory_consumption": "FEFO; lots usable through expiration_date; expired stock never used",
+    "deliveries": "none assumed",
+    "unmet_demand": "recorded separately; physical stock never negative"
+  }
+}

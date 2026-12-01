@@ -1,0 +1,193 @@
+{
+  "ok": true,
+  "target": {
+    "assigned_database": true,
+    "tls": true,
+    "server_version": "8.4.11"
+  },
+  "project_tables_in_mysql": 14,
+  "tables": [
+    {
+      "table": "approved_batches",
+      "sqlite_rows": 2,
+      "mysql_rows": 2,
+      "rows_match": true,
+      "content_sha256_match": true
+    },
+    {
+      "table": "ingredients",
+      "sqlite_rows": 20,
+      "mysql_rows": 20,
+      "rows_match": true,
+      "content_sha256_match": true
+    },
+    {
+      "table": "menu_items",
+      "sqlite_rows": 15,
+      "mysql_rows": 15,
+      "rows_match": true,
+      "content_sha256_match": true
+    },
+    {
+      "table": "pipeline_status",
+      "sqlite_rows": 9,
+      "mysql_rows": 9,
+      "rows_match": true,
+      "content_sha256_match": true
+    },
+    {
+      "table": "suppliers",
+      "sqlite_rows": 5,
+      "mysql_rows": 5,
+      "rows_match": true,
+      "content_sha256_match": true
+    },
+    {
+      "table": "forecast_daily",
+      "sqlite_rows": 140,
+      "mysql_rows": 140,
+      "rows_match": true,
+      "content_sha256_match": true
+    },
+    {
+      "table": "ingredient_status",
+      "sqlite_rows": 20,
+      "mysql_rows": 20,
+      "rows_match": true,
+      "content_sha256_match": true
+    },
+    {
+      "table": "inventory_batches",
+      "sqlite_rows": 26,
+      "mysql_rows": 26,
+      "rows_match": true,
+      "content_sha256_match": true
+    },
+    {
+      "table": "order_recommendations",
+      "sqlite_rows": 12,
+      "mysql_rows": 12,
+      "rows_match": true,
+      "content_sha256_match": true
+    },
+    {
+      "table": "recipes",
+      "sqlite_rows": 37,
+      "mysql_rows": 37,
+      "rows_match": true,
+      "content_sha256_match": true
+    },
+    {
+      "table": "sales",
+      "sqlite_rows": 22173,
+      "mysql_rows": 22173,
+      "rows_match": true,
+      "content_sha256_match": true
+    },
+    {
+      "table": "stockouts",
+      "sqlite_rows": 127,
+      "mysql_rows": 127,
+      "rows_match": true,
+      "content_sha256_match": true
+    },
+    {
+      "table": "supplier_ingredients",
+      "sqlite_rows": 20,
+      "mysql_rows": 20,
+      "rows_match": true,
+      "content_sha256_match": true
+    },
+    {
+      "table": "expiring_inventory",
+      "sqlite_rows": 10,
+      "mysql_rows": 10,
+      "rows_match": true,
+      "content_sha256_match": true
+    }
+  ],
+  "foreign_key_constraints": 14,
+  "cell_check_vs_source_files": {
+    "ok": true,
+    "cells_compared": 159362,
+    "mismatches": 0,
+    "checks": [
+      {
+        "check": "no duplicate transaction_id in sales",
+        "expected": 22173,
+        "actual": 22173,
+        "ok": true
+      },
+      {
+        "check": "total quantity sold (sales)",
+        "expected": 27336,
+        "actual": "27336",
+        "ok": true
+      },
+      {
+        "check": "inventory-eligible sales rows (approved batches only)",
+        "expected": 3007,
+        "actual": 3007,
+        "ok": true
+      },
+      {
+        "check": "total order cost = analysis_summary",
+        "expected": 1677.6,
+        "actual": 1677.6,
+        "ok": true
+      },
+      {
+        "check": "status counts = analysis_summary",
+        "expected": {
+          "Monitor": 2,
+          "Order Now": 12,
+          "Overstocked": 4,
+          "Sufficient Stock": 2
+        },
+        "actual": {
+          "Monitor": 2,
+          "Order Now": 12,
+          "Overstocked": 4,
+          "Sufficient Stock": 2
+        },
+        "ok": true
+      },
+      {
+        "check": "projected 7-day waste cost = analysis_summary",
+        "expected": 0.0,
+        "actual": 0.0,
+        "ok": true
+      },
+      {
+        "check": "pipeline_status.analysis_as_of_date",
+        "expected": "2026-11-30",
+        "actual": "2026-11-30",
+        "ok": true
+      },
+      {
+        "check": "pipeline_status.latest_approved_batch",
+        "expected": "new_sales_02.csv",
+        "actual": "new_sales_02.csv",
+        "ok": true
+      },
+      {
+        "check": "pipeline_status.last_successful_update recorded",
+        "expected": true,
+        "actual": true,
+        "ok": true
+      }
+    ]
+  },
+  "run2_confirmed": true,
+  "run2": {
+    "latest_approved_batch": "new_sales_02.csv",
+    "analysis_as_of_date": "2026-11-30",
+    "approved_batches": [
+      "new_sales_01.csv",
+      "new_sales_02.csv"
+    ],
+    "order_count": 12,
+    "total_order_cost": 1677.6,
+    "projected_waste_cost_7d": 0.0
+  }
+}

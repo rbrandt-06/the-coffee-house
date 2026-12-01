@@ -1,0 +1,1939 @@
+sale_date,ingredient_id,ingredient_name,unit,quantity_used,inventory_eligible
+2026-08-18,ING01,Espresso Beans,g,2394.0,False
+2026-08-18,ING02,Whole Milk,ml,21310.0,False
+2026-08-18,ING03,Oat Milk,ml,3750.0,False
+2026-08-18,ING04,Heavy Cream,ml,220.0,False
+2026-08-18,ING05,Chocolate Syrup,ml,330.0,False
+2026-08-18,ING06,Vanilla Syrup,ml,410.0,False
+2026-08-18,ING07,Caramel Syrup,ml,140.0,False
+2026-08-18,ING08,Black Tea Bags,each,4.0,False
+2026-08-18,ING09,Green Tea Bags,each,6.0,False
+2026-08-18,ING10,Matcha Powder,g,24.0,False
+2026-08-18,ING11,Granulated Sugar,g,405.0,False
+2026-08-18,ING12,Chai Concentrate,ml,2040.0,False
+2026-08-18,ING13,All-Purpose Flour,g,780.0,False
+2026-08-18,ING14,Butter,g,500.0,False
+2026-08-18,ING15,Eggs,each,6.5,False
+2026-08-18,ING16,Blueberries,g,390.0,False
+2026-08-18,ING17,Croissant Dough,each,24.0,False
+2026-08-18,ING18,Bagels,each,6.0,False
+2026-08-18,ING19,Cream Cheese,g,240.0,False
+2026-08-18,ING20,Honey,ml,60.0,False
+2026-08-19,ING01,Espresso Beans,g,2664.0,False
+2026-08-19,ING02,Whole Milk,ml,24810.0,False
+2026-08-19,ING03,Oat Milk,ml,2500.0,False
+2026-08-19,ING04,Heavy Cream,ml,360.0,False
+2026-08-19,ING05,Chocolate Syrup,ml,540.0,False
+2026-08-19,ING06,Vanilla Syrup,ml,320.0,False
+2026-08-19,ING07,Caramel Syrup,ml,240.0,False
+2026-08-19,ING08,Black Tea Bags,each,10.0,False
+2026-08-19,ING09,Green Tea Bags,each,7.0,False
+2026-08-19,ING10,Matcha Powder,g,20.0,False
+2026-08-19,ING11,Granulated Sugar,g,500.0,False
+2026-08-19,ING12,Chai Concentrate,ml,1800.0,False
+2026-08-19,ING13,All-Purpose Flour,g,960.0,False
+2026-08-19,ING14,Butter,g,410.0,False
+2026-08-19,ING15,Eggs,each,8.0,False
+2026-08-19,ING16,Blueberries,g,480.0,False
+2026-08-19,ING17,Croissant Dough,each,9.0,False
+2026-08-19,ING18,Bagels,each,10.0,False
+2026-08-19,ING19,Cream Cheese,g,400.0,False
+2026-08-19,ING20,Honey,ml,70.0,False
+2026-08-20,ING01,Espresso Beans,g,2448.0,False
+2026-08-20,ING02,Whole Milk,ml,25990.0,False
+2026-08-20,ING03,Oat Milk,ml,2750.0,False
+2026-08-20,ING04,Heavy Cream,ml,300.0,False
+2026-08-20,ING05,Chocolate Syrup,ml,450.0,False
+2026-08-20,ING06,Vanilla Syrup,ml,570.0,False
+2026-08-20,ING07,Caramel Syrup,ml,260.0,False
+2026-08-20,ING08,Black Tea Bags,each,9.0,False
+2026-08-20,ING09,Green Tea Bags,each,5.0,False
+2026-08-20,ING10,Matcha Powder,g,44.0,False
+2026-08-20,ING11,Granulated Sugar,g,655.0,False
+2026-08-20,ING12,Chai Concentrate,ml,960.0,False
+2026-08-20,ING13,All-Purpose Flour,g,1200.0,False
+2026-08-20,ING14,Butter,g,620.0,False
+2026-08-20,ING15,Eggs,each,10.0,False
+2026-08-20,ING16,Blueberries,g,600.0,False
+2026-08-20,ING17,Croissant Dough,each,22.0,False
+2026-08-20,ING18,Bagels,each,8.0,False
+2026-08-20,ING19,Cream Cheese,g,320.0,False
+2026-08-20,ING20,Honey,ml,50.0,False
+2026-08-21,ING01,Espresso Beans,g,2880.0,False
+2026-08-21,ING02,Whole Milk,ml,29740.0,False
+2026-08-21,ING03,Oat Milk,ml,2250.0,False
+2026-08-21,ING04,Heavy Cream,ml,320.0,False
+2026-08-21,ING05,Chocolate Syrup,ml,480.0,False
+2026-08-21,ING06,Vanilla Syrup,ml,620.0,False
+2026-08-21,ING07,Caramel Syrup,ml,360.0,False
+2026-08-21,ING08,Black Tea Bags,each,10.0,False
+2026-08-21,ING09,Green Tea Bags,each,10.0,False
+2026-08-21,ING10,Matcha Powder,g,40.0,False
+2026-08-21,ING11,Granulated Sugar,g,675.0,False
+2026-08-21,ING12,Chai Concentrate,ml,1560.0,False
+2026-08-21,ING13,All-Purpose Flour,g,1260.0,False
+2026-08-21,ING14,Butter,g,620.0,False
+2026-08-21,ING15,Eggs,each,10.5,False
+2026-08-21,ING16,Blueberries,g,630.0,False
+2026-08-21,ING17,Croissant Dough,each,20.0,False
+2026-08-21,ING18,Bagels,each,9.0,False
+2026-08-21,ING19,Cream Cheese,g,360.0,False
+2026-08-21,ING20,Honey,ml,100.0,False
+2026-08-22,ING01,Espresso Beans,g,3618.0,False
+2026-08-22,ING02,Whole Milk,ml,33340.0,False
+2026-08-22,ING03,Oat Milk,ml,5750.0,False
+2026-08-22,ING04,Heavy Cream,ml,480.0,False
+2026-08-22,ING05,Chocolate Syrup,ml,720.0,False
+2026-08-22,ING06,Vanilla Syrup,ml,420.0,False
+2026-08-22,ING07,Caramel Syrup,ml,160.0,False
+2026-08-22,ING08,Black Tea Bags,each,8.0,False
+2026-08-22,ING09,Green Tea Bags,each,14.0,False
+2026-08-22,ING10,Matcha Powder,g,52.0,False
+2026-08-22,ING11,Granulated Sugar,g,620.0,False
+2026-08-22,ING12,Chai Concentrate,ml,1560.0,False
+2026-08-22,ING13,All-Purpose Flour,g,1080.0,False
+2026-08-22,ING14,Butter,g,800.0,False
+2026-08-22,ING15,Eggs,each,9.0,False
+2026-08-22,ING16,Blueberries,g,540.0,False
+2026-08-22,ING17,Croissant Dough,each,44.0,False
+2026-08-22,ING18,Bagels,each,17.0,False
+2026-08-22,ING19,Cream Cheese,g,680.0,False
+2026-08-22,ING20,Honey,ml,140.0,False
+2026-08-23,ING01,Espresso Beans,g,3726.0,False
+2026-08-23,ING02,Whole Milk,ml,36600.0,False
+2026-08-23,ING03,Oat Milk,ml,5500.0,False
+2026-08-23,ING04,Heavy Cream,ml,540.0,False
+2026-08-23,ING05,Chocolate Syrup,ml,810.0,False
+2026-08-23,ING06,Vanilla Syrup,ml,730.0,False
+2026-08-23,ING07,Caramel Syrup,ml,300.0,False
+2026-08-23,ING08,Black Tea Bags,each,8.0,False
+2026-08-23,ING09,Green Tea Bags,each,9.0,False
+2026-08-23,ING10,Matcha Powder,g,48.0,False
+2026-08-23,ING11,Granulated Sugar,g,835.0,False
+2026-08-23,ING12,Chai Concentrate,ml,1920.0,False
+2026-08-23,ING13,All-Purpose Flour,g,1620.0,False
+2026-08-23,ING14,Butter,g,800.0,False
+2026-08-23,ING15,Eggs,each,13.5,False
+2026-08-23,ING16,Blueberries,g,810.0,False
+2026-08-23,ING17,Croissant Dough,each,26.0,False
+2026-08-23,ING18,Bagels,each,24.0,False
+2026-08-23,ING19,Cream Cheese,g,960.0,False
+2026-08-23,ING20,Honey,ml,90.0,False
+2026-08-24,ING01,Espresso Beans,g,2394.0,False
+2026-08-24,ING02,Whole Milk,ml,22180.0,False
+2026-08-24,ING03,Oat Milk,ml,3000.0,False
+2026-08-24,ING04,Heavy Cream,ml,240.0,False
+2026-08-24,ING05,Chocolate Syrup,ml,360.0,False
+2026-08-24,ING06,Vanilla Syrup,ml,370.0,False
+2026-08-24,ING07,Caramel Syrup,ml,220.0,False
+2026-08-24,ING08,Black Tea Bags,each,15.0,False
+2026-08-24,ING09,Green Tea Bags,each,4.0,False
+2026-08-24,ING10,Matcha Powder,g,36.0,False
+2026-08-24,ING11,Granulated Sugar,g,615.0,False
+2026-08-24,ING12,Chai Concentrate,ml,1200.0,False
+2026-08-24,ING13,All-Purpose Flour,g,1080.0,False
+2026-08-24,ING14,Butter,g,530.0,False
+2026-08-24,ING15,Eggs,each,9.0,False
+2026-08-24,ING16,Blueberries,g,540.0,False
+2026-08-24,ING17,Croissant Dough,each,17.0,False
+2026-08-24,ING18,Bagels,each,20.0,False
+2026-08-24,ING19,Cream Cheese,g,800.0,False
+2026-08-24,ING20,Honey,ml,40.0,False
+2026-08-25,ING01,Espresso Beans,g,2592.0,False
+2026-08-25,ING02,Whole Milk,ml,23900.0,False
+2026-08-25,ING03,Oat Milk,ml,4250.0,False
+2026-08-25,ING04,Heavy Cream,ml,360.0,False
+2026-08-25,ING05,Chocolate Syrup,ml,540.0,False
+2026-08-25,ING06,Vanilla Syrup,ml,420.0,False
+2026-08-25,ING07,Caramel Syrup,ml,200.0,False
+2026-08-25,ING08,Black Tea Bags,each,7.0,False
+2026-08-25,ING09,Green Tea Bags,each,7.0,False
+2026-08-25,ING10,Matcha Powder,g,32.0,False
+2026-08-25,ING11,Granulated Sugar,g,590.0,False
+2026-08-25,ING12,Chai Concentrate,ml,1440.0,False
+2026-08-25,ING13,All-Purpose Flour,g,1140.0,False
+2026-08-25,ING14,Butter,g,530.0,False
+2026-08-25,ING15,Eggs,each,9.5,False
+2026-08-25,ING16,Blueberries,g,570.0,False
+2026-08-25,ING17,Croissant Dough,each,15.0,False
+2026-08-25,ING18,Bagels,each,3.0,False
+2026-08-25,ING19,Cream Cheese,g,120.0,False
+2026-08-25,ING20,Honey,ml,70.0,False
+2026-08-26,ING01,Espresso Beans,g,2682.0,False
+2026-08-26,ING02,Whole Milk,ml,27760.0,False
+2026-08-26,ING03,Oat Milk,ml,3750.0,False
+2026-08-26,ING04,Heavy Cream,ml,360.0,False
+2026-08-26,ING05,Chocolate Syrup,ml,540.0,False
+2026-08-26,ING06,Vanilla Syrup,ml,420.0,False
+2026-08-26,ING07,Caramel Syrup,ml,240.0,False
+2026-08-26,ING08,Black Tea Bags,each,11.0,False
+2026-08-26,ING09,Green Tea Bags,each,6.0,False
+2026-08-26,ING10,Matcha Powder,g,40.0,False
+2026-08-26,ING11,Granulated Sugar,g,605.0,False
+2026-08-26,ING12,Chai Concentrate,ml,840.0,False
+2026-08-26,ING13,All-Purpose Flour,g,1080.0,False
+2026-08-26,ING14,Butter,g,560.0,False
+2026-08-26,ING15,Eggs,each,9.0,False
+2026-08-26,ING16,Blueberries,g,540.0,False
+2026-08-26,ING17,Croissant Dough,each,20.0,False
+2026-08-26,ING18,Bagels,each,15.0,False
+2026-08-26,ING19,Cream Cheese,g,600.0,False
+2026-08-26,ING20,Honey,ml,60.0,False
+2026-08-27,ING01,Espresso Beans,g,2970.0,False
+2026-08-27,ING02,Whole Milk,ml,27020.0,False
+2026-08-27,ING03,Oat Milk,ml,5000.0,False
+2026-08-27,ING04,Heavy Cream,ml,280.0,False
+2026-08-27,ING05,Chocolate Syrup,ml,420.0,False
+2026-08-27,ING06,Vanilla Syrup,ml,580.0,False
+2026-08-27,ING07,Caramel Syrup,ml,280.0,False
+2026-08-27,ING08,Black Tea Bags,each,3.0,False
+2026-08-27,ING09,Green Tea Bags,each,7.0,False
+2026-08-27,ING10,Matcha Powder,g,44.0,False
+2026-08-27,ING11,Granulated Sugar,g,500.0,False
+2026-08-27,ING12,Chai Concentrate,ml,1440.0,False
+2026-08-27,ING13,All-Purpose Flour,g,900.0,False
+2026-08-27,ING14,Butter,g,540.0,False
+2026-08-27,ING15,Eggs,each,7.5,False
+2026-08-27,ING16,Blueberries,g,450.0,False
+2026-08-27,ING17,Croissant Dough,each,24.0,False
+2026-08-27,ING18,Bagels,each,10.0,False
+2026-08-27,ING19,Cream Cheese,g,400.0,False
+2026-08-27,ING20,Honey,ml,70.0,False
+2026-08-28,ING01,Espresso Beans,g,2970.0,False
+2026-08-28,ING02,Whole Milk,ml,27190.0,False
+2026-08-28,ING03,Oat Milk,ml,4250.0,False
+2026-08-28,ING04,Heavy Cream,ml,220.0,False
+2026-08-28,ING05,Chocolate Syrup,ml,330.0,False
+2026-08-28,ING06,Vanilla Syrup,ml,590.0,False
+2026-08-28,ING07,Caramel Syrup,ml,260.0,False
+2026-08-28,ING08,Black Tea Bags,each,7.0,False
+2026-08-28,ING09,Green Tea Bags,each,5.0,False
+2026-08-28,ING10,Matcha Powder,g,28.0,False
+2026-08-28,ING11,Granulated Sugar,g,530.0,False
+2026-08-28,ING12,Chai Concentrate,ml,1320.0,False
+2026-08-28,ING13,All-Purpose Flour,g,1020.0,False
+2026-08-28,ING14,Butter,g,500.0,False
+2026-08-28,ING15,Eggs,each,8.5,False
+2026-08-28,ING16,Blueberries,g,510.0,False
+2026-08-28,ING17,Croissant Dough,each,16.0,False
+2026-08-28,ING18,Bagels,each,18.0,False
+2026-08-28,ING19,Cream Cheese,g,720.0,False
+2026-08-28,ING20,Honey,ml,50.0,False
+2026-08-29,ING01,Espresso Beans,g,3816.0,False
+2026-08-29,ING02,Whole Milk,ml,36250.0,False
+2026-08-29,ING03,Oat Milk,ml,6000.0,False
+2026-08-29,ING04,Heavy Cream,ml,320.0,False
+2026-08-29,ING05,Chocolate Syrup,ml,480.0,False
+2026-08-29,ING06,Vanilla Syrup,ml,740.0,False
+2026-08-29,ING07,Caramel Syrup,ml,400.0,False
+2026-08-29,ING08,Black Tea Bags,each,9.0,False
+2026-08-29,ING09,Green Tea Bags,each,8.0,False
+2026-08-29,ING10,Matcha Powder,g,28.0,False
+2026-08-29,ING11,Granulated Sugar,g,715.0,False
+2026-08-29,ING12,Chai Concentrate,ml,2280.0,False
+2026-08-29,ING13,All-Purpose Flour,g,1440.0,False
+2026-08-29,ING14,Butter,g,820.0,False
+2026-08-29,ING15,Eggs,each,12.0,False
+2026-08-29,ING16,Blueberries,g,720.0,False
+2026-08-29,ING17,Croissant Dough,each,34.0,False
+2026-08-29,ING18,Bagels,each,24.0,False
+2026-08-29,ING19,Cream Cheese,g,960.0,False
+2026-08-29,ING20,Honey,ml,80.0,False
+2026-08-30,ING01,Espresso Beans,g,3168.0,False
+2026-08-30,ING02,Whole Milk,ml,30630.0,False
+2026-08-30,ING03,Oat Milk,ml,4000.0,False
+2026-08-30,ING04,Heavy Cream,ml,260.0,False
+2026-08-30,ING05,Chocolate Syrup,ml,390.0,False
+2026-08-30,ING06,Vanilla Syrup,ml,500.0,False
+2026-08-30,ING07,Caramel Syrup,ml,320.0,False
+2026-08-30,ING08,Black Tea Bags,each,8.0,False
+2026-08-30,ING09,Green Tea Bags,each,12.0,False
+2026-08-30,ING10,Matcha Powder,g,48.0,False
+2026-08-30,ING11,Granulated Sugar,g,910.0,False
+2026-08-30,ING12,Chai Concentrate,ml,1800.0,False
+2026-08-30,ING13,All-Purpose Flour,g,1800.0,False
+2026-08-30,ING14,Butter,g,830.0,False
+2026-08-30,ING15,Eggs,each,15.0,False
+2026-08-30,ING16,Blueberries,g,900.0,False
+2026-08-30,ING17,Croissant Dough,each,23.0,False
+2026-08-30,ING18,Bagels,each,17.0,False
+2026-08-30,ING19,Cream Cheese,g,680.0,False
+2026-08-30,ING20,Honey,ml,120.0,False
+2026-08-31,ING01,Espresso Beans,g,2160.0,False
+2026-08-31,ING02,Whole Milk,ml,21600.0,False
+2026-08-31,ING03,Oat Milk,ml,2250.0,False
+2026-08-31,ING04,Heavy Cream,ml,200.0,False
+2026-08-31,ING05,Chocolate Syrup,ml,300.0,False
+2026-08-31,ING06,Vanilla Syrup,ml,420.0,False
+2026-08-31,ING07,Caramel Syrup,ml,200.0,False
+2026-08-31,ING08,Black Tea Bags,each,7.0,False
+2026-08-31,ING09,Green Tea Bags,each,4.0,False
+2026-08-31,ING10,Matcha Powder,g,44.0,False
+2026-08-31,ING11,Granulated Sugar,g,470.0,False
+2026-08-31,ING12,Chai Concentrate,ml,840.0,False
+2026-08-31,ING13,All-Purpose Flour,g,780.0,False
+2026-08-31,ING14,Butter,g,490.0,False
+2026-08-31,ING15,Eggs,each,6.5,False
+2026-08-31,ING16,Blueberries,g,390.0,False
+2026-08-31,ING17,Croissant Dough,each,23.0,False
+2026-08-31,ING18,Bagels,each,11.0,False
+2026-08-31,ING19,Cream Cheese,g,440.0,False
+2026-08-31,ING20,Honey,ml,40.0,False
+2026-09-01,ING01,Espresso Beans,g,2322.0,False
+2026-09-01,ING02,Whole Milk,ml,21570.0,False
+2026-09-01,ING03,Oat Milk,ml,4000.0,False
+2026-09-01,ING04,Heavy Cream,ml,180.0,False
+2026-09-01,ING05,Chocolate Syrup,ml,270.0,False
+2026-09-01,ING06,Vanilla Syrup,ml,320.0,False
+2026-09-01,ING07,Caramel Syrup,ml,280.0,False
+2026-09-01,ING08,Black Tea Bags,each,5.0,False
+2026-09-01,ING09,Green Tea Bags,each,7.0,False
+2026-09-01,ING10,Matcha Powder,g,28.0,False
+2026-09-01,ING11,Granulated Sugar,g,370.0,False
+2026-09-01,ING12,Chai Concentrate,ml,1080.0,False
+2026-09-01,ING13,All-Purpose Flour,g,660.0,False
+2026-09-01,ING14,Butter,g,370.0,False
+2026-09-01,ING15,Eggs,each,5.5,False
+2026-09-01,ING16,Blueberries,g,330.0,False
+2026-09-01,ING17,Croissant Dough,each,15.0,False
+2026-09-01,ING18,Bagels,each,14.0,False
+2026-09-01,ING19,Cream Cheese,g,560.0,False
+2026-09-01,ING20,Honey,ml,70.0,False
+2026-09-02,ING01,Espresso Beans,g,2322.0,False
+2026-09-02,ING02,Whole Milk,ml,22000.0,False
+2026-09-02,ING03,Oat Milk,ml,4250.0,False
+2026-09-02,ING04,Heavy Cream,ml,240.0,False
+2026-09-02,ING05,Chocolate Syrup,ml,360.0,False
+2026-09-02,ING06,Vanilla Syrup,ml,380.0,False
+2026-09-02,ING07,Caramel Syrup,ml,200.0,False
+2026-09-02,ING08,Black Tea Bags,each,8.0,False
+2026-09-02,ING09,Green Tea Bags,each,10.0,False
+2026-09-02,ING10,Matcha Powder,g,32.0,False
+2026-09-02,ING11,Granulated Sugar,g,545.0,False
+2026-09-02,ING12,Chai Concentrate,ml,1440.0,False
+2026-09-02,ING13,All-Purpose Flour,g,1020.0,False
+2026-09-02,ING14,Butter,g,420.0,False
+2026-09-02,ING15,Eggs,each,8.5,False
+2026-09-02,ING16,Blueberries,g,510.0,False
+2026-09-02,ING17,Croissant Dough,each,8.0,False
+2026-09-02,ING18,Bagels,each,7.0,False
+2026-09-02,ING19,Cream Cheese,g,280.0,False
+2026-09-02,ING20,Honey,ml,100.0,False
+2026-09-03,ING01,Espresso Beans,g,2952.0,False
+2026-09-03,ING02,Whole Milk,ml,28020.0,False
+2026-09-03,ING03,Oat Milk,ml,4000.0,False
+2026-09-03,ING04,Heavy Cream,ml,260.0,False
+2026-09-03,ING05,Chocolate Syrup,ml,390.0,False
+2026-09-03,ING06,Vanilla Syrup,ml,570.0,False
+2026-09-03,ING07,Caramel Syrup,ml,380.0,False
+2026-09-03,ING08,Black Tea Bags,each,8.0,False
+2026-09-03,ING09,Green Tea Bags,each,2.0,False
+2026-09-03,ING10,Matcha Powder,g,28.0,False
+2026-09-03,ING11,Granulated Sugar,g,535.0,False
+2026-09-03,ING12,Chai Concentrate,ml,1440.0,False
+2026-09-03,ING13,All-Purpose Flour,g,1020.0,False
+2026-09-03,ING14,Butter,g,540.0,False
+2026-09-03,ING15,Eggs,each,8.5,False
+2026-09-03,ING16,Blueberries,g,510.0,False
+2026-09-03,ING17,Croissant Dough,each,20.0,False
+2026-09-03,ING18,Bagels,each,6.0,False
+2026-09-03,ING19,Cream Cheese,g,240.0,False
+2026-09-03,ING20,Honey,ml,20.0,False
+2026-09-04,ING01,Espresso Beans,g,3204.0,False
+2026-09-04,ING02,Whole Milk,ml,30790.0,False
+2026-09-04,ING03,Oat Milk,ml,3750.0,False
+2026-09-04,ING04,Heavy Cream,ml,460.0,False
+2026-09-04,ING05,Chocolate Syrup,ml,690.0,False
+2026-09-04,ING06,Vanilla Syrup,ml,500.0,False
+2026-09-04,ING07,Caramel Syrup,ml,360.0,False
+2026-09-04,ING08,Black Tea Bags,each,9.0,False
+2026-09-04,ING09,Green Tea Bags,each,11.0,False
+2026-09-04,ING10,Matcha Powder,g,40.0,False
+2026-09-04,ING11,Granulated Sugar,g,420.0,False
+2026-09-04,ING12,Chai Concentrate,ml,960.0,False
+2026-09-04,ING13,All-Purpose Flour,g,660.0,False
+2026-09-04,ING14,Butter,g,420.0,False
+2026-09-04,ING15,Eggs,each,5.5,False
+2026-09-04,ING16,Blueberries,g,330.0,False
+2026-09-04,ING17,Croissant Dough,each,20.0,False
+2026-09-04,ING18,Bagels,each,12.0,False
+2026-09-04,ING19,Cream Cheese,g,480.0,False
+2026-09-04,ING20,Honey,ml,110.0,False
+2026-09-05,ING01,Espresso Beans,g,4194.0,False
+2026-09-05,ING02,Whole Milk,ml,39880.0,False
+2026-09-05,ING03,Oat Milk,ml,4750.0,False
+2026-09-05,ING04,Heavy Cream,ml,300.0,False
+2026-09-05,ING05,Chocolate Syrup,ml,450.0,False
+2026-09-05,ING06,Vanilla Syrup,ml,890.0,False
+2026-09-05,ING07,Caramel Syrup,ml,420.0,False
+2026-09-05,ING08,Black Tea Bags,each,15.0,False
+2026-09-05,ING09,Green Tea Bags,each,13.0,False
+2026-09-05,ING10,Matcha Powder,g,64.0,False
+2026-09-05,ING11,Granulated Sugar,g,660.0,False
+2026-09-05,ING12,Chai Concentrate,ml,1440.0,False
+2026-09-05,ING13,All-Purpose Flour,g,1020.0,False
+2026-09-05,ING14,Butter,g,710.0,False
+2026-09-05,ING15,Eggs,each,8.5,False
+2026-09-05,ING16,Blueberries,g,510.0,False
+2026-09-05,ING17,Croissant Dough,each,37.0,False
+2026-09-05,ING18,Bagels,each,20.0,False
+2026-09-05,ING19,Cream Cheese,g,800.0,False
+2026-09-05,ING20,Honey,ml,130.0,False
+2026-09-06,ING01,Espresso Beans,g,3492.0,False
+2026-09-06,ING02,Whole Milk,ml,31940.0,False
+2026-09-06,ING03,Oat Milk,ml,4250.0,False
+2026-09-06,ING04,Heavy Cream,ml,340.0,False
+2026-09-06,ING05,Chocolate Syrup,ml,510.0,False
+2026-09-06,ING06,Vanilla Syrup,ml,500.0,False
+2026-09-06,ING07,Caramel Syrup,ml,360.0,False
+2026-09-06,ING08,Black Tea Bags,each,17.0,False
+2026-09-06,ING09,Green Tea Bags,each,11.0,False
+2026-09-06,ING10,Matcha Powder,g,44.0,False
+2026-09-06,ING11,Granulated Sugar,g,770.0,False
+2026-09-06,ING12,Chai Concentrate,ml,2880.0,False
+2026-09-06,ING13,All-Purpose Flour,g,1380.0,False
+2026-09-06,ING14,Butter,g,750.0,False
+2026-09-06,ING15,Eggs,each,11.5,False
+2026-09-06,ING16,Blueberries,g,690.0,False
+2026-09-06,ING17,Croissant Dough,each,29.0,False
+2026-09-06,ING18,Bagels,each,18.0,False
+2026-09-06,ING19,Cream Cheese,g,720.0,False
+2026-09-06,ING20,Honey,ml,110.0,False
+2026-09-07,ING01,Espresso Beans,g,2394.0,False
+2026-09-07,ING02,Whole Milk,ml,22430.0,False
+2026-09-07,ING03,Oat Milk,ml,2250.0,False
+2026-09-07,ING04,Heavy Cream,ml,240.0,False
+2026-09-07,ING05,Chocolate Syrup,ml,360.0,False
+2026-09-07,ING06,Vanilla Syrup,ml,410.0,False
+2026-09-07,ING07,Caramel Syrup,ml,220.0,False
+2026-09-07,ING08,Black Tea Bags,each,4.0,False
+2026-09-07,ING09,Green Tea Bags,each,8.0,False
+2026-09-07,ING10,Matcha Powder,g,36.0,False
+2026-09-07,ING11,Granulated Sugar,g,510.0,False
+2026-09-07,ING12,Chai Concentrate,ml,1560.0,False
+2026-09-07,ING13,All-Purpose Flour,g,960.0,False
+2026-09-07,ING14,Butter,g,580.0,False
+2026-09-07,ING15,Eggs,each,8.0,False
+2026-09-07,ING16,Blueberries,g,480.0,False
+2026-09-07,ING17,Croissant Dough,each,26.0,False
+2026-09-07,ING18,Bagels,each,17.0,False
+2026-09-07,ING19,Cream Cheese,g,680.0,False
+2026-09-07,ING20,Honey,ml,80.0,False
+2026-09-08,ING01,Espresso Beans,g,2016.0,False
+2026-09-08,ING02,Whole Milk,ml,17880.0,False
+2026-09-08,ING03,Oat Milk,ml,3500.0,False
+2026-09-08,ING04,Heavy Cream,ml,160.0,False
+2026-09-08,ING05,Chocolate Syrup,ml,240.0,False
+2026-09-08,ING06,Vanilla Syrup,ml,330.0,False
+2026-09-08,ING07,Caramel Syrup,ml,220.0,False
+2026-09-08,ING08,Black Tea Bags,each,8.0,False
+2026-09-08,ING09,Green Tea Bags,each,7.0,False
+2026-09-08,ING10,Matcha Powder,g,32.0,False
+2026-09-08,ING11,Granulated Sugar,g,595.0,False
+2026-09-08,ING12,Chai Concentrate,ml,840.0,False
+2026-09-08,ING13,All-Purpose Flour,g,1140.0,False
+2026-09-08,ING14,Butter,g,570.0,False
+2026-09-08,ING15,Eggs,each,9.5,False
+2026-09-08,ING16,Blueberries,g,570.0,False
+2026-09-08,ING17,Croissant Dough,each,19.0,False
+2026-09-08,ING18,Bagels,each,10.0,False
+2026-09-08,ING19,Cream Cheese,g,400.0,False
+2026-09-08,ING20,Honey,ml,70.0,False
+2026-09-09,ING01,Espresso Beans,g,2826.0,False
+2026-09-09,ING02,Whole Milk,ml,26490.0,False
+2026-09-09,ING03,Oat Milk,ml,4000.0,False
+2026-09-09,ING04,Heavy Cream,ml,260.0,False
+2026-09-09,ING05,Chocolate Syrup,ml,390.0,False
+2026-09-09,ING06,Vanilla Syrup,ml,490.0,False
+2026-09-09,ING07,Caramel Syrup,ml,260.0,False
+2026-09-09,ING08,Black Tea Bags,each,6.0,False
+2026-09-09,ING09,Green Tea Bags,each,4.0,False
+2026-09-09,ING10,Matcha Powder,g,48.0,False
+2026-09-09,ING11,Granulated Sugar,g,575.0,False
+2026-09-09,ING12,Chai Concentrate,ml,1200.0,False
+2026-09-09,ING13,All-Purpose Flour,g,1020.0,False
+2026-09-09,ING14,Butter,g,530.0,False
+2026-09-09,ING15,Eggs,each,8.5,False
+2026-09-09,ING16,Blueberries,g,510.0,False
+2026-09-09,ING17,Croissant Dough,each,19.0,False
+2026-09-09,ING18,Bagels,each,10.0,False
+2026-09-09,ING19,Cream Cheese,g,400.0,False
+2026-09-09,ING20,Honey,ml,40.0,False
+2026-09-10,ING01,Espresso Beans,g,2772.0,False
+2026-09-10,ING02,Whole Milk,ml,26760.0,False
+2026-09-10,ING03,Oat Milk,ml,4000.0,False
+2026-09-10,ING04,Heavy Cream,ml,440.0,False
+2026-09-10,ING05,Chocolate Syrup,ml,660.0,False
+2026-09-10,ING06,Vanilla Syrup,ml,380.0,False
+2026-09-10,ING07,Caramel Syrup,ml,240.0,False
+2026-09-10,ING08,Black Tea Bags,each,10.0,False
+2026-09-10,ING09,Green Tea Bags,each,7.0,False
+2026-09-10,ING10,Matcha Powder,g,36.0,False
+2026-09-10,ING11,Granulated Sugar,g,640.0,False
+2026-09-10,ING12,Chai Concentrate,ml,2040.0,False
+2026-09-10,ING13,All-Purpose Flour,g,1200.0,False
+2026-09-10,ING14,Butter,g,630.0,False
+2026-09-10,ING15,Eggs,each,10.0,False
+2026-09-10,ING16,Blueberries,g,600.0,False
+2026-09-10,ING17,Croissant Dough,each,23.0,False
+2026-09-10,ING18,Bagels,each,12.0,False
+2026-09-10,ING19,Cream Cheese,g,480.0,False
+2026-09-10,ING20,Honey,ml,70.0,False
+2026-09-11,ING01,Espresso Beans,g,2844.0,False
+2026-09-11,ING02,Whole Milk,ml,29040.0,False
+2026-09-11,ING03,Oat Milk,ml,2000.0,False
+2026-09-11,ING04,Heavy Cream,ml,340.0,False
+2026-09-11,ING05,Chocolate Syrup,ml,510.0,False
+2026-09-11,ING06,Vanilla Syrup,ml,510.0,False
+2026-09-11,ING07,Caramel Syrup,ml,260.0,False
+2026-09-11,ING08,Black Tea Bags,each,6.0,False
+2026-09-11,ING09,Green Tea Bags,each,7.0,False
+2026-09-11,ING10,Matcha Powder,g,32.0,False
+2026-09-11,ING11,Granulated Sugar,g,485.0,False
+2026-09-11,ING12,Chai Concentrate,ml,1680.0,False
+2026-09-11,ING13,All-Purpose Flour,g,900.0,False
+2026-09-11,ING14,Butter,g,540.0,False
+2026-09-11,ING15,Eggs,each,7.5,False
+2026-09-11,ING16,Blueberries,g,450.0,False
+2026-09-11,ING17,Croissant Dough,each,24.0,False
+2026-09-11,ING18,Bagels,each,9.0,False
+2026-09-11,ING19,Cream Cheese,g,360.0,False
+2026-09-11,ING20,Honey,ml,70.0,False
+2026-09-12,ING01,Espresso Beans,g,4212.0,False
+2026-09-12,ING02,Whole Milk,ml,39180.0,False
+2026-09-12,ING03,Oat Milk,ml,5000.0,False
+2026-09-12,ING04,Heavy Cream,ml,360.0,False
+2026-09-12,ING05,Chocolate Syrup,ml,540.0,False
+2026-09-12,ING06,Vanilla Syrup,ml,620.0,False
+2026-09-12,ING07,Caramel Syrup,ml,320.0,False
+2026-09-12,ING08,Black Tea Bags,each,10.0,False
+2026-09-12,ING09,Green Tea Bags,each,5.0,False
+2026-09-12,ING10,Matcha Powder,g,44.0,False
+2026-09-12,ING11,Granulated Sugar,g,785.0,False
+2026-09-12,ING12,Chai Concentrate,ml,1920.0,False
+2026-09-12,ING13,All-Purpose Flour,g,1500.0,False
+2026-09-12,ING14,Butter,g,820.0,False
+2026-09-12,ING15,Eggs,each,12.5,False
+2026-09-12,ING16,Blueberries,g,750.0,False
+2026-09-12,ING17,Croissant Dough,each,32.0,False
+2026-09-12,ING18,Bagels,each,18.0,False
+2026-09-12,ING19,Cream Cheese,g,720.0,False
+2026-09-12,ING20,Honey,ml,50.0,False
+2026-09-13,ING01,Espresso Beans,g,4014.0,False
+2026-09-13,ING02,Whole Milk,ml,38020.0,False
+2026-09-13,ING03,Oat Milk,ml,4500.0,False
+2026-09-13,ING04,Heavy Cream,ml,400.0,False
+2026-09-13,ING05,Chocolate Syrup,ml,600.0,False
+2026-09-13,ING06,Vanilla Syrup,ml,710.0,False
+2026-09-13,ING07,Caramel Syrup,ml,380.0,False
+2026-09-13,ING08,Black Tea Bags,each,13.0,False
+2026-09-13,ING09,Green Tea Bags,each,14.0,False
+2026-09-13,ING10,Matcha Powder,g,52.0,False
+2026-09-13,ING11,Granulated Sugar,g,795.0,False
+2026-09-13,ING12,Chai Concentrate,ml,2520.0,False
+2026-09-13,ING13,All-Purpose Flour,g,1440.0,False
+2026-09-13,ING14,Butter,g,810.0,False
+2026-09-13,ING15,Eggs,each,12.0,False
+2026-09-13,ING16,Blueberries,g,720.0,False
+2026-09-13,ING17,Croissant Dough,each,33.0,False
+2026-09-13,ING18,Bagels,each,19.0,False
+2026-09-13,ING19,Cream Cheese,g,760.0,False
+2026-09-13,ING20,Honey,ml,140.0,False
+2026-09-14,ING01,Espresso Beans,g,2466.0,False
+2026-09-14,ING02,Whole Milk,ml,23220.0,False
+2026-09-14,ING03,Oat Milk,ml,2750.0,False
+2026-09-14,ING04,Heavy Cream,ml,220.0,False
+2026-09-14,ING05,Chocolate Syrup,ml,330.0,False
+2026-09-14,ING06,Vanilla Syrup,ml,370.0,False
+2026-09-14,ING07,Caramel Syrup,ml,180.0,False
+2026-09-14,ING08,Black Tea Bags,each,5.0,False
+2026-09-14,ING09,Green Tea Bags,each,7.0,False
+2026-09-14,ING10,Matcha Powder,g,20.0,False
+2026-09-14,ING11,Granulated Sugar,g,450.0,False
+2026-09-14,ING12,Chai Concentrate,ml,840.0,False
+2026-09-14,ING13,All-Purpose Flour,g,900.0,False
+2026-09-14,ING14,Butter,g,420.0,False
+2026-09-14,ING15,Eggs,each,7.5,False
+2026-09-14,ING16,Blueberries,g,450.0,False
+2026-09-14,ING17,Croissant Dough,each,12.0,False
+2026-09-14,ING18,Bagels,each,10.0,False
+2026-09-14,ING19,Cream Cheese,g,400.0,False
+2026-09-14,ING20,Honey,ml,70.0,False
+2026-09-15,ING01,Espresso Beans,g,2448.0,False
+2026-09-15,ING02,Whole Milk,ml,23590.0,False
+2026-09-15,ING03,Oat Milk,ml,3500.0,False
+2026-09-15,ING04,Heavy Cream,ml,220.0,False
+2026-09-15,ING05,Chocolate Syrup,ml,330.0,False
+2026-09-15,ING06,Vanilla Syrup,ml,490.0,False
+2026-09-15,ING07,Caramel Syrup,ml,260.0,False
+2026-09-15,ING08,Black Tea Bags,each,9.0,False
+2026-09-15,ING09,Green Tea Bags,each,8.0,False
+2026-09-15,ING10,Matcha Powder,g,28.0,False
+2026-09-15,ING11,Granulated Sugar,g,490.0,False
+2026-09-15,ING12,Chai Concentrate,ml,1440.0,False
+2026-09-15,ING13,All-Purpose Flour,g,900.0,False
+2026-09-15,ING14,Butter,g,430.0,False
+2026-09-15,ING15,Eggs,each,7.5,False
+2026-09-15,ING16,Blueberries,g,450.0,False
+2026-09-15,ING17,Croissant Dough,each,13.0,False
+2026-09-15,ING20,Honey,ml,80.0,False
+2026-09-16,ING01,Espresso Beans,g,2358.0,False
+2026-09-16,ING02,Whole Milk,ml,22830.0,False
+2026-09-16,ING03,Oat Milk,ml,3000.0,False
+2026-09-16,ING04,Heavy Cream,ml,280.0,False
+2026-09-16,ING05,Chocolate Syrup,ml,420.0,False
+2026-09-16,ING06,Vanilla Syrup,ml,390.0,False
+2026-09-16,ING07,Caramel Syrup,ml,220.0,False
+2026-09-16,ING08,Black Tea Bags,each,7.0,False
+2026-09-16,ING09,Green Tea Bags,each,6.0,False
+2026-09-16,ING10,Matcha Powder,g,28.0,False
+2026-09-16,ING11,Granulated Sugar,g,430.0,False
+2026-09-16,ING12,Chai Concentrate,ml,1200.0,False
+2026-09-16,ING13,All-Purpose Flour,g,780.0,False
+2026-09-16,ING14,Butter,g,440.0,False
+2026-09-16,ING15,Eggs,each,6.5,False
+2026-09-16,ING16,Blueberries,g,390.0,False
+2026-09-16,ING17,Croissant Dough,each,18.0,False
+2026-09-16,ING18,Bagels,each,9.0,False
+2026-09-16,ING19,Cream Cheese,g,360.0,False
+2026-09-16,ING20,Honey,ml,60.0,False
+2026-09-17,ING01,Espresso Beans,g,2466.0,False
+2026-09-17,ING02,Whole Milk,ml,24480.0,False
+2026-09-17,ING03,Oat Milk,ml,2750.0,False
+2026-09-17,ING04,Heavy Cream,ml,280.0,False
+2026-09-17,ING05,Chocolate Syrup,ml,420.0,False
+2026-09-17,ING06,Vanilla Syrup,ml,400.0,False
+2026-09-17,ING07,Caramel Syrup,ml,320.0,False
+2026-09-17,ING08,Black Tea Bags,each,11.0,False
+2026-09-17,ING09,Green Tea Bags,each,12.0,False
+2026-09-17,ING10,Matcha Powder,g,40.0,False
+2026-09-17,ING11,Granulated Sugar,g,555.0,False
+2026-09-17,ING12,Chai Concentrate,ml,1440.0,False
+2026-09-17,ING13,All-Purpose Flour,g,960.0,False
+2026-09-17,ING14,Butter,g,520.0,False
+2026-09-17,ING15,Eggs,each,8.0,False
+2026-09-17,ING16,Blueberries,g,480.0,False
+2026-09-17,ING17,Croissant Dough,each,20.0,False
+2026-09-17,ING18,Bagels,each,7.0,False
+2026-09-17,ING19,Cream Cheese,g,280.0,False
+2026-09-17,ING20,Honey,ml,120.0,False
+2026-09-18,ING01,Espresso Beans,g,3006.0,False
+2026-09-18,ING02,Whole Milk,ml,25380.0,False
+2026-09-18,ING03,Oat Milk,ml,3250.0,False
+2026-09-18,ING04,Heavy Cream,ml,180.0,False
+2026-09-18,ING05,Chocolate Syrup,ml,270.0,False
+2026-09-18,ING06,Vanilla Syrup,ml,430.0,False
+2026-09-18,ING07,Caramel Syrup,ml,420.0,False
+2026-09-18,ING08,Black Tea Bags,each,11.0,False
+2026-09-18,ING09,Green Tea Bags,each,6.0,False
+2026-09-18,ING10,Matcha Powder,g,12.0,False
+2026-09-18,ING11,Granulated Sugar,g,360.0,False
+2026-09-18,ING12,Chai Concentrate,ml,1440.0,False
+2026-09-18,ING13,All-Purpose Flour,g,660.0,False
+2026-09-18,ING14,Butter,g,410.0,False
+2026-09-18,ING15,Eggs,each,5.5,False
+2026-09-18,ING16,Blueberries,g,330.0,False
+2026-09-18,ING17,Croissant Dough,each,19.0,False
+2026-09-18,ING18,Bagels,each,14.0,False
+2026-09-18,ING19,Cream Cheese,g,560.0,False
+2026-09-18,ING20,Honey,ml,60.0,False
+2026-09-19,ING01,Espresso Beans,g,3348.0,False
+2026-09-19,ING02,Whole Milk,ml,34250.0,False
+2026-09-19,ING03,Oat Milk,ml,4000.0,False
+2026-09-19,ING04,Heavy Cream,ml,260.0,False
+2026-09-19,ING05,Chocolate Syrup,ml,390.0,False
+2026-09-19,ING06,Vanilla Syrup,ml,610.0,False
+2026-09-19,ING07,Caramel Syrup,ml,300.0,False
+2026-09-19,ING08,Black Tea Bags,each,18.0,False
+2026-09-19,ING09,Green Tea Bags,each,5.0,False
+2026-09-19,ING10,Matcha Powder,g,68.0,False
+2026-09-19,ING11,Granulated Sugar,g,1135.0,False
+2026-09-19,ING12,Chai Concentrate,ml,1680.0,False
+2026-09-19,ING13,All-Purpose Flour,g,2100.0,False
+2026-09-19,ING14,Butter,g,980.0,False
+2026-09-19,ING15,Eggs,each,17.5,False
+2026-09-19,ING16,Blueberries,g,1050.0,False
+2026-09-19,ING17,Croissant Dough,each,28.0,False
+2026-09-19,ING18,Bagels,each,26.0,False
+2026-09-19,ING19,Cream Cheese,g,1040.0,False
+2026-09-19,ING20,Honey,ml,50.0,False
+2026-09-20,ING01,Espresso Beans,g,3312.0,False
+2026-09-20,ING02,Whole Milk,ml,32640.0,False
+2026-09-20,ING03,Oat Milk,ml,4750.0,False
+2026-09-20,ING04,Heavy Cream,ml,400.0,False
+2026-09-20,ING05,Chocolate Syrup,ml,600.0,False
+2026-09-20,ING06,Vanilla Syrup,ml,540.0,False
+2026-09-20,ING07,Caramel Syrup,ml,360.0,False
+2026-09-20,ING08,Black Tea Bags,each,9.0,False
+2026-09-20,ING09,Green Tea Bags,each,8.0,False
+2026-09-20,ING10,Matcha Powder,g,32.0,False
+2026-09-20,ING11,Granulated Sugar,g,550.0,False
+2026-09-20,ING12,Chai Concentrate,ml,1440.0,False
+2026-09-20,ING13,All-Purpose Flour,g,1020.0,False
+2026-09-20,ING14,Butter,g,670.0,False
+2026-09-20,ING15,Eggs,each,8.5,False
+2026-09-20,ING16,Blueberries,g,510.0,False
+2026-09-20,ING17,Croissant Dough,each,33.0,False
+2026-09-20,ING18,Bagels,each,20.0,False
+2026-09-20,ING19,Cream Cheese,g,800.0,False
+2026-09-20,ING20,Honey,ml,80.0,False
+2026-09-21,ING01,Espresso Beans,g,2700.0,False
+2026-09-21,ING02,Whole Milk,ml,25170.0,False
+2026-09-21,ING03,Oat Milk,ml,4500.0,False
+2026-09-21,ING04,Heavy Cream,ml,300.0,False
+2026-09-21,ING05,Chocolate Syrup,ml,450.0,False
+2026-09-21,ING06,Vanilla Syrup,ml,560.0,False
+2026-09-21,ING07,Caramel Syrup,ml,280.0,False
+2026-09-21,ING08,Black Tea Bags,each,5.0,False
+2026-09-21,ING09,Green Tea Bags,each,10.0,False
+2026-09-21,ING10,Matcha Powder,g,40.0,False
+2026-09-21,ING11,Granulated Sugar,g,500.0,False
+2026-09-21,ING12,Chai Concentrate,ml,1440.0,False
+2026-09-21,ING13,All-Purpose Flour,g,900.0,False
+2026-09-21,ING14,Butter,g,520.0,False
+2026-09-21,ING15,Eggs,each,7.5,False
+2026-09-21,ING16,Blueberries,g,450.0,False
+2026-09-21,ING17,Croissant Dough,each,22.0,False
+2026-09-21,ING18,Bagels,each,10.0,False
+2026-09-21,ING19,Cream Cheese,g,400.0,False
+2026-09-21,ING20,Honey,ml,100.0,False
+2026-09-22,ING01,Espresso Beans,g,2502.0,False
+2026-09-22,ING02,Whole Milk,ml,25170.0,False
+2026-09-22,ING03,Oat Milk,ml,3000.0,False
+2026-09-22,ING04,Heavy Cream,ml,260.0,False
+2026-09-22,ING05,Chocolate Syrup,ml,390.0,False
+2026-09-22,ING06,Vanilla Syrup,ml,340.0,False
+2026-09-22,ING07,Caramel Syrup,ml,280.0,False
+2026-09-22,ING08,Black Tea Bags,each,8.0,False
+2026-09-22,ING09,Green Tea Bags,each,9.0,False
+2026-09-22,ING10,Matcha Powder,g,24.0,False
+2026-09-22,ING11,Granulated Sugar,g,325.0,False
+2026-09-22,ING12,Chai Concentrate,ml,960.0,False
+2026-09-22,ING13,All-Purpose Flour,g,540.0,False
+2026-09-22,ING14,Butter,g,380.0,False
+2026-09-22,ING15,Eggs,each,4.5,False
+2026-09-22,ING16,Blueberries,g,270.0,False
+2026-09-22,ING17,Croissant Dough,each,20.0,False
+2026-09-22,ING18,Bagels,each,5.0,False
+2026-09-22,ING19,Cream Cheese,g,200.0,False
+2026-09-22,ING20,Honey,ml,90.0,False
+2026-09-23,ING01,Espresso Beans,g,2826.0,False
+2026-09-23,ING02,Whole Milk,ml,25680.0,False
+2026-09-23,ING03,Oat Milk,ml,3500.0,False
+2026-09-23,ING04,Heavy Cream,ml,300.0,False
+2026-09-23,ING05,Chocolate Syrup,ml,450.0,False
+2026-09-23,ING06,Vanilla Syrup,ml,390.0,False
+2026-09-23,ING07,Caramel Syrup,ml,220.0,False
+2026-09-23,ING08,Black Tea Bags,each,9.0,False
+2026-09-23,ING09,Green Tea Bags,each,10.0,False
+2026-09-23,ING10,Matcha Powder,g,20.0,False
+2026-09-23,ING11,Granulated Sugar,g,395.0,False
+2026-09-23,ING12,Chai Concentrate,ml,2040.0,False
+2026-09-23,ING13,All-Purpose Flour,g,720.0,False
+2026-09-23,ING14,Butter,g,490.0,False
+2026-09-23,ING15,Eggs,each,6.0,False
+2026-09-23,ING16,Blueberries,g,360.0,False
+2026-09-23,ING17,Croissant Dough,each,25.0,False
+2026-09-23,ING18,Bagels,each,9.0,False
+2026-09-23,ING19,Cream Cheese,g,360.0,False
+2026-09-23,ING20,Honey,ml,100.0,False
+2026-09-24,ING01,Espresso Beans,g,3024.0,False
+2026-09-24,ING02,Whole Milk,ml,27430.0,False
+2026-09-24,ING03,Oat Milk,ml,3750.0,False
+2026-09-24,ING04,Heavy Cream,ml,160.0,False
+2026-09-24,ING05,Chocolate Syrup,ml,240.0,False
+2026-09-24,ING06,Vanilla Syrup,ml,490.0,False
+2026-09-24,ING07,Caramel Syrup,ml,220.0,False
+2026-09-24,ING08,Black Tea Bags,each,12.0,False
+2026-09-24,ING09,Green Tea Bags,each,2.0,False
+2026-09-24,ING10,Matcha Powder,g,28.0,False
+2026-09-24,ING11,Granulated Sugar,g,580.0,False
+2026-09-24,ING12,Chai Concentrate,ml,1200.0,False
+2026-09-24,ING13,All-Purpose Flour,g,1080.0,False
+2026-09-24,ING14,Butter,g,500.0,False
+2026-09-24,ING15,Eggs,each,9.0,False
+2026-09-24,ING16,Blueberries,g,540.0,False
+2026-09-24,ING17,Croissant Dough,each,14.0,False
+2026-09-24,ING18,Bagels,each,14.0,False
+2026-09-24,ING19,Cream Cheese,g,560.0,False
+2026-09-24,ING20,Honey,ml,20.0,False
+2026-09-25,ING01,Espresso Beans,g,3024.0,False
+2026-09-25,ING02,Whole Milk,ml,29760.0,False
+2026-09-25,ING03,Oat Milk,ml,5250.0,False
+2026-09-25,ING04,Heavy Cream,ml,320.0,False
+2026-09-25,ING05,Chocolate Syrup,ml,480.0,False
+2026-09-25,ING06,Vanilla Syrup,ml,420.0,False
+2026-09-25,ING07,Caramel Syrup,ml,240.0,False
+2026-09-25,ING08,Black Tea Bags,each,6.0,False
+2026-09-25,ING09,Green Tea Bags,each,6.0,False
+2026-09-25,ING10,Matcha Powder,g,44.0,False
+2026-09-25,ING11,Granulated Sugar,g,540.0,False
+2026-09-25,ING12,Chai Concentrate,ml,1800.0,False
+2026-09-25,ING13,All-Purpose Flour,g,960.0,False
+2026-09-25,ING14,Butter,g,480.0,False
+2026-09-25,ING15,Eggs,each,8.0,False
+2026-09-25,ING16,Blueberries,g,480.0,False
+2026-09-25,ING17,Croissant Dough,each,16.0,False
+2026-09-25,ING18,Bagels,each,10.0,False
+2026-09-25,ING19,Cream Cheese,g,400.0,False
+2026-09-25,ING20,Honey,ml,60.0,False
+2026-09-26,ING01,Espresso Beans,g,4032.0,False
+2026-09-26,ING02,Whole Milk,ml,37070.0,False
+2026-09-26,ING03,Oat Milk,ml,6000.0,False
+2026-09-26,ING04,Heavy Cream,ml,480.0,False
+2026-09-26,ING05,Chocolate Syrup,ml,720.0,False
+2026-09-26,ING06,Vanilla Syrup,ml,740.0,False
+2026-09-26,ING07,Caramel Syrup,ml,480.0,False
+2026-09-26,ING08,Black Tea Bags,each,11.0,False
+2026-09-26,ING09,Green Tea Bags,each,9.0,False
+2026-09-26,ING10,Matcha Powder,g,64.0,False
+2026-09-26,ING11,Granulated Sugar,g,815.0,False
+2026-09-26,ING12,Chai Concentrate,ml,1680.0,False
+2026-09-26,ING13,All-Purpose Flour,g,1440.0,False
+2026-09-26,ING14,Butter,g,770.0,False
+2026-09-26,ING15,Eggs,each,12.0,False
+2026-09-26,ING16,Blueberries,g,720.0,False
+2026-09-26,ING17,Croissant Dough,each,29.0,False
+2026-09-26,ING18,Bagels,each,18.0,False
+2026-09-26,ING19,Cream Cheese,g,720.0,False
+2026-09-26,ING20,Honey,ml,90.0,False
+2026-09-27,ING01,Espresso Beans,g,3564.0,False
+2026-09-27,ING02,Whole Milk,ml,37640.0,False
+2026-09-27,ING03,Oat Milk,ml,3750.0,False
+2026-09-27,ING04,Heavy Cream,ml,360.0,False
+2026-09-27,ING05,Chocolate Syrup,ml,540.0,False
+2026-09-27,ING06,Vanilla Syrup,ml,540.0,False
+2026-09-27,ING07,Caramel Syrup,ml,360.0,False
+2026-09-27,ING08,Black Tea Bags,each,8.0,False
+2026-09-27,ING09,Green Tea Bags,each,8.0,False
+2026-09-27,ING10,Matcha Powder,g,104.0,False
+2026-09-27,ING11,Granulated Sugar,g,1000.0,False
+2026-09-27,ING12,Chai Concentrate,ml,2160.0,False
+2026-09-27,ING13,All-Purpose Flour,g,1680.0,False
+2026-09-27,ING14,Butter,g,790.0,False
+2026-09-27,ING15,Eggs,each,14.0,False
+2026-09-27,ING16,Blueberries,g,840.0,False
+2026-09-27,ING17,Croissant Dough,each,23.0,False
+2026-09-27,ING18,Bagels,each,23.0,False
+2026-09-27,ING19,Cream Cheese,g,920.0,False
+2026-09-27,ING20,Honey,ml,80.0,False
+2026-09-28,ING01,Espresso Beans,g,2340.0,False
+2026-09-28,ING02,Whole Milk,ml,21860.0,False
+2026-09-28,ING03,Oat Milk,ml,5000.0,False
+2026-09-28,ING04,Heavy Cream,ml,360.0,False
+2026-09-28,ING05,Chocolate Syrup,ml,540.0,False
+2026-09-28,ING06,Vanilla Syrup,ml,300.0,False
+2026-09-28,ING07,Caramel Syrup,ml,240.0,False
+2026-09-28,ING08,Black Tea Bags,each,6.0,False
+2026-09-28,ING09,Green Tea Bags,each,4.0,False
+2026-09-28,ING10,Matcha Powder,g,24.0,False
+2026-09-28,ING11,Granulated Sugar,g,365.0,False
+2026-09-28,ING12,Chai Concentrate,ml,840.0,False
+2026-09-28,ING13,All-Purpose Flour,g,660.0,False
+2026-09-28,ING14,Butter,g,500.0,False
+2026-09-28,ING15,Eggs,each,5.5,False
+2026-09-28,ING16,Blueberries,g,330.0,False
+2026-09-28,ING17,Croissant Dough,each,28.0,False
+2026-09-28,ING18,Bagels,each,14.0,False
+2026-09-28,ING19,Cream Cheese,g,560.0,False
+2026-09-28,ING20,Honey,ml,40.0,False
+2026-09-29,ING01,Espresso Beans,g,2538.0,False
+2026-09-29,ING02,Whole Milk,ml,22760.0,False
+2026-09-29,ING03,Oat Milk,ml,3250.0,False
+2026-09-29,ING04,Heavy Cream,ml,300.0,False
+2026-09-29,ING05,Chocolate Syrup,ml,450.0,False
+2026-09-29,ING06,Vanilla Syrup,ml,350.0,False
+2026-09-29,ING07,Caramel Syrup,ml,340.0,False
+2026-09-29,ING08,Black Tea Bags,each,14.0,False
+2026-09-29,ING09,Green Tea Bags,each,7.0,False
+2026-09-29,ING10,Matcha Powder,g,24.0,False
+2026-09-29,ING11,Granulated Sugar,g,605.0,False
+2026-09-29,ING12,Chai Concentrate,ml,1080.0,False
+2026-09-29,ING13,All-Purpose Flour,g,1140.0,False
+2026-09-29,ING14,Butter,g,670.0,False
+2026-09-29,ING15,Eggs,each,9.5,False
+2026-09-29,ING16,Blueberries,g,570.0,False
+2026-09-29,ING17,Croissant Dough,each,29.0,False
+2026-09-29,ING18,Bagels,each,12.0,False
+2026-09-29,ING19,Cream Cheese,g,480.0,False
+2026-09-29,ING20,Honey,ml,70.0,False
+2026-09-30,ING01,Espresso Beans,g,3096.0,False
+2026-09-30,ING02,Whole Milk,ml,26370.0,False
+2026-09-30,ING03,Oat Milk,ml,4250.0,False
+2026-09-30,ING04,Heavy Cream,ml,280.0,False
+2026-09-30,ING05,Chocolate Syrup,ml,420.0,False
+2026-09-30,ING06,Vanilla Syrup,ml,470.0,False
+2026-09-30,ING07,Caramel Syrup,ml,380.0,False
+2026-09-30,ING08,Black Tea Bags,each,5.0,False
+2026-09-30,ING09,Green Tea Bags,each,6.0,False
+2026-09-30,ING10,Matcha Powder,g,28.0,False
+2026-09-30,ING11,Granulated Sugar,g,420.0,False
+2026-09-30,ING12,Chai Concentrate,ml,1320.0,False
+2026-09-30,ING13,All-Purpose Flour,g,780.0,False
+2026-09-30,ING14,Butter,g,410.0,False
+2026-09-30,ING15,Eggs,each,6.5,False
+2026-09-30,ING16,Blueberries,g,390.0,False
+2026-09-30,ING17,Croissant Dough,each,15.0,False
+2026-09-30,ING18,Bagels,each,12.0,False
+2026-09-30,ING19,Cream Cheese,g,480.0,False
+2026-09-30,ING20,Honey,ml,60.0,False
+2026-10-01,ING01,Espresso Beans,g,2556.0,False
+2026-10-01,ING02,Whole Milk,ml,26080.0,False
+2026-10-01,ING03,Oat Milk,ml,3000.0,False
+2026-10-01,ING04,Heavy Cream,ml,400.0,False
+2026-10-01,ING05,Chocolate Syrup,ml,600.0,False
+2026-10-01,ING06,Vanilla Syrup,ml,450.0,False
+2026-10-01,ING07,Caramel Syrup,ml,220.0,False
+2026-10-01,ING08,Black Tea Bags,each,11.0,False
+2026-10-01,ING09,Green Tea Bags,each,7.0,False
+2026-10-01,ING10,Matcha Powder,g,48.0,False
+2026-10-01,ING11,Granulated Sugar,g,475.0,False
+2026-10-01,ING12,Chai Concentrate,ml,1560.0,False
+2026-10-01,ING13,All-Purpose Flour,g,720.0,False
+2026-10-01,ING14,Butter,g,380.0,False
+2026-10-01,ING15,Eggs,each,6.0,False
+2026-10-01,ING16,Blueberries,g,360.0,False
+2026-10-01,ING17,Croissant Dough,each,14.0,False
+2026-10-01,ING18,Bagels,each,16.0,False
+2026-10-01,ING19,Cream Cheese,g,640.0,False
+2026-10-01,ING20,Honey,ml,70.0,False
+2026-10-02,ING01,Espresso Beans,g,3060.0,False
+2026-10-02,ING02,Whole Milk,ml,27750.0,False
+2026-10-02,ING03,Oat Milk,ml,4000.0,False
+2026-10-02,ING04,Heavy Cream,ml,420.0,False
+2026-10-02,ING05,Chocolate Syrup,ml,630.0,False
+2026-10-02,ING06,Vanilla Syrup,ml,520.0,False
+2026-10-02,ING07,Caramel Syrup,ml,200.0,False
+2026-10-02,ING08,Black Tea Bags,each,9.0,False
+2026-10-02,ING09,Green Tea Bags,each,8.0,False
+2026-10-02,ING10,Matcha Powder,g,24.0,False
+2026-10-02,ING11,Granulated Sugar,g,705.0,False
+2026-10-02,ING12,Chai Concentrate,ml,1440.0,False
+2026-10-02,ING13,All-Purpose Flour,g,1440.0,False
+2026-10-02,ING14,Butter,g,590.0,False
+2026-10-02,ING15,Eggs,each,12.0,False
+2026-10-02,ING16,Blueberries,g,720.0,False
+2026-10-02,ING17,Croissant Dough,each,11.0,False
+2026-10-02,ING18,Bagels,each,17.0,False
+2026-10-02,ING19,Cream Cheese,g,680.0,False
+2026-10-02,ING20,Honey,ml,80.0,False
+2026-10-03,ING01,Espresso Beans,g,3744.0,False
+2026-10-03,ING02,Whole Milk,ml,36750.0,False
+2026-10-03,ING03,Oat Milk,ml,4500.0,False
+2026-10-03,ING04,Heavy Cream,ml,460.0,False
+2026-10-03,ING05,Chocolate Syrup,ml,690.0,False
+2026-10-03,ING06,Vanilla Syrup,ml,570.0,False
+2026-10-03,ING07,Caramel Syrup,ml,300.0,False
+2026-10-03,ING08,Black Tea Bags,each,9.0,False
+2026-10-03,ING09,Green Tea Bags,each,8.0,False
+2026-10-03,ING10,Matcha Powder,g,52.0,False
+2026-10-03,ING11,Granulated Sugar,g,750.0,False
+2026-10-03,ING12,Chai Concentrate,ml,1560.0,False
+2026-10-03,ING13,All-Purpose Flour,g,1380.0,False
+2026-10-03,ING14,Butter,g,850.0,False
+2026-10-03,ING15,Eggs,each,11.5,False
+2026-10-03,ING16,Blueberries,g,690.0,False
+2026-10-03,ING17,Croissant Dough,each,39.0,False
+2026-10-03,ING18,Bagels,each,25.0,False
+2026-10-03,ING19,Cream Cheese,g,1000.0,False
+2026-10-03,ING20,Honey,ml,80.0,False
+2026-10-04,ING01,Espresso Beans,g,3816.0,False
+2026-10-04,ING02,Whole Milk,ml,36090.0,False
+2026-10-04,ING03,Oat Milk,ml,6000.0,False
+2026-10-04,ING04,Heavy Cream,ml,520.0,False
+2026-10-04,ING05,Chocolate Syrup,ml,780.0,False
+2026-10-04,ING06,Vanilla Syrup,ml,620.0,False
+2026-10-04,ING07,Caramel Syrup,ml,360.0,False
+2026-10-04,ING08,Black Tea Bags,each,12.0,False
+2026-10-04,ING09,Green Tea Bags,each,7.0,False
+2026-10-04,ING10,Matcha Powder,g,24.0,False
+2026-10-04,ING11,Granulated Sugar,g,720.0,False
+2026-10-04,ING12,Chai Concentrate,ml,2160.0,False
+2026-10-04,ING13,All-Purpose Flour,g,1440.0,False
+2026-10-04,ING14,Butter,g,850.0,False
+2026-10-04,ING15,Eggs,each,12.0,False
+2026-10-04,ING16,Blueberries,g,720.0,False
+2026-10-04,ING17,Croissant Dough,each,37.0,False
+2026-10-04,ING18,Bagels,each,18.0,False
+2026-10-04,ING19,Cream Cheese,g,720.0,False
+2026-10-04,ING20,Honey,ml,70.0,False
+2026-10-05,ING01,Espresso Beans,g,2502.0,False
+2026-10-05,ING02,Whole Milk,ml,25690.0,False
+2026-10-05,ING03,Oat Milk,ml,2000.0,False
+2026-10-05,ING04,Heavy Cream,ml,200.0,False
+2026-10-05,ING05,Chocolate Syrup,ml,300.0,False
+2026-10-05,ING06,Vanilla Syrup,ml,250.0,False
+2026-10-05,ING07,Caramel Syrup,ml,260.0,False
+2026-10-05,ING08,Black Tea Bags,each,4.0,False
+2026-10-05,ING09,Green Tea Bags,each,6.0,False
+2026-10-05,ING10,Matcha Powder,g,28.0,False
+2026-10-05,ING11,Granulated Sugar,g,390.0,False
+2026-10-05,ING12,Chai Concentrate,ml,1920.0,False
+2026-10-05,ING13,All-Purpose Flour,g,720.0,False
+2026-10-05,ING14,Butter,g,510.0,False
+2026-10-05,ING15,Eggs,each,6.0,False
+2026-10-05,ING16,Blueberries,g,360.0,False
+2026-10-05,ING17,Croissant Dough,each,27.0,False
+2026-10-05,ING18,Bagels,each,11.0,False
+2026-10-05,ING19,Cream Cheese,g,440.0,False
+2026-10-05,ING20,Honey,ml,60.0,False
+2026-10-06,ING01,Espresso Beans,g,2358.0,False
+2026-10-06,ING02,Whole Milk,ml,19580.0,False
+2026-10-06,ING03,Oat Milk,ml,3250.0,False
+2026-10-06,ING04,Heavy Cream,ml,200.0,False
+2026-10-06,ING05,Chocolate Syrup,ml,300.0,False
+2026-10-06,ING06,Vanilla Syrup,ml,290.0,False
+2026-10-06,ING07,Caramel Syrup,ml,220.0,False
+2026-10-06,ING08,Black Tea Bags,each,8.0,False
+2026-10-06,ING09,Green Tea Bags,each,9.0,False
+2026-10-06,ING10,Matcha Powder,g,20.0,False
+2026-10-06,ING11,Granulated Sugar,g,465.0,False
+2026-10-06,ING12,Chai Concentrate,ml,600.0,False
+2026-10-06,ING13,All-Purpose Flour,g,900.0,False
+2026-10-06,ING14,Butter,g,500.0,False
+2026-10-06,ING15,Eggs,each,7.5,False
+2026-10-06,ING16,Blueberries,g,450.0,False
+2026-10-06,ING17,Croissant Dough,each,20.0,False
+2026-10-06,ING18,Bagels,each,8.0,False
+2026-10-06,ING19,Cream Cheese,g,320.0,False
+2026-10-06,ING20,Honey,ml,90.0,False
+2026-10-07,ING01,Espresso Beans,g,2916.0,False
+2026-10-07,ING02,Whole Milk,ml,26830.0,False
+2026-10-07,ING03,Oat Milk,ml,4750.0,False
+2026-10-07,ING04,Heavy Cream,ml,320.0,False
+2026-10-07,ING05,Chocolate Syrup,ml,480.0,False
+2026-10-07,ING06,Vanilla Syrup,ml,430.0,False
+2026-10-07,ING07,Caramel Syrup,ml,220.0,False
+2026-10-07,ING08,Black Tea Bags,each,9.0,False
+2026-10-07,ING09,Green Tea Bags,each,4.0,False
+2026-10-07,ING10,Matcha Powder,g,36.0,False
+2026-10-07,ING11,Granulated Sugar,g,435.0,False
+2026-10-07,ING12,Chai Concentrate,ml,1440.0,False
+2026-10-07,ING13,All-Purpose Flour,g,720.0,False
+2026-10-07,ING14,Butter,g,440.0,False
+2026-10-07,ING15,Eggs,each,6.0,False
+2026-10-07,ING16,Blueberries,g,360.0,False
+2026-10-07,ING17,Croissant Dough,each,20.0,False
+2026-10-07,ING18,Bagels,each,12.0,False
+2026-10-07,ING19,Cream Cheese,g,480.0,False
+2026-10-07,ING20,Honey,ml,40.0,False
+2026-10-08,ING01,Espresso Beans,g,3258.0,False
+2026-10-08,ING02,Whole Milk,ml,32340.0,False
+2026-10-08,ING03,Oat Milk,ml,5250.0,False
+2026-10-08,ING04,Heavy Cream,ml,300.0,False
+2026-10-08,ING05,Chocolate Syrup,ml,450.0,False
+2026-10-08,ING06,Vanilla Syrup,ml,580.0,False
+2026-10-08,ING07,Caramel Syrup,ml,360.0,False
+2026-10-08,ING08,Black Tea Bags,each,6.0,False
+2026-10-08,ING09,Green Tea Bags,each,5.0,False
+2026-10-08,ING10,Matcha Powder,g,44.0,False
+2026-10-08,ING11,Granulated Sugar,g,540.0,False
+2026-10-08,ING12,Chai Concentrate,ml,2040.0,False
+2026-10-08,ING13,All-Purpose Flour,g,960.0,False
+2026-10-08,ING14,Butter,g,570.0,False
+2026-10-08,ING15,Eggs,each,8.0,False
+2026-10-08,ING16,Blueberries,g,480.0,False
+2026-10-08,ING17,Croissant Dough,each,25.0,False
+2026-10-08,ING18,Bagels,each,12.0,False
+2026-10-08,ING19,Cream Cheese,g,480.0,False
+2026-10-08,ING20,Honey,ml,50.0,False
+2026-10-09,ING01,Espresso Beans,g,3492.0,False
+2026-10-09,ING02,Whole Milk,ml,34530.0,False
+2026-10-09,ING03,Oat Milk,ml,3000.0,False
+2026-10-09,ING04,Heavy Cream,ml,320.0,False
+2026-10-09,ING05,Chocolate Syrup,ml,480.0,False
+2026-10-09,ING06,Vanilla Syrup,ml,590.0,False
+2026-10-09,ING07,Caramel Syrup,ml,420.0,False
+2026-10-09,ING08,Black Tea Bags,each,9.0,False
+2026-10-09,ING09,Green Tea Bags,each,8.0,False
+2026-10-09,ING10,Matcha Powder,g,24.0,False
+2026-10-09,ING11,Granulated Sugar,g,630.0,False
+2026-10-09,ING12,Chai Concentrate,ml,1800.0,False
+2026-10-09,ING13,All-Purpose Flour,g,1260.0,False
+2026-10-09,ING14,Butter,g,620.0,False
+2026-10-09,ING15,Eggs,each,10.5,False
+2026-10-09,ING16,Blueberries,g,630.0,False
+2026-10-09,ING17,Croissant Dough,each,20.0,False
+2026-10-09,ING18,Bagels,each,10.0,False
+2026-10-09,ING19,Cream Cheese,g,400.0,False
+2026-10-09,ING20,Honey,ml,80.0,False
+2026-10-10,ING01,Espresso Beans,g,3960.0,False
+2026-10-10,ING02,Whole Milk,ml,39390.0,False
+2026-10-10,ING03,Oat Milk,ml,4000.0,False
+2026-10-10,ING04,Heavy Cream,ml,420.0,False
+2026-10-10,ING05,Chocolate Syrup,ml,630.0,False
+2026-10-10,ING06,Vanilla Syrup,ml,680.0,False
+2026-10-10,ING07,Caramel Syrup,ml,360.0,False
+2026-10-10,ING08,Black Tea Bags,each,14.0,False
+2026-10-10,ING09,Green Tea Bags,each,9.0,False
+2026-10-10,ING10,Matcha Powder,g,40.0,False
+2026-10-10,ING11,Granulated Sugar,g,745.0,False
+2026-10-10,ING12,Chai Concentrate,ml,3000.0,False
+2026-10-10,ING13,All-Purpose Flour,g,1380.0,False
+2026-10-10,ING14,Butter,g,800.0,False
+2026-10-10,ING15,Eggs,each,11.5,False
+2026-10-10,ING16,Blueberries,g,690.0,False
+2026-10-10,ING17,Croissant Dough,each,34.0,False
+2026-10-10,ING18,Bagels,each,24.0,False
+2026-10-10,ING19,Cream Cheese,g,960.0,False
+2026-10-10,ING20,Honey,ml,90.0,False
+2026-10-11,ING01,Espresso Beans,g,3888.0,False
+2026-10-11,ING02,Whole Milk,ml,37570.0,False
+2026-10-11,ING03,Oat Milk,ml,5500.0,False
+2026-10-11,ING04,Heavy Cream,ml,360.0,False
+2026-10-11,ING05,Chocolate Syrup,ml,540.0,False
+2026-10-11,ING06,Vanilla Syrup,ml,640.0,False
+2026-10-11,ING07,Caramel Syrup,ml,280.0,False
+2026-10-11,ING08,Black Tea Bags,each,6.0,False
+2026-10-11,ING09,Green Tea Bags,each,6.0,False
+2026-10-11,ING10,Matcha Powder,g,44.0,False
+2026-10-11,ING11,Granulated Sugar,g,665.0,False
+2026-10-11,ING12,Chai Concentrate,ml,1800.0,False
+2026-10-11,ING13,All-Purpose Flour,g,1260.0,False
+2026-10-11,ING14,Butter,g,730.0,False
+2026-10-11,ING15,Eggs,each,10.5,False
+2026-10-11,ING16,Blueberries,g,630.0,False
+2026-10-11,ING17,Croissant Dough,each,31.0,False
+2026-10-11,ING18,Bagels,each,20.0,False
+2026-10-11,ING19,Cream Cheese,g,800.0,False
+2026-10-11,ING20,Honey,ml,60.0,False
+2026-10-12,ING01,Espresso Beans,g,2538.0,False
+2026-10-12,ING02,Whole Milk,ml,24050.0,False
+2026-10-12,ING03,Oat Milk,ml,3250.0,False
+2026-10-12,ING04,Heavy Cream,ml,240.0,False
+2026-10-12,ING05,Chocolate Syrup,ml,360.0,False
+2026-10-12,ING06,Vanilla Syrup,ml,380.0,False
+2026-10-12,ING07,Caramel Syrup,ml,200.0,False
+2026-10-12,ING08,Black Tea Bags,each,7.0,False
+2026-10-12,ING09,Green Tea Bags,each,6.0,False
+2026-10-12,ING10,Matcha Powder,g,28.0,False
+2026-10-12,ING11,Granulated Sugar,g,455.0,False
+2026-10-12,ING12,Chai Concentrate,ml,1800.0,False
+2026-10-12,ING13,All-Purpose Flour,g,840.0,False
+2026-10-12,ING14,Butter,g,520.0,False
+2026-10-12,ING15,Eggs,each,7.0,False
+2026-10-12,ING16,Blueberries,g,420.0,False
+2026-10-12,ING17,Croissant Dough,each,24.0,False
+2026-10-12,ING18,Bagels,each,11.0,False
+2026-10-12,ING19,Cream Cheese,g,440.0,False
+2026-10-12,ING20,Honey,ml,60.0,False
+2026-10-13,ING01,Espresso Beans,g,2646.0,False
+2026-10-13,ING02,Whole Milk,ml,22720.0,False
+2026-10-13,ING03,Oat Milk,ml,6000.0,False
+2026-10-13,ING04,Heavy Cream,ml,240.0,False
+2026-10-13,ING05,Chocolate Syrup,ml,360.0,False
+2026-10-13,ING06,Vanilla Syrup,ml,190.0,False
+2026-10-13,ING07,Caramel Syrup,ml,180.0,False
+2026-10-13,ING08,Black Tea Bags,each,8.0,False
+2026-10-13,ING09,Green Tea Bags,each,5.0,False
+2026-10-13,ING10,Matcha Powder,g,28.0,False
+2026-10-13,ING11,Granulated Sugar,g,510.0,False
+2026-10-13,ING12,Chai Concentrate,ml,1920.0,False
+2026-10-13,ING13,All-Purpose Flour,g,960.0,False
+2026-10-13,ING14,Butter,g,550.0,False
+2026-10-13,ING15,Eggs,each,8.0,False
+2026-10-13,ING16,Blueberries,g,480.0,False
+2026-10-13,ING17,Croissant Dough,each,23.0,False
+2026-10-13,ING18,Bagels,each,6.0,False
+2026-10-13,ING19,Cream Cheese,g,240.0,False
+2026-10-13,ING20,Honey,ml,50.0,False
+2026-10-14,ING01,Espresso Beans,g,2898.0,False
+2026-10-14,ING02,Whole Milk,ml,24940.0,False
+2026-10-14,ING03,Oat Milk,ml,4750.0,False
+2026-10-14,ING04,Heavy Cream,ml,240.0,False
+2026-10-14,ING05,Chocolate Syrup,ml,360.0,False
+2026-10-14,ING06,Vanilla Syrup,ml,560.0,False
+2026-10-14,ING07,Caramel Syrup,ml,360.0,False
+2026-10-14,ING08,Black Tea Bags,each,7.0,False
+2026-10-14,ING09,Green Tea Bags,each,5.0,False
+2026-10-14,ING10,Matcha Powder,g,28.0,False
+2026-10-14,ING11,Granulated Sugar,g,480.0,False
+2026-10-14,ING12,Chai Concentrate,ml,1080.0,False
+2026-10-14,ING13,All-Purpose Flour,g,900.0,False
+2026-10-14,ING14,Butter,g,520.0,False
+2026-10-14,ING15,Eggs,each,7.5,False
+2026-10-14,ING16,Blueberries,g,450.0,False
+2026-10-14,ING17,Croissant Dough,each,22.0,False
+2026-10-14,ING18,Bagels,each,18.0,False
+2026-10-14,ING19,Cream Cheese,g,720.0,False
+2026-10-14,ING20,Honey,ml,50.0,False
+2026-10-15,ING01,Espresso Beans,g,3150.0,False
+2026-10-15,ING02,Whole Milk,ml,28290.0,False
+2026-10-15,ING03,Oat Milk,ml,5000.0,False
+2026-10-15,ING04,Heavy Cream,ml,280.0,False
+2026-10-15,ING05,Chocolate Syrup,ml,420.0,False
+2026-10-15,ING06,Vanilla Syrup,ml,400.0,False
+2026-10-15,ING07,Caramel Syrup,ml,360.0,False
+2026-10-15,ING08,Black Tea Bags,each,6.0,False
+2026-10-15,ING09,Green Tea Bags,each,4.0,False
+2026-10-15,ING10,Matcha Powder,g,44.0,False
+2026-10-15,ING11,Granulated Sugar,g,615.0,False
+2026-10-15,ING12,Chai Concentrate,ml,1200.0,False
+2026-10-15,ING13,All-Purpose Flour,g,1140.0,False
+2026-10-15,ING14,Butter,g,550.0,False
+2026-10-15,ING15,Eggs,each,9.5,False
+2026-10-15,ING16,Blueberries,g,570.0,False
+2026-10-15,ING17,Croissant Dough,each,17.0,False
+2026-10-15,ING18,Bagels,each,14.0,False
+2026-10-15,ING19,Cream Cheese,g,560.0,False
+2026-10-15,ING20,Honey,ml,40.0,False
+2026-10-16,ING01,Espresso Beans,g,2862.0,False
+2026-10-16,ING02,Whole Milk,ml,27940.0,False
+2026-10-16,ING03,Oat Milk,ml,3000.0,False
+2026-10-16,ING04,Heavy Cream,ml,200.0,False
+2026-10-16,ING05,Chocolate Syrup,ml,300.0,False
+2026-10-16,ING06,Vanilla Syrup,ml,530.0,False
+2026-10-16,ING07,Caramel Syrup,ml,260.0,False
+2026-10-16,ING08,Black Tea Bags,each,9.0,False
+2026-10-16,ING09,Green Tea Bags,each,11.0,False
+2026-10-16,ING10,Matcha Powder,g,32.0,False
+2026-10-16,ING11,Granulated Sugar,g,475.0,False
+2026-10-16,ING12,Chai Concentrate,ml,1920.0,False
+2026-10-16,ING13,All-Purpose Flour,g,840.0,False
+2026-10-16,ING14,Butter,g,500.0,False
+2026-10-16,ING15,Eggs,each,7.0,False
+2026-10-16,ING16,Blueberries,g,420.0,False
+2026-10-16,ING17,Croissant Dough,each,22.0,False
+2026-10-16,ING18,Bagels,each,16.0,False
+2026-10-16,ING19,Cream Cheese,g,640.0,False
+2026-10-16,ING20,Honey,ml,110.0,False
+2026-10-17,ING01,Espresso Beans,g,3852.0,False
+2026-10-17,ING02,Whole Milk,ml,40210.0,False
+2026-10-17,ING03,Oat Milk,ml,4000.0,False
+2026-10-17,ING04,Heavy Cream,ml,320.0,False
+2026-10-17,ING05,Chocolate Syrup,ml,480.0,False
+2026-10-17,ING06,Vanilla Syrup,ml,830.0,False
+2026-10-17,ING07,Caramel Syrup,ml,340.0,False
+2026-10-17,ING08,Black Tea Bags,each,8.0,False
+2026-10-17,ING09,Green Tea Bags,each,6.0,False
+2026-10-17,ING10,Matcha Powder,g,72.0,False
+2026-10-17,ING11,Granulated Sugar,g,845.0,False
+2026-10-17,ING12,Chai Concentrate,ml,2400.0,False
+2026-10-17,ING13,All-Purpose Flour,g,1500.0,False
+2026-10-17,ING14,Butter,g,840.0,False
+2026-10-17,ING15,Eggs,each,12.5,False
+2026-10-17,ING16,Blueberries,g,750.0,False
+2026-10-17,ING17,Croissant Dough,each,34.0,False
+2026-10-17,ING18,Bagels,each,25.0,False
+2026-10-17,ING19,Cream Cheese,g,1000.0,False
+2026-10-17,ING20,Honey,ml,60.0,False
+2026-10-18,ING01,Espresso Beans,g,3834.0,False
+2026-10-18,ING02,Whole Milk,ml,34420.0,False
+2026-10-18,ING03,Oat Milk,ml,7250.0,False
+2026-10-18,ING04,Heavy Cream,ml,300.0,False
+2026-10-18,ING05,Chocolate Syrup,ml,450.0,False
+2026-10-18,ING06,Vanilla Syrup,ml,610.0,False
+2026-10-18,ING07,Caramel Syrup,ml,380.0,False
+2026-10-18,ING08,Black Tea Bags,each,8.0,False
+2026-10-18,ING09,Green Tea Bags,each,5.0,False
+2026-10-18,ING10,Matcha Powder,g,60.0,False
+2026-10-18,ING11,Granulated Sugar,g,840.0,False
+2026-10-18,ING12,Chai Concentrate,ml,1800.0,False
+2026-10-18,ING13,All-Purpose Flour,g,1560.0,False
+2026-10-18,ING14,Butter,g,730.0,False
+2026-10-18,ING15,Eggs,each,13.0,False
+2026-10-18,ING16,Blueberries,g,780.0,False
+2026-10-18,ING17,Croissant Dough,each,21.0,False
+2026-10-18,ING18,Bagels,each,15.0,False
+2026-10-18,ING19,Cream Cheese,g,600.0,False
+2026-10-18,ING20,Honey,ml,50.0,False
+2026-10-19,ING01,Espresso Beans,g,2880.0,False
+2026-10-19,ING02,Whole Milk,ml,25500.0,False
+2026-10-19,ING03,Oat Milk,ml,4000.0,False
+2026-10-19,ING04,Heavy Cream,ml,200.0,False
+2026-10-19,ING05,Chocolate Syrup,ml,300.0,False
+2026-10-19,ING06,Vanilla Syrup,ml,480.0,False
+2026-10-19,ING07,Caramel Syrup,ml,200.0,False
+2026-10-19,ING08,Black Tea Bags,each,11.0,False
+2026-10-19,ING09,Green Tea Bags,each,4.0,False
+2026-10-19,ING10,Matcha Powder,g,20.0,False
+2026-10-19,ING11,Granulated Sugar,g,505.0,False
+2026-10-19,ING12,Chai Concentrate,ml,1080.0,False
+2026-10-19,ING13,All-Purpose Flour,g,960.0,False
+2026-10-19,ING14,Butter,g,570.0,False
+2026-10-19,ING15,Eggs,each,8.0,False
+2026-10-19,ING16,Blueberries,g,480.0,False
+2026-10-19,ING17,Croissant Dough,each,25.0,False
+2026-10-19,ING18,Bagels,each,6.0,False
+2026-10-19,ING19,Cream Cheese,g,240.0,False
+2026-10-19,ING20,Honey,ml,40.0,False
+2026-10-20,ING01,Espresso Beans,g,2880.0,False
+2026-10-20,ING02,Whole Milk,ml,31390.0,False
+2026-10-20,ING03,Oat Milk,ml,1000.0,False
+2026-10-20,ING04,Heavy Cream,ml,400.0,False
+2026-10-20,ING05,Chocolate Syrup,ml,600.0,False
+2026-10-20,ING06,Vanilla Syrup,ml,470.0,False
+2026-10-20,ING07,Caramel Syrup,ml,460.0,False
+2026-10-20,ING08,Black Tea Bags,each,6.0,False
+2026-10-20,ING09,Green Tea Bags,each,7.0,False
+2026-10-20,ING10,Matcha Powder,g,48.0,False
+2026-10-20,ING11,Granulated Sugar,g,525.0,False
+2026-10-20,ING12,Chai Concentrate,ml,1560.0,False
+2026-10-20,ING13,All-Purpose Flour,g,900.0,False
+2026-10-20,ING14,Butter,g,510.0,False
+2026-10-20,ING15,Eggs,each,7.5,False
+2026-10-20,ING16,Blueberries,g,450.0,False
+2026-10-20,ING17,Croissant Dough,each,21.0,False
+2026-10-20,ING18,Bagels,each,10.0,False
+2026-10-20,ING19,Cream Cheese,g,400.0,False
+2026-10-20,ING20,Honey,ml,70.0,False
+2026-10-21,ING01,Espresso Beans,g,2682.0,False
+2026-10-21,ING02,Whole Milk,ml,24630.0,False
+2026-10-21,ING03,Oat Milk,ml,3000.0,False
+2026-10-21,ING04,Heavy Cream,ml,220.0,False
+2026-10-21,ING05,Chocolate Syrup,ml,330.0,False
+2026-10-21,ING06,Vanilla Syrup,ml,400.0,False
+2026-10-21,ING07,Caramel Syrup,ml,320.0,False
+2026-10-21,ING08,Black Tea Bags,each,9.0,False
+2026-10-21,ING09,Green Tea Bags,each,10.0,False
+2026-10-21,ING10,Matcha Powder,g,36.0,False
+2026-10-21,ING11,Granulated Sugar,g,585.0,False
+2026-10-21,ING12,Chai Concentrate,ml,1080.0,False
+2026-10-21,ING13,All-Purpose Flour,g,1080.0,False
+2026-10-21,ING14,Butter,g,580.0,False
+2026-10-21,ING15,Eggs,each,9.0,False
+2026-10-21,ING16,Blueberries,g,540.0,False
+2026-10-21,ING17,Croissant Dough,each,22.0,False
+2026-10-21,ING18,Bagels,each,14.0,False
+2026-10-21,ING19,Cream Cheese,g,560.0,False
+2026-10-21,ING20,Honey,ml,100.0,False
+2026-10-22,ING01,Espresso Beans,g,2970.0,False
+2026-10-22,ING02,Whole Milk,ml,28630.0,False
+2026-10-22,ING03,Oat Milk,ml,3500.0,False
+2026-10-22,ING04,Heavy Cream,ml,220.0,False
+2026-10-22,ING05,Chocolate Syrup,ml,330.0,False
+2026-10-22,ING06,Vanilla Syrup,ml,400.0,False
+2026-10-22,ING07,Caramel Syrup,ml,320.0,False
+2026-10-22,ING08,Black Tea Bags,each,7.0,False
+2026-10-22,ING09,Green Tea Bags,each,10.0,False
+2026-10-22,ING10,Matcha Powder,g,56.0,False
+2026-10-22,ING11,Granulated Sugar,g,550.0,False
+2026-10-22,ING12,Chai Concentrate,ml,1680.0,False
+2026-10-22,ING13,All-Purpose Flour,g,900.0,False
+2026-10-22,ING14,Butter,g,420.0,False
+2026-10-22,ING15,Eggs,each,7.5,False
+2026-10-22,ING16,Blueberries,g,450.0,False
+2026-10-22,ING17,Croissant Dough,each,12.0,False
+2026-10-22,ING18,Bagels,each,17.0,False
+2026-10-22,ING19,Cream Cheese,g,680.0,False
+2026-10-22,ING20,Honey,ml,100.0,False
+2026-10-23,ING01,Espresso Beans,g,2952.0,False
+2026-10-23,ING02,Whole Milk,ml,29980.0,False
+2026-10-23,ING03,Oat Milk,ml,2750.0,False
+2026-10-23,ING04,Heavy Cream,ml,240.0,False
+2026-10-23,ING05,Chocolate Syrup,ml,360.0,False
+2026-10-23,ING06,Vanilla Syrup,ml,520.0,False
+2026-10-23,ING07,Caramel Syrup,ml,320.0,False
+2026-10-23,ING08,Black Tea Bags,each,7.0,False
+2026-10-23,ING09,Green Tea Bags,each,4.0,False
+2026-10-23,ING10,Matcha Powder,g,48.0,False
+2026-10-23,ING11,Granulated Sugar,g,755.0,False
+2026-10-23,ING12,Chai Concentrate,ml,2280.0,False
+2026-10-23,ING13,All-Purpose Flour,g,1440.0,False
+2026-10-23,ING14,Butter,g,740.0,False
+2026-10-23,ING15,Eggs,each,12.0,False
+2026-10-23,ING16,Blueberries,g,720.0,False
+2026-10-23,ING17,Croissant Dough,each,26.0,False
+2026-10-23,ING18,Bagels,each,16.0,False
+2026-10-23,ING19,Cream Cheese,g,640.0,False
+2026-10-23,ING20,Honey,ml,40.0,False
+2026-10-24,ING01,Espresso Beans,g,4086.0,False
+2026-10-24,ING02,Whole Milk,ml,36570.0,False
+2026-10-24,ING03,Oat Milk,ml,6250.0,False
+2026-10-24,ING04,Heavy Cream,ml,540.0,False
+2026-10-24,ING05,Chocolate Syrup,ml,810.0,False
+2026-10-24,ING06,Vanilla Syrup,ml,590.0,False
+2026-10-24,ING07,Caramel Syrup,ml,380.0,False
+2026-10-24,ING08,Black Tea Bags,each,14.0,False
+2026-10-24,ING09,Green Tea Bags,each,7.0,False
+2026-10-24,ING10,Matcha Powder,g,48.0,False
+2026-10-24,ING11,Granulated Sugar,g,665.0,False
+2026-10-24,ING12,Chai Concentrate,ml,1920.0,False
+2026-10-24,ING13,All-Purpose Flour,g,1140.0,False
+2026-10-24,ING14,Butter,g,700.0,False
+2026-10-24,ING15,Eggs,each,9.5,False
+2026-10-24,ING16,Blueberries,g,570.0,False
+2026-10-24,ING17,Croissant Dough,each,32.0,False
+2026-10-24,ING18,Bagels,each,22.0,False
+2026-10-24,ING19,Cream Cheese,g,880.0,False
+2026-10-24,ING20,Honey,ml,70.0,False
+2026-10-25,ING01,Espresso Beans,g,3582.0,False
+2026-10-25,ING02,Whole Milk,ml,33220.0,False
+2026-10-25,ING03,Oat Milk,ml,5250.0,False
+2026-10-25,ING04,Heavy Cream,ml,440.0,False
+2026-10-25,ING05,Chocolate Syrup,ml,660.0,False
+2026-10-25,ING06,Vanilla Syrup,ml,700.0,False
+2026-10-25,ING07,Caramel Syrup,ml,480.0,False
+2026-10-25,ING08,Black Tea Bags,each,13.0,False
+2026-10-25,ING09,Green Tea Bags,each,7.0,False
+2026-10-25,ING10,Matcha Powder,g,32.0,False
+2026-10-25,ING11,Granulated Sugar,g,970.0,False
+2026-10-25,ING12,Chai Concentrate,ml,1560.0,False
+2026-10-25,ING13,All-Purpose Flour,g,1980.0,False
+2026-10-25,ING14,Butter,g,900.0,False
+2026-10-25,ING15,Eggs,each,16.5,False
+2026-10-25,ING16,Blueberries,g,990.0,False
+2026-10-25,ING17,Croissant Dough,each,24.0,False
+2026-10-25,ING18,Bagels,each,12.0,False
+2026-10-25,ING19,Cream Cheese,g,480.0,False
+2026-10-25,ING20,Honey,ml,70.0,False
+2026-10-26,ING01,Espresso Beans,g,2628.0,False
+2026-10-26,ING02,Whole Milk,ml,23650.0,False
+2026-10-26,ING03,Oat Milk,ml,3000.0,False
+2026-10-26,ING04,Heavy Cream,ml,460.0,False
+2026-10-26,ING05,Chocolate Syrup,ml,690.0,False
+2026-10-26,ING06,Vanilla Syrup,ml,310.0,False
+2026-10-26,ING07,Caramel Syrup,ml,100.0,False
+2026-10-26,ING08,Black Tea Bags,each,9.0,False
+2026-10-26,ING09,Green Tea Bags,each,8.0,False
+2026-10-26,ING10,Matcha Powder,g,28.0,False
+2026-10-26,ING11,Granulated Sugar,g,365.0,False
+2026-10-26,ING12,Chai Concentrate,ml,840.0,False
+2026-10-26,ING13,All-Purpose Flour,g,600.0,False
+2026-10-26,ING14,Butter,g,340.0,False
+2026-10-26,ING15,Eggs,each,5.0,False
+2026-10-26,ING16,Blueberries,g,300.0,False
+2026-10-26,ING17,Croissant Dough,each,14.0,False
+2026-10-26,ING18,Bagels,each,11.0,False
+2026-10-26,ING19,Cream Cheese,g,440.0,False
+2026-10-26,ING20,Honey,ml,80.0,False
+2026-10-27,ING01,Espresso Beans,g,2628.0,False
+2026-10-27,ING02,Whole Milk,ml,27690.0,False
+2026-10-27,ING03,Oat Milk,ml,4750.0,False
+2026-10-27,ING04,Heavy Cream,ml,220.0,False
+2026-10-27,ING05,Chocolate Syrup,ml,330.0,False
+2026-10-27,ING06,Vanilla Syrup,ml,470.0,False
+2026-10-27,ING07,Caramel Syrup,ml,260.0,False
+2026-10-27,ING08,Black Tea Bags,each,3.0,False
+2026-10-27,ING09,Green Tea Bags,each,8.0,False
+2026-10-27,ING10,Matcha Powder,g,36.0,False
+2026-10-27,ING11,Granulated Sugar,g,505.0,False
+2026-10-27,ING12,Chai Concentrate,ml,1560.0,False
+2026-10-27,ING13,All-Purpose Flour,g,960.0,False
+2026-10-27,ING14,Butter,g,560.0,False
+2026-10-27,ING15,Eggs,each,8.0,False
+2026-10-27,ING16,Blueberries,g,480.0,False
+2026-10-27,ING17,Croissant Dough,each,24.0,False
+2026-10-27,ING18,Bagels,each,8.0,False
+2026-10-27,ING19,Cream Cheese,g,320.0,False
+2026-10-27,ING20,Honey,ml,80.0,False
+2026-10-28,ING01,Espresso Beans,g,2718.0,False
+2026-10-28,ING02,Whole Milk,ml,27010.0,False
+2026-10-28,ING03,Oat Milk,ml,5000.0,False
+2026-10-28,ING04,Heavy Cream,ml,260.0,False
+2026-10-28,ING05,Chocolate Syrup,ml,390.0,False
+2026-10-28,ING06,Vanilla Syrup,ml,600.0,False
+2026-10-28,ING07,Caramel Syrup,ml,240.0,False
+2026-10-28,ING08,Black Tea Bags,each,7.0,False
+2026-10-28,ING09,Green Tea Bags,each,9.0,False
+2026-10-28,ING10,Matcha Powder,g,40.0,False
+2026-10-28,ING11,Granulated Sugar,g,360.0,False
+2026-10-28,ING12,Chai Concentrate,ml,1920.0,False
+2026-10-28,ING13,All-Purpose Flour,g,540.0,False
+2026-10-28,ING14,Butter,g,340.0,False
+2026-10-28,ING15,Eggs,each,4.5,False
+2026-10-28,ING16,Blueberries,g,270.0,False
+2026-10-28,ING17,Croissant Dough,each,16.0,False
+2026-10-28,ING18,Bagels,each,12.0,False
+2026-10-28,ING19,Cream Cheese,g,480.0,False
+2026-10-28,ING20,Honey,ml,90.0,False
+2026-10-29,ING01,Espresso Beans,g,2916.0,False
+2026-10-29,ING02,Whole Milk,ml,26480.0,False
+2026-10-29,ING03,Oat Milk,ml,4500.0,False
+2026-10-29,ING04,Heavy Cream,ml,200.0,False
+2026-10-29,ING05,Chocolate Syrup,ml,300.0,False
+2026-10-29,ING06,Vanilla Syrup,ml,490.0,False
+2026-10-29,ING07,Caramel Syrup,ml,220.0,False
+2026-10-29,ING08,Black Tea Bags,each,6.0,False
+2026-10-29,ING09,Green Tea Bags,each,5.0,False
+2026-10-29,ING10,Matcha Powder,g,24.0,False
+2026-10-29,ING11,Granulated Sugar,g,540.0,False
+2026-10-29,ING12,Chai Concentrate,ml,1920.0,False
+2026-10-29,ING13,All-Purpose Flour,g,1080.0,False
+2026-10-29,ING14,Butter,g,610.0,False
+2026-10-29,ING15,Eggs,each,9.0,False
+2026-10-29,ING16,Blueberries,g,540.0,False
+2026-10-29,ING17,Croissant Dough,each,25.0,False
+2026-10-29,ING18,Bagels,each,15.0,False
+2026-10-29,ING19,Cream Cheese,g,600.0,False
+2026-10-29,ING20,Honey,ml,50.0,False
+2026-10-30,ING01,Espresso Beans,g,3042.0,False
+2026-10-30,ING02,Whole Milk,ml,30350.0,False
+2026-10-30,ING03,Oat Milk,ml,4250.0,False
+2026-10-30,ING04,Heavy Cream,ml,320.0,False
+2026-10-30,ING05,Chocolate Syrup,ml,480.0,False
+2026-10-30,ING06,Vanilla Syrup,ml,520.0,False
+2026-10-30,ING07,Caramel Syrup,ml,200.0,False
+2026-10-30,ING08,Black Tea Bags,each,8.0,False
+2026-10-30,ING09,Green Tea Bags,each,9.0,False
+2026-10-30,ING10,Matcha Powder,g,52.0,False
+2026-10-30,ING11,Granulated Sugar,g,620.0,False
+2026-10-30,ING12,Chai Concentrate,ml,1920.0,False
+2026-10-30,ING13,All-Purpose Flour,g,1080.0,False
+2026-10-30,ING14,Butter,g,670.0,False
+2026-10-30,ING15,Eggs,each,9.0,False
+2026-10-30,ING16,Blueberries,g,540.0,False
+2026-10-30,ING17,Croissant Dough,each,31.0,False
+2026-10-30,ING18,Bagels,each,13.0,False
+2026-10-30,ING19,Cream Cheese,g,520.0,False
+2026-10-30,ING20,Honey,ml,90.0,False
+2026-10-31,ING01,Espresso Beans,g,3456.0,False
+2026-10-31,ING02,Whole Milk,ml,31720.0,False
+2026-10-31,ING03,Oat Milk,ml,4750.0,False
+2026-10-31,ING04,Heavy Cream,ml,280.0,False
+2026-10-31,ING05,Chocolate Syrup,ml,420.0,False
+2026-10-31,ING06,Vanilla Syrup,ml,520.0,False
+2026-10-31,ING07,Caramel Syrup,ml,280.0,False
+2026-10-31,ING08,Black Tea Bags,each,15.0,False
+2026-10-31,ING09,Green Tea Bags,each,7.0,False
+2026-10-31,ING10,Matcha Powder,g,84.0,False
+2026-10-31,ING11,Granulated Sugar,g,860.0,False
+2026-10-31,ING12,Chai Concentrate,ml,2160.0,False
+2026-10-31,ING13,All-Purpose Flour,g,1380.0,False
+2026-10-31,ING14,Butter,g,850.0,False
+2026-10-31,ING15,Eggs,each,11.5,False
+2026-10-31,ING16,Blueberries,g,690.0,False
+2026-10-31,ING17,Croissant Dough,each,39.0,False
+2026-10-31,ING18,Bagels,each,17.0,False
+2026-10-31,ING19,Cream Cheese,g,680.0,False
+2026-10-31,ING20,Honey,ml,70.0,False
+2026-11-01,ING01,Espresso Beans,g,3384.0,False
+2026-11-01,ING02,Whole Milk,ml,31500.0,False
+2026-11-01,ING03,Oat Milk,ml,6000.0,False
+2026-11-01,ING04,Heavy Cream,ml,380.0,False
+2026-11-01,ING05,Chocolate Syrup,ml,570.0,False
+2026-11-01,ING06,Vanilla Syrup,ml,520.0,False
+2026-11-01,ING07,Caramel Syrup,ml,400.0,False
+2026-11-01,ING08,Black Tea Bags,each,12.0,False
+2026-11-01,ING09,Green Tea Bags,each,12.0,False
+2026-11-01,ING10,Matcha Powder,g,44.0,False
+2026-11-01,ING11,Granulated Sugar,g,695.0,False
+2026-11-01,ING12,Chai Concentrate,ml,2040.0,False
+2026-11-01,ING13,All-Purpose Flour,g,1260.0,False
+2026-11-01,ING14,Butter,g,760.0,False
+2026-11-01,ING15,Eggs,each,10.5,False
+2026-11-01,ING16,Blueberries,g,630.0,False
+2026-11-01,ING17,Croissant Dough,each,34.0,False
+2026-11-01,ING18,Bagels,each,20.0,False
+2026-11-01,ING19,Cream Cheese,g,800.0,False
+2026-11-01,ING20,Honey,ml,120.0,False
+2026-11-02,ING01,Espresso Beans,g,2376.0,False
+2026-11-02,ING02,Whole Milk,ml,25450.0,False
+2026-11-02,ING03,Oat Milk,ml,2500.0,False
+2026-11-02,ING04,Heavy Cream,ml,260.0,False
+2026-11-02,ING05,Chocolate Syrup,ml,390.0,False
+2026-11-02,ING06,Vanilla Syrup,ml,320.0,False
+2026-11-02,ING07,Caramel Syrup,ml,200.0,False
+2026-11-02,ING08,Black Tea Bags,each,8.0,False
+2026-11-02,ING09,Green Tea Bags,each,9.0,False
+2026-11-02,ING10,Matcha Powder,g,48.0,False
+2026-11-02,ING11,Granulated Sugar,g,560.0,False
+2026-11-02,ING12,Chai Concentrate,ml,1680.0,False
+2026-11-02,ING13,All-Purpose Flour,g,960.0,False
+2026-11-02,ING14,Butter,g,450.0,False
+2026-11-02,ING15,Eggs,each,8.0,False
+2026-11-02,ING16,Blueberries,g,480.0,False
+2026-11-02,ING17,Croissant Dough,each,13.0,False
+2026-11-02,ING18,Bagels,each,12.0,False
+2026-11-02,ING19,Cream Cheese,g,480.0,False
+2026-11-02,ING20,Honey,ml,90.0,False
+2026-11-03,ING01,Espresso Beans,g,2088.0,False
+2026-11-03,ING02,Whole Milk,ml,20320.0,False
+2026-11-03,ING03,Oat Milk,ml,1750.0,False
+2026-11-03,ING04,Heavy Cream,ml,200.0,False
+2026-11-03,ING05,Chocolate Syrup,ml,300.0,False
+2026-11-03,ING06,Vanilla Syrup,ml,360.0,False
+2026-11-03,ING07,Caramel Syrup,ml,280.0,False
+2026-11-03,ING08,Black Tea Bags,each,12.0,False
+2026-11-03,ING09,Green Tea Bags,each,9.0,False
+2026-11-03,ING10,Matcha Powder,g,32.0,False
+2026-11-03,ING11,Granulated Sugar,g,440.0,False
+2026-11-03,ING12,Chai Concentrate,ml,1080.0,False
+2026-11-03,ING13,All-Purpose Flour,g,720.0,False
+2026-11-03,ING14,Butter,g,490.0,False
+2026-11-03,ING15,Eggs,each,6.0,False
+2026-11-03,ING16,Blueberries,g,360.0,False
+2026-11-03,ING17,Croissant Dough,each,25.0,False
+2026-11-03,ING18,Bagels,each,7.0,False
+2026-11-03,ING19,Cream Cheese,g,280.0,False
+2026-11-03,ING20,Honey,ml,90.0,False
+2026-11-04,ING01,Espresso Beans,g,2610.0,False
+2026-11-04,ING02,Whole Milk,ml,26330.0,False
+2026-11-04,ING03,Oat Milk,ml,3250.0,False
+2026-11-04,ING04,Heavy Cream,ml,440.0,False
+2026-11-04,ING05,Chocolate Syrup,ml,660.0,False
+2026-11-04,ING06,Vanilla Syrup,ml,360.0,False
+2026-11-04,ING07,Caramel Syrup,ml,120.0,False
+2026-11-04,ING08,Black Tea Bags,each,6.0,False
+2026-11-04,ING09,Green Tea Bags,each,12.0,False
+2026-11-04,ING10,Matcha Powder,g,40.0,False
+2026-11-04,ING11,Granulated Sugar,g,505.0,False
+2026-11-04,ING12,Chai Concentrate,ml,1800.0,False
+2026-11-04,ING13,All-Purpose Flour,g,900.0,False
+2026-11-04,ING14,Butter,g,560.0,False
+2026-11-04,ING15,Eggs,each,7.5,False
+2026-11-04,ING16,Blueberries,g,450.0,False
+2026-11-04,ING17,Croissant Dough,each,26.0,False
+2026-11-04,ING18,Bagels,each,14.0,False
+2026-11-04,ING19,Cream Cheese,g,560.0,False
+2026-11-04,ING20,Honey,ml,120.0,False
+2026-11-05,ING01,Espresso Beans,g,2952.0,False
+2026-11-05,ING02,Whole Milk,ml,28500.0,False
+2026-11-05,ING03,Oat Milk,ml,3750.0,False
+2026-11-05,ING04,Heavy Cream,ml,160.0,False
+2026-11-05,ING05,Chocolate Syrup,ml,240.0,False
+2026-11-05,ING06,Vanilla Syrup,ml,580.0,False
+2026-11-05,ING07,Caramel Syrup,ml,400.0,False
+2026-11-05,ING08,Black Tea Bags,each,7.0,False
+2026-11-05,ING09,Green Tea Bags,each,12.0,False
+2026-11-05,ING10,Matcha Powder,g,40.0,False
+2026-11-05,ING11,Granulated Sugar,g,685.0,False
+2026-11-05,ING12,Chai Concentrate,ml,1200.0,False
+2026-11-05,ING13,All-Purpose Flour,g,1320.0,False
+2026-11-05,ING14,Butter,g,620.0,False
+2026-11-05,ING15,Eggs,each,11.0,False
+2026-11-05,ING16,Blueberries,g,660.0,False
+2026-11-05,ING17,Croissant Dough,each,18.0,False
+2026-11-05,ING18,Bagels,each,13.0,False
+2026-11-05,ING19,Cream Cheese,g,520.0,False
+2026-11-05,ING20,Honey,ml,120.0,False
+2026-11-06,ING01,Espresso Beans,g,3042.0,False
+2026-11-06,ING02,Whole Milk,ml,29770.0,False
+2026-11-06,ING03,Oat Milk,ml,5000.0,False
+2026-11-06,ING04,Heavy Cream,ml,260.0,False
+2026-11-06,ING05,Chocolate Syrup,ml,390.0,False
+2026-11-06,ING06,Vanilla Syrup,ml,570.0,False
+2026-11-06,ING07,Caramel Syrup,ml,380.0,False
+2026-11-06,ING08,Black Tea Bags,each,12.0,False
+2026-11-06,ING09,Green Tea Bags,each,9.0,False
+2026-11-06,ING10,Matcha Powder,g,36.0,False
+2026-11-06,ING11,Granulated Sugar,g,525.0,False
+2026-11-06,ING12,Chai Concentrate,ml,1680.0,False
+2026-11-06,ING13,All-Purpose Flour,g,900.0,False
+2026-11-06,ING14,Butter,g,580.0,False
+2026-11-06,ING15,Eggs,each,7.5,False
+2026-11-06,ING16,Blueberries,g,450.0,False
+2026-11-06,ING17,Croissant Dough,each,28.0,False
+2026-11-06,ING18,Bagels,each,20.0,False
+2026-11-06,ING19,Cream Cheese,g,800.0,False
+2026-11-06,ING20,Honey,ml,90.0,False
+2026-11-07,ING01,Espresso Beans,g,3600.0,False
+2026-11-07,ING02,Whole Milk,ml,36460.0,False
+2026-11-07,ING03,Oat Milk,ml,4500.0,False
+2026-11-07,ING04,Heavy Cream,ml,320.0,False
+2026-11-07,ING05,Chocolate Syrup,ml,480.0,False
+2026-11-07,ING06,Vanilla Syrup,ml,750.0,False
+2026-11-07,ING07,Caramel Syrup,ml,340.0,False
+2026-11-07,ING08,Black Tea Bags,each,14.0,False
+2026-11-07,ING09,Green Tea Bags,each,8.0,False
+2026-11-07,ING10,Matcha Powder,g,56.0,False
+2026-11-07,ING11,Granulated Sugar,g,610.0,False
+2026-11-07,ING12,Chai Concentrate,ml,2280.0,False
+2026-11-07,ING13,All-Purpose Flour,g,960.0,False
+2026-11-07,ING14,Butter,g,630.0,False
+2026-11-07,ING15,Eggs,each,8.0,False
+2026-11-07,ING16,Blueberries,g,480.0,False
+2026-11-07,ING17,Croissant Dough,each,31.0,False
+2026-11-07,ING18,Bagels,each,15.0,False
+2026-11-07,ING19,Cream Cheese,g,600.0,False
+2026-11-07,ING20,Honey,ml,80.0,False
+2026-11-08,ING01,Espresso Beans,g,3816.0,False
+2026-11-08,ING02,Whole Milk,ml,36180.0,False
+2026-11-08,ING03,Oat Milk,ml,4000.0,False
+2026-11-08,ING04,Heavy Cream,ml,380.0,False
+2026-11-08,ING05,Chocolate Syrup,ml,570.0,False
+2026-11-08,ING06,Vanilla Syrup,ml,610.0,False
+2026-11-08,ING07,Caramel Syrup,ml,220.0,False
+2026-11-08,ING08,Black Tea Bags,each,7.0,False
+2026-11-08,ING09,Green Tea Bags,each,9.0,False
+2026-11-08,ING10,Matcha Powder,g,40.0,False
+2026-11-08,ING11,Granulated Sugar,g,510.0,False
+2026-11-08,ING12,Chai Concentrate,ml,2400.0,False
+2026-11-08,ING13,All-Purpose Flour,g,900.0,False
+2026-11-08,ING14,Butter,g,600.0,False
+2026-11-08,ING15,Eggs,each,7.5,False
+2026-11-08,ING16,Blueberries,g,450.0,False
+2026-11-08,ING17,Croissant Dough,each,30.0,False
+2026-11-08,ING18,Bagels,each,23.0,False
+2026-11-08,ING19,Cream Cheese,g,920.0,False
+2026-11-08,ING20,Honey,ml,90.0,False
+2026-11-09,ING01,Espresso Beans,g,2268.0,False
+2026-11-09,ING02,Whole Milk,ml,21010.0,False
+2026-11-09,ING03,Oat Milk,ml,3250.0,False
+2026-11-09,ING04,Heavy Cream,ml,200.0,False
+2026-11-09,ING05,Chocolate Syrup,ml,300.0,False
+2026-11-09,ING06,Vanilla Syrup,ml,400.0,False
+2026-11-09,ING07,Caramel Syrup,ml,240.0,False
+2026-11-09,ING08,Black Tea Bags,each,9.0,False
+2026-11-09,ING09,Green Tea Bags,each,4.0,False
+2026-11-09,ING10,Matcha Powder,g,20.0,False
+2026-11-09,ING11,Granulated Sugar,g,370.0,False
+2026-11-09,ING12,Chai Concentrate,ml,960.0,False
+2026-11-09,ING13,All-Purpose Flour,g,660.0,False
+2026-11-09,ING14,Butter,g,420.0,False
+2026-11-09,ING15,Eggs,each,5.5,False
+2026-11-09,ING16,Blueberries,g,330.0,False
+2026-11-09,ING17,Croissant Dough,each,20.0,False
+2026-11-09,ING18,Bagels,each,14.0,False
+2026-11-09,ING19,Cream Cheese,g,560.0,False
+2026-11-09,ING20,Honey,ml,40.0,False
+2026-11-10,ING01,Espresso Beans,g,2160.0,False
+2026-11-10,ING02,Whole Milk,ml,22780.0,False
+2026-11-10,ING03,Oat Milk,ml,2250.0,False
+2026-11-10,ING04,Heavy Cream,ml,320.0,False
+2026-11-10,ING05,Chocolate Syrup,ml,480.0,False
+2026-11-10,ING06,Vanilla Syrup,ml,260.0,False
+2026-11-10,ING07,Caramel Syrup,ml,120.0,False
+2026-11-10,ING08,Black Tea Bags,each,6.0,False
+2026-11-10,ING09,Green Tea Bags,each,10.0,False
+2026-11-10,ING10,Matcha Powder,g,48.0,False
+2026-11-10,ING11,Granulated Sugar,g,425.0,False
+2026-11-10,ING12,Chai Concentrate,ml,1560.0,False
+2026-11-10,ING13,All-Purpose Flour,g,660.0,False
+2026-11-10,ING14,Butter,g,440.0,False
+2026-11-10,ING15,Eggs,each,5.5,False
+2026-11-10,ING16,Blueberries,g,330.0,False
+2026-11-10,ING17,Croissant Dough,each,22.0,False
+2026-11-10,ING18,Bagels,each,5.0,False
+2026-11-10,ING19,Cream Cheese,g,200.0,False
+2026-11-10,ING20,Honey,ml,100.0,False
+2026-11-11,ING01,Espresso Beans,g,2214.0,False
+2026-11-11,ING02,Whole Milk,ml,23260.0,False
+2026-11-11,ING03,Oat Milk,ml,2750.0,False
+2026-11-11,ING04,Heavy Cream,ml,200.0,False
+2026-11-11,ING05,Chocolate Syrup,ml,300.0,False
+2026-11-11,ING06,Vanilla Syrup,ml,490.0,False
+2026-11-11,ING07,Caramel Syrup,ml,340.0,False
+2026-11-11,ING08,Black Tea Bags,each,7.0,False
+2026-11-11,ING09,Green Tea Bags,each,5.0,False
+2026-11-11,ING10,Matcha Powder,g,28.0,False
+2026-11-11,ING11,Granulated Sugar,g,430.0,False
+2026-11-11,ING12,Chai Concentrate,ml,2400.0,False
+2026-11-11,ING13,All-Purpose Flour,g,780.0,False
+2026-11-11,ING14,Butter,g,540.0,False
+2026-11-11,ING15,Eggs,each,6.5,False
+2026-11-11,ING16,Blueberries,g,390.0,False
+2026-11-11,ING17,Croissant Dough,each,28.0,False
+2026-11-11,ING18,Bagels,each,14.0,False
+2026-11-11,ING19,Cream Cheese,g,560.0,False
+2026-11-11,ING20,Honey,ml,50.0,False
+2026-11-12,ING01,Espresso Beans,g,3492.0,False
+2026-11-12,ING02,Whole Milk,ml,32180.0,False
+2026-11-12,ING03,Oat Milk,ml,2750.0,False
+2026-11-12,ING04,Heavy Cream,ml,240.0,False
+2026-11-12,ING05,Chocolate Syrup,ml,360.0,False
+2026-11-12,ING06,Vanilla Syrup,ml,550.0,False
+2026-11-12,ING07,Caramel Syrup,ml,220.0,False
+2026-11-12,ING08,Black Tea Bags,each,3.0,False
+2026-11-12,ING09,Green Tea Bags,each,11.0,False
+2026-11-12,ING10,Matcha Powder,g,60.0,False
+2026-11-12,ING11,Granulated Sugar,g,515.0,False
+2026-11-12,ING12,Chai Concentrate,ml,1440.0,False
+2026-11-12,ING13,All-Purpose Flour,g,840.0,False
+2026-11-12,ING14,Butter,g,560.0,False
+2026-11-12,ING15,Eggs,each,7.0,False
+2026-11-12,ING16,Blueberries,g,420.0,False
+2026-11-12,ING17,Croissant Dough,each,28.0,False
+2026-11-12,ING18,Bagels,each,8.0,False
+2026-11-12,ING19,Cream Cheese,g,320.0,False
+2026-11-12,ING20,Honey,ml,110.0,False
+2026-11-13,ING01,Espresso Beans,g,3222.0,False
+2026-11-13,ING02,Whole Milk,ml,31020.0,False
+2026-11-13,ING03,Oat Milk,ml,4750.0,False
+2026-11-13,ING04,Heavy Cream,ml,420.0,False
+2026-11-13,ING05,Chocolate Syrup,ml,630.0,False
+2026-11-13,ING06,Vanilla Syrup,ml,480.0,False
+2026-11-13,ING07,Caramel Syrup,ml,280.0,False
+2026-11-13,ING08,Black Tea Bags,each,11.0,False
+2026-11-13,ING09,Green Tea Bags,each,4.0,False
+2026-11-13,ING10,Matcha Powder,g,52.0,False
+2026-11-13,ING11,Granulated Sugar,g,560.0,False
+2026-11-13,ING12,Chai Concentrate,ml,2400.0,False
+2026-11-13,ING13,All-Purpose Flour,g,900.0,False
+2026-11-13,ING14,Butter,g,520.0,False
+2026-11-13,ING15,Eggs,each,7.5,False
+2026-11-13,ING16,Blueberries,g,450.0,False
+2026-11-13,ING17,Croissant Dough,each,22.0,False
+2026-11-13,ING18,Bagels,each,13.0,False
+2026-11-13,ING19,Cream Cheese,g,520.0,False
+2026-11-13,ING20,Honey,ml,40.0,False
+2026-11-14,ING01,Espresso Beans,g,4626.0,False
+2026-11-14,ING02,Whole Milk,ml,41980.0,False
+2026-11-14,ING03,Oat Milk,ml,8500.0,False
+2026-11-14,ING04,Heavy Cream,ml,440.0,False
+2026-11-14,ING05,Chocolate Syrup,ml,660.0,False
+2026-11-14,ING06,Vanilla Syrup,ml,740.0,False
+2026-11-14,ING07,Caramel Syrup,ml,520.0,False
+2026-11-14,ING08,Black Tea Bags,each,19.0,False
+2026-11-14,ING09,Green Tea Bags,each,9.0,False
+2026-11-14,ING10,Matcha Powder,g,64.0,False
+2026-11-14,ING11,Granulated Sugar,g,755.0,False
+2026-11-14,ING12,Chai Concentrate,ml,2160.0,False
+2026-11-14,ING13,All-Purpose Flour,g,1200.0,False
+2026-11-14,ING14,Butter,g,740.0,False
+2026-11-14,ING15,Eggs,each,10.0,False
+2026-11-14,ING16,Blueberries,g,600.0,False
+2026-11-14,ING17,Croissant Dough,each,34.0,False
+2026-11-14,ING18,Bagels,each,28.0,False
+2026-11-14,ING19,Cream Cheese,g,1120.0,False
+2026-11-14,ING20,Honey,ml,90.0,False
+2026-11-15,ING01,Espresso Beans,g,3366.0,False
+2026-11-15,ING02,Whole Milk,ml,30600.0,False
+2026-11-15,ING03,Oat Milk,ml,5000.0,False
+2026-11-15,ING04,Heavy Cream,ml,400.0,False
+2026-11-15,ING05,Chocolate Syrup,ml,600.0,False
+2026-11-15,ING06,Vanilla Syrup,ml,530.0,False
+2026-11-15,ING07,Caramel Syrup,ml,300.0,False
+2026-11-15,ING08,Black Tea Bags,each,9.0,False
+2026-11-15,ING09,Green Tea Bags,each,2.0,False
+2026-11-15,ING10,Matcha Powder,g,36.0,False
+2026-11-15,ING11,Granulated Sugar,g,835.0,False
+2026-11-15,ING12,Chai Concentrate,ml,1560.0,False
+2026-11-15,ING13,All-Purpose Flour,g,1680.0,False
+2026-11-15,ING14,Butter,g,790.0,False
+2026-11-15,ING15,Eggs,each,14.0,False
+2026-11-15,ING16,Blueberries,g,840.0,False
+2026-11-15,ING17,Croissant Dough,each,23.0,False
+2026-11-15,ING18,Bagels,each,23.0,False
+2026-11-15,ING19,Cream Cheese,g,920.0,False
+2026-11-15,ING20,Honey,ml,20.0,False
+2026-11-16,ING01,Espresso Beans,g,2448.0,True
+2026-11-16,ING02,Whole Milk,ml,22190.0,True
+2026-11-16,ING03,Oat Milk,ml,3750.0,True
+2026-11-16,ING04,Heavy Cream,ml,160.0,True
+2026-11-16,ING05,Chocolate Syrup,ml,240.0,True
+2026-11-16,ING06,Vanilla Syrup,ml,520.0,True
+2026-11-16,ING07,Caramel Syrup,ml,360.0,True
+2026-11-16,ING08,Black Tea Bags,each,8.0,True
+2026-11-16,ING09,Green Tea Bags,each,5.0,True
+2026-11-16,ING10,Matcha Powder,g,32.0,True
+2026-11-16,ING11,Granulated Sugar,g,495.0,True
+2026-11-16,ING12,Chai Concentrate,ml,960.0,True
+2026-11-16,ING13,All-Purpose Flour,g,900.0,True
+2026-11-16,ING14,Butter,g,490.0,True
+2026-11-16,ING15,Eggs,each,7.5,True
+2026-11-16,ING16,Blueberries,g,450.0,True
+2026-11-16,ING17,Croissant Dough,each,19.0,True
+2026-11-16,ING18,Bagels,each,12.0,True
+2026-11-16,ING19,Cream Cheese,g,480.0,True
+2026-11-16,ING20,Honey,ml,50.0,True
+2026-11-17,ING01,Espresso Beans,g,2250.0,True
+2026-11-17,ING02,Whole Milk,ml,22320.0,True
+2026-11-17,ING03,Oat Milk,ml,2000.0,True
+2026-11-17,ING04,Heavy Cream,ml,420.0,True
+2026-11-17,ING05,Chocolate Syrup,ml,630.0,True
+2026-11-17,ING06,Vanilla Syrup,ml,200.0,True
+2026-11-17,ING07,Caramel Syrup,ml,80.0,True
+2026-11-17,ING08,Black Tea Bags,each,7.0,True
+2026-11-17,ING09,Green Tea Bags,each,10.0,True
+2026-11-17,ING10,Matcha Powder,g,44.0,True
+2026-11-17,ING11,Granulated Sugar,g,620.0,True
+2026-11-17,ING12,Chai Concentrate,ml,600.0,True
+2026-11-17,ING13,All-Purpose Flour,g,1140.0,True
+2026-11-17,ING14,Butter,g,590.0,True
+2026-11-17,ING15,Eggs,each,9.5,True
+2026-11-17,ING16,Blueberries,g,570.0,True
+2026-11-17,ING17,Croissant Dough,each,21.0,True
+2026-11-17,ING18,Bagels,each,14.0,True
+2026-11-17,ING19,Cream Cheese,g,560.0,True
+2026-11-17,ING20,Honey,ml,100.0,True
+2026-11-18,ING01,Espresso Beans,g,2538.0,True
+2026-11-18,ING02,Whole Milk,ml,23120.0,True
+2026-11-18,ING03,Oat Milk,ml,3250.0,True
+2026-11-18,ING04,Heavy Cream,ml,240.0,True
+2026-11-18,ING05,Chocolate Syrup,ml,360.0,True
+2026-11-18,ING06,Vanilla Syrup,ml,510.0,True
+2026-11-18,ING07,Caramel Syrup,ml,180.0,True
+2026-11-18,ING08,Black Tea Bags,each,13.0,True
+2026-11-18,ING09,Green Tea Bags,each,4.0,True
+2026-11-18,ING10,Matcha Powder,g,20.0,True
+2026-11-18,ING11,Granulated Sugar,g,390.0,True
+2026-11-18,ING12,Chai Concentrate,ml,960.0,True
+2026-11-18,ING13,All-Purpose Flour,g,660.0,True
+2026-11-18,ING14,Butter,g,470.0,True
+2026-11-18,ING15,Eggs,each,5.5,True
+2026-11-18,ING16,Blueberries,g,330.0,True
+2026-11-18,ING17,Croissant Dough,each,25.0,True
+2026-11-18,ING18,Bagels,each,10.0,True
+2026-11-18,ING19,Cream Cheese,g,400.0,True
+2026-11-18,ING20,Honey,ml,40.0,True
+2026-11-19,ING01,Espresso Beans,g,3330.0,True
+2026-11-19,ING02,Whole Milk,ml,29720.0,True
+2026-11-19,ING03,Oat Milk,ml,4500.0,True
+2026-11-19,ING04,Heavy Cream,ml,360.0,True
+2026-11-19,ING05,Chocolate Syrup,ml,540.0,True
+2026-11-19,ING06,Vanilla Syrup,ml,560.0,True
+2026-11-19,ING07,Caramel Syrup,ml,280.0,True
+2026-11-19,ING08,Black Tea Bags,each,10.0,True
+2026-11-19,ING09,Green Tea Bags,each,8.0,True
+2026-11-19,ING10,Matcha Powder,g,20.0,True
+2026-11-19,ING11,Granulated Sugar,g,400.0,True
+2026-11-19,ING12,Chai Concentrate,ml,960.0,True
+2026-11-19,ING13,All-Purpose Flour,g,720.0,True
+2026-11-19,ING14,Butter,g,490.0,True
+2026-11-19,ING15,Eggs,each,6.0,True
+2026-11-19,ING16,Blueberries,g,360.0,True
+2026-11-19,ING17,Croissant Dough,each,25.0,True
+2026-11-19,ING18,Bagels,each,17.0,True
+2026-11-19,ING19,Cream Cheese,g,680.0,True
+2026-11-19,ING20,Honey,ml,80.0,True
+2026-11-20,ING01,Espresso Beans,g,3078.0,True
+2026-11-20,ING02,Whole Milk,ml,27090.0,True
+2026-11-20,ING03,Oat Milk,ml,2750.0,True
+2026-11-20,ING04,Heavy Cream,ml,240.0,True
+2026-11-20,ING05,Chocolate Syrup,ml,360.0,True
+2026-11-20,ING06,Vanilla Syrup,ml,550.0,True
+2026-11-20,ING07,Caramel Syrup,ml,260.0,True
+2026-11-20,ING08,Black Tea Bags,each,11.0,True
+2026-11-20,ING09,Green Tea Bags,each,11.0,True
+2026-11-20,ING10,Matcha Powder,g,12.0,True
+2026-11-20,ING11,Granulated Sugar,g,560.0,True
+2026-11-20,ING12,Chai Concentrate,ml,1560.0,True
+2026-11-20,ING13,All-Purpose Flour,g,1140.0,True
+2026-11-20,ING14,Butter,g,640.0,True
+2026-11-20,ING15,Eggs,each,9.5,True
+2026-11-20,ING16,Blueberries,g,570.0,True
+2026-11-20,ING17,Croissant Dough,each,26.0,True
+2026-11-20,ING18,Bagels,each,8.0,True
+2026-11-20,ING19,Cream Cheese,g,320.0,True
+2026-11-20,ING20,Honey,ml,110.0,True
+2026-11-21,ING01,Espresso Beans,g,4068.0,True
+2026-11-21,ING02,Whole Milk,ml,40450.0,True
+2026-11-21,ING03,Oat Milk,ml,5750.0,True
+2026-11-21,ING04,Heavy Cream,ml,380.0,True
+2026-11-21,ING05,Chocolate Syrup,ml,570.0,True
+2026-11-21,ING06,Vanilla Syrup,ml,730.0,True
+2026-11-21,ING07,Caramel Syrup,ml,500.0,True
+2026-11-21,ING08,Black Tea Bags,each,9.0,True
+2026-11-21,ING09,Green Tea Bags,each,7.0,True
+2026-11-21,ING10,Matcha Powder,g,60.0,True
+2026-11-21,ING11,Granulated Sugar,g,795.0,True
+2026-11-21,ING12,Chai Concentrate,ml,1560.0,True
+2026-11-21,ING13,All-Purpose Flour,g,1440.0,True
+2026-11-21,ING14,Butter,g,910.0,True
+2026-11-21,ING15,Eggs,each,12.0,True
+2026-11-21,ING16,Blueberries,g,720.0,True
+2026-11-21,ING17,Croissant Dough,each,43.0,True
+2026-11-21,ING18,Bagels,each,21.0,True
+2026-11-21,ING19,Cream Cheese,g,840.0,True
+2026-11-21,ING20,Honey,ml,70.0,True
+2026-11-22,ING01,Espresso Beans,g,3402.0,True
+2026-11-22,ING02,Whole Milk,ml,33680.0,True
+2026-11-22,ING03,Oat Milk,ml,4500.0,True
+2026-11-22,ING04,Heavy Cream,ml,420.0,True
+2026-11-22,ING05,Chocolate Syrup,ml,630.0,True
+2026-11-22,ING06,Vanilla Syrup,ml,490.0,True
+2026-11-22,ING07,Caramel Syrup,ml,420.0,True
+2026-11-22,ING08,Black Tea Bags,each,11.0,True
+2026-11-22,ING09,Green Tea Bags,each,12.0,True
+2026-11-22,ING10,Matcha Powder,g,28.0,True
+2026-11-22,ING11,Granulated Sugar,g,550.0,True
+2026-11-22,ING12,Chai Concentrate,ml,2280.0,True
+2026-11-22,ING13,All-Purpose Flour,g,1020.0,True
+2026-11-22,ING14,Butter,g,730.0,True
+2026-11-22,ING15,Eggs,each,8.5,True
+2026-11-22,ING16,Blueberries,g,510.0,True
+2026-11-22,ING17,Croissant Dough,each,39.0,True
+2026-11-22,ING18,Bagels,each,25.0,True
+2026-11-22,ING19,Cream Cheese,g,1000.0,True
+2026-11-22,ING20,Honey,ml,120.0,True

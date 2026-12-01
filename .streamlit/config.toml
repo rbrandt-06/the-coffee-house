@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#7b4a2d"              # coffee brown
+backgroundColor = "#fbf7f0"           # cream
+secondaryBackgroundColor = "#efe4d3"  # beige
+textColor = "#3b2a20"                 # espresso
+font = "sans serif"
+
+[client]
+toolbarMode = "viewer"   # hide Streamlit's Deploy button and developer menu for viewers
+
+[browser]
+gatherUsageStats = false
+
+[server]
+runOnSave = false
+# No server.address here: this file is shared with Streamlit Community Cloud, which must be able
+# to reach the app. To keep the LOCAL dashboard reachable from this computer only, start it with
+#   .venv\Scripts\streamlit.exe run app/app.py --server.address localhost

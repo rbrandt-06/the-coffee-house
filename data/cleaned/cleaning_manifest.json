@@ -1,0 +1,44 @@
+{
+  "cleaned_at": "2026-11-30T20:29:49",
+  "snapshot_date": "2026-11-16",
+  "snapshot_rule": "inventory.csv is counted before opening on snapshot_date and already reflects sales_history. sales_history rows have inventory_eligible=False (forecasting only). Only approved batches in new_sales/ (inventory_eligible=True, sale_date >= snapshot_date) may reduce inventory.",
+  "deliveries": "None recorded. Recommended orders are NOT assumed delivered.",
+  "files": {
+    "ingredients.csv": {
+      "source_sha256": "5a94c0ad5973da4b3995ac324973876f242978bd1b47fa57348be513007ddfc5",
+      "role": "reference",
+      "rows_in": 20,
+      "rows_out": 20
+    },
+    "menu_items.csv": {
+      "source_sha256": "6c3f9e10ac65cd7f60f5244e23270324c0402b5913e01a9b8c91d1dc0323ea71",
+      "role": "reference",
+      "rows_in": 15,
+      "rows_out": 15
+    },
+    "recipes.csv": {
+      "source_sha256": "814ee6b385b130e4ae54780bc0b10d0f324b39bc903fdbaca05f4b81f22047d3",
+      "role": "reference",
+      "rows_in": 37,
+      "rows_out": 37
+    },
+    "suppliers.csv": {
+      "source_sha256": "a4e852391f5d96a2c31b36e96ff97f828250e9b036208b96df39ba47a6a29367",
+      "role": "reference",
+      "rows_in": 20,
+      "rows_out": 20
+    },
+    "inventory.csv": {
+      "source_sha256": "150f41da5251eabb89cc0fa0228c5612ab973f4db2488152b4e8c7d0d3858ff8",
+      "role": "reference",
+      "rows_in": 26,
+      "rows_out": 26
+    },
+    "sales_history.csv": {
+      "source_sha256": "7c3e4c7a546c447721e49dcdd8d5fd88b1fddc3ea91c3209eb454930bd9d9db2",
+      "role": "history",
+      "rows_in": 19166,
+      "rows_out": 19166
+    }
+  }
+}

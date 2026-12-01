@@ -1,0 +1,5 @@
+policy,orders_cost,waste_cost_16_29_nov,projected_waste_next_7d_from_end_stock,waste_total_incl_projected,unmet_demand_value,ingredients_with_unmet_demand,end_stock_value
+recommended,1350.9,215.71,0.0,215.71,270.64,9,1826.92
+baseline (par x1.0),1490.2,230.11,9.82,239.93,46.75,4,1727.93
+baseline (par x1.25),1967.6,246.31,10.62,256.93,9.7,2,2152.08
+baseline (par x1.5),2581.3,287.01,17.02,304.03,3.6,1,2649.98

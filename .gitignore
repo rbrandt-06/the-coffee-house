@@ -1,0 +1,41 @@
+﻿# Credentials — never commit
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Scratch work (run logs are kept)
+work/*
+!work/runs/
+!work/validation/
+!work/analysis/
+!work/database/
+!work/dashboard/
+!work/reviewer/
+!work/pipeline_test/
+!work/evaluation/
+!work/cloud/
+!work/redaction/
+# (work/_unredacted_originals/ stays ignored: local-only originals of path-redacted evidence)
+!work/.gitkeep
+
+# Local Claude settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

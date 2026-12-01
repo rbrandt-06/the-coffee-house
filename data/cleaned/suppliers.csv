@@ -1,0 +1,21 @@
+supplier_id,supplier_name,contact_email,ingredient_id,lead_time_days,min_order_qty,pack_size,unit
+SUP01,Roast & Co. Coffee,orders@roastco.example.com,ING01,5,5000,1000,g
+SUP02,Valley Fresh Dairy,orders@valleyfresh.example.com,ING02,2,10000,1000,ml
+SUP02,Valley Fresh Dairy,orders@valleyfresh.example.com,ING03,2,6000,1000,ml
+SUP02,Valley Fresh Dairy,orders@valleyfresh.example.com,ING04,2,2000,1000,ml
+SUP03,SweetLine Syrups,orders@sweetline.example.com,ING05,7,3000,750,ml
+SUP03,SweetLine Syrups,orders@sweetline.example.com,ING06,7,3000,750,ml
+SUP03,SweetLine Syrups,orders@sweetline.example.com,ING07,7,3000,750,ml
+SUP04,Leaf & Kettle Tea Co.,orders@leafkettle.example.com,ING08,6,100,100,each
+SUP04,Leaf & Kettle Tea Co.,orders@leafkettle.example.com,ING09,6,100,100,each
+SUP04,Leaf & Kettle Tea Co.,orders@leafkettle.example.com,ING10,6,500,250,g
+SUP03,SweetLine Syrups,orders@sweetline.example.com,ING11,7,4000,2000,g
+SUP04,Leaf & Kettle Tea Co.,orders@leafkettle.example.com,ING12,6,6000,1000,ml
+SUP05,Hometown Bakery Supply,orders@hometownbakery.example.com,ING13,3,5000,5000,g
+SUP02,Valley Fresh Dairy,orders@valleyfresh.example.com,ING14,2,2000,500,g
+SUP02,Valley Fresh Dairy,orders@valleyfresh.example.com,ING15,2,60,30,each
+SUP05,Hometown Bakery Supply,orders@hometownbakery.example.com,ING16,2,1000,500,g
+SUP05,Hometown Bakery Supply,orders@hometownbakery.example.com,ING17,3,48,24,each
+SUP05,Hometown Bakery Supply,orders@hometownbakery.example.com,ING18,1,24,12,each
+SUP02,Valley Fresh Dairy,orders@valleyfresh.example.com,ING19,2,2000,1000,g
+SUP03,SweetLine Syrups,orders@sweetline.example.com,ING20,7,1000,1000,ml

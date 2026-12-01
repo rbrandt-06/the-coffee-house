@@ -1,0 +1,86 @@
+{
+  "target": {
+    "assigned_database": true,
+    "tls": true,
+    "server_version": "8.4.11"
+  },
+  "inspection_before": {
+    "tables_before": [],
+    "table_count_before": 0,
+    "unrelated_tables": [],
+    "project_tables_already_present": [],
+    "name_collisions_with_different_schema": []
+  },
+  "tables_created": [
+    "approved_batches",
+    "expiring_inventory",
+    "forecast_daily",
+    "ingredient_status",
+    "ingredients",
+    "inventory_batches",
+    "menu_items",
+    "order_recommendations",
+    "pipeline_status",
+    "recipes",
+    "sales",
+    "stockouts",
+    "supplier_ingredients",
+    "suppliers"
+  ],
+  "rows_copied": {
+    "approved_batches": 2,
+    "ingredients": 20,
+    "menu_items": 15,
+    "pipeline_status": 9,
+    "suppliers": 5,
+    "forecast_daily": 140,
+    "ingredient_status": 20,
+    "inventory_batches": 26,
+    "order_recommendations": 12,
+    "recipes": 37,
+    "sales": 22173,
+    "stockouts": 127,
+    "supplier_ingredients": 20,
+    "expiring_inventory": 10
+  },
+  "seconds": 9.6,
+  "sqlite_backup": "work/cloud/2026-12-01_092930_coffee_house_sqlite_backup.db",
+  "inspection_after": {
+    "tables_before": [
+      "approved_batches",
+      "expiring_inventory",
+      "forecast_daily",
+      "ingredient_status",
+      "ingredients",
+      "inventory_batches",
+      "menu_items",
+      "order_recommendations",
+      "pipeline_status",
+      "recipes",
+      "sales",
+      "stockouts",
+      "supplier_ingredients",
+      "suppliers"
+    ],
+    "table_count_before": 14,
+    "unrelated_tables": [],
+    "project_tables_already_present": [
+      "approved_batches",
+      "expiring_inventory",
+      "forecast_daily",
+      "ingredient_status",
+      "ingredients",
+      "inventory_batches",
+      "menu_items",
+      "order_recommendations",
+      "pipeline_status",
+      "recipes",
+      "sales",
+      "stockouts",
+      "supplier_ingredients",
+      "suppliers"
+    ],
+    "name_collisions_with_different_schema": []
+  },
+  "unrelated_tables_untouched": true
+}

@@ -1,0 +1,11 @@
+# Exact versions tested locally (Python 3.12.10, 89 tests pass). Streamlit Community Cloud installs from
+# this file; choose Python 3.12 in the deploy dialog's Advanced settings.
+pandas==3.1.2
+numpy==2.5.5
+streamlit==1.67.0
+plotly==7.2.0
+sqlalchemy==2.1.9
+python-dotenv==1.2.4
+# Cloud MySQL: driver + auth support for MySQL 8 (caching_sha2_password) and TLS
+pymysql==1.2.4
+cryptography==50.0.2

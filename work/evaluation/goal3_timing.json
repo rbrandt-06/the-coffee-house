@@ -1,0 +1,30 @@
+{
+  "runs": [
+    {
+      "run": "2026-12-01_084306_new_sales_01",
+      "stage_seconds": 2.0,
+      "reviewer_seconds_measured": 49.7,
+      "prep_to_recommendation_seconds": 85.0,
+      "human_review_and_approval_seconds_upper_bound": 132.0,
+      "promotion_seconds": 3.0,
+      "end_to_end_seconds": 220.0
+    },
+    {
+      "run": "2026-12-01_085538_new_sales_02",
+      "stage_seconds": 3.0,
+      "reviewer_seconds_measured": 48.4,
+      "prep_to_recommendation_seconds": 88.0,
+      "human_review_and_approval_seconds_upper_bound": 65.0,
+      "promotion_seconds": 4.0,
+      "end_to_end_seconds": 157.0
+    }
+  ],
+  "run3_rejection_seconds": 0.0,
+  "manual_baseline_minutes": 30,
+  "manual_baseline_status": "ASSUMPTION from the project proposal; not measured",
+  "fresh_sandbox_timing_seconds": {
+    "stage": 2.32,
+    "summary": 0.03,
+    "promote_incl_checks_and_dashboard_render": 2.46
+  }
+}

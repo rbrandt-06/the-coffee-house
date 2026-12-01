@@ -1,0 +1,60 @@
+policy,decision_date,ingredient,qty,unit,cost,arrives
+recommended,2026-11-23,Espresso Beans,28000.0,g,700.0,2026-11-28
+recommended,2026-11-23,Whole Milk,235000.0,ml,258.5,2026-11-25
+recommended,2026-11-23,Oat Milk,36000.0,ml,108.0,2026-11-25
+recommended,2026-11-23,Matcha Powder,500.0,g,60.0,2026-11-29
+recommended,2026-11-23,Blueberries,3000.0,g,60.0,2026-11-25
+recommended,2026-11-23,Croissant Dough,240.0,each,132.0,2026-11-26
+recommended,2026-11-23,Bagels,72.0,each,32.4,2026-11-24
+baseline,2026-11-16,Espresso Beans,9000.0,g,225.0,2026-11-21
+baseline,2026-11-16,Oat Milk,6000.0,ml,18.0,2026-11-18
+baseline,2026-11-16,Matcha Powder,500.0,g,60.0,2026-11-22
+baseline,2026-11-16,Croissant Dough,48.0,each,26.400000000000002,2026-11-19
+baseline,2026-11-23,Espresso Beans,21000.0,g,525.0,2026-11-28
+baseline,2026-11-23,Whole Milk,160000.0,ml,176.0,2026-11-25
+baseline,2026-11-23,Oat Milk,23000.0,ml,69.0,2026-11-25
+baseline,2026-11-23,Chai Concentrate,8000.0,ml,64.0,2026-11-29
+baseline,2026-11-23,Butter,2000.0,g,24.0,2026-11-25
+baseline,2026-11-23,Eggs,60.0,each,18.0,2026-11-25
+baseline,2026-11-23,Blueberries,4500.0,g,90.0,2026-11-25
+baseline,2026-11-23,Croissant Dough,216.0,each,118.80000000000001,2026-11-26
+baseline,2026-11-23,Bagels,120.0,each,54.0,2026-11-24
+baseline,2026-11-23,Cream Cheese,2000.0,g,22.0,2026-11-25
+baseline,2026-11-16,Espresso Beans,18000.0,g,450.0,2026-11-21
+baseline,2026-11-16,Oat Milk,12000.0,ml,36.0,2026-11-18
+baseline,2026-11-16,Matcha Powder,500.0,g,60.0,2026-11-22
+baseline,2026-11-16,Blueberries,1000.0,g,20.0,2026-11-18
+baseline,2026-11-16,Croissant Dough,120.0,each,66.0,2026-11-19
+baseline,2026-11-16,Bagels,36.0,each,16.2,2026-11-17
+baseline,2026-11-23,Espresso Beans,21000.0,g,525.0,2026-11-28
+baseline,2026-11-23,Whole Milk,224000.0,ml,246.4,2026-11-25
+baseline,2026-11-23,Oat Milk,26000.0,ml,78.0,2026-11-25
+baseline,2026-11-23,Chai Concentrate,13000.0,ml,104.0,2026-11-29
+baseline,2026-11-23,Butter,3000.0,g,36.0,2026-11-25
+baseline,2026-11-23,Eggs,60.0,each,18.0,2026-11-25
+baseline,2026-11-23,Blueberries,4500.0,g,90.0,2026-11-25
+baseline,2026-11-23,Croissant Dough,216.0,each,118.80000000000001,2026-11-26
+baseline,2026-11-23,Bagels,156.0,each,70.2,2026-11-24
+baseline,2026-11-23,Cream Cheese,3000.0,g,33.0,2026-11-25
+baseline,2026-11-16,Espresso Beans,27000.0,g,675.0,2026-11-21
+baseline,2026-11-16,Whole Milk,40000.0,ml,44.0,2026-11-18
+baseline,2026-11-16,Oat Milk,21000.0,ml,63.0,2026-11-18
+baseline,2026-11-16,Matcha Powder,500.0,g,60.0,2026-11-22
+baseline,2026-11-16,Chai Concentrate,6000.0,ml,48.0,2026-11-22
+baseline,2026-11-16,Blueberries,2500.0,g,50.0,2026-11-18
+baseline,2026-11-16,Croissant Dough,192.0,each,105.60000000000001,2026-11-19
+baseline,2026-11-16,Bagels,60.0,each,27.0,2026-11-17
+baseline,2026-11-23,Espresso Beans,20000.0,g,500.0,2026-11-28
+baseline,2026-11-23,Whole Milk,249000.0,ml,273.90000000000003,2026-11-25
+baseline,2026-11-23,Oat Milk,27000.0,ml,81.0,2026-11-25
+baseline,2026-11-23,Heavy Cream,2000.0,ml,10.0,2026-11-25
+baseline,2026-11-23,Chocolate Syrup,3000.0,ml,36.0,2026-11-30
+baseline,2026-11-23,Vanilla Syrup,3000.0,ml,33.0,2026-11-30
+baseline,2026-11-23,Matcha Powder,500.0,g,60.0,2026-11-29
+baseline,2026-11-23,Chai Concentrate,13000.0,ml,104.0,2026-11-29
+baseline,2026-11-23,Butter,4000.0,g,48.0,2026-11-25
+baseline,2026-11-23,Eggs,60.0,each,18.0,2026-11-25
+baseline,2026-11-23,Blueberries,4500.0,g,90.0,2026-11-25
+baseline,2026-11-23,Croissant Dough,216.0,each,118.80000000000001,2026-11-26
+baseline,2026-11-23,Bagels,180.0,each,81.0,2026-11-24
+baseline,2026-11-23,Cream Cheese,5000.0,g,55.0,2026-11-25

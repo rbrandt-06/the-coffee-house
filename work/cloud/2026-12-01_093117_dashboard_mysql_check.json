@@ -1,0 +1,21 @@
+﻿{
+  "ok": true,
+  "checks": {
+    "app rendered without exceptions": true,
+    "footer shows Cloud MySQL (encrypted connection)": true,
+    "inventory as-of date matches MySQL": true,
+    "latest batch matches MySQL (new_sales_02.csv)": true,
+    "ingredients to order matches MySQL": true,
+    "ordering cost matches MySQL": true,
+    "projected waste matches MySQL": true,
+    "projected / actual stockouts match MySQL": true,
+    "no credential, host, user or database name on the page": true
+  },
+  "displayed": {
+    "Ingredients to order now": "12",
+    "Estimated ordering cost": "$1,677.60",
+    "Projected stockouts (next 7 days)": "12",
+    "Stockouts so far (actual)": "10",
+    "Projected waste cost (7 days)": "$0.00"
+  }
+}

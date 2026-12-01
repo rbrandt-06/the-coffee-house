@@ -1,0 +1,12 @@
+window,ingredient,actual_shortage,predicted_shortage,actual_first_date,predicted_first_date,first_date_error_days,actual_unmet,predicted_unmet
+"Week 1 (16-22 Nov), predicted on 16 Nov",Bagels,True,True,2026-11-21,2026-11-21,0,46.0,42.0
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",Bagels,True,True,2026-11-23,2026-11-23,0,96.0,103.0
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",Blueberries,True,True,2026-11-23,2026-11-23,0,3750.0,3412.5
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",Butter,True,True,2026-11-29,2026-11-29,0,340.0,97.5
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",Cream Cheese,True,True,2026-11-29,2026-11-29,0,130.0,410.0
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",Croissant Dough,True,True,2026-11-23,2026-11-23,0,179.0,177.2
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",Espresso Beans,True,True,2026-11-25,2026-11-25,0,14728.0,14093.5
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",Heavy Cream,True,True,2026-11-29,2026-11-29,0,320.0,390.2
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",Matcha Powder,True,True,2026-11-27,2026-11-27,0,94.0,127.0
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",Oat Milk,True,True,2026-11-24,2026-11-25,1,23670.0,20857.5
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",Whole Milk,True,True,2026-11-26,2026-11-26,0,126400.0,129077.0

@@ -1,0 +1,45 @@
+window,date,ingredient,actual,predicted
+"Week 1 (16-22 Nov), predicted on 16 Nov",2026-11-21,Bagels,True,True
+"Week 1 (16-22 Nov), predicted on 16 Nov",2026-11-22,Bagels,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-23,Croissant Dough,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-23,Blueberries,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-23,Bagels,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-24,Croissant Dough,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-24,Blueberries,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-24,Bagels,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-24,Oat Milk,True,False
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-25,Croissant Dough,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-25,Espresso Beans,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-25,Blueberries,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-25,Bagels,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-25,Oat Milk,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-26,Croissant Dough,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-26,Espresso Beans,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-26,Blueberries,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-26,Whole Milk,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-26,Bagels,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-26,Oat Milk,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-27,Croissant Dough,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-27,Espresso Beans,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-27,Blueberries,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-27,Matcha Powder,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-27,Whole Milk,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-27,Bagels,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-27,Oat Milk,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-28,Croissant Dough,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-28,Espresso Beans,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-28,Blueberries,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-28,Matcha Powder,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-28,Whole Milk,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-28,Bagels,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-28,Oat Milk,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-29,Croissant Dough,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-29,Espresso Beans,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-29,Blueberries,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-29,Whole Milk,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-29,Cream Cheese,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-29,Heavy Cream,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-29,Butter,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-29,Matcha Powder,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-29,Bagels,True,True
+"Week 2 (23-29 Nov), predicted on 23 Nov (Run 1)",2026-11-29,Oat Milk,True,True

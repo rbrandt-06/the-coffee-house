@@ -1,0 +1,128 @@
+basis,date,ingredient_id,ingredient_name,unit,demand,served,unmet
+actual (approved sales),2026-11-25,ING01,Espresso Beans,g,2736.0,1634.0,1102.0
+actual (approved sales),2026-11-26,ING01,Espresso Beans,g,2682.0,0.0,2682.0
+actual (approved sales),2026-11-27,ING01,Espresso Beans,g,3240.0,0.0,3240.0
+actual (approved sales),2026-11-28,ING01,Espresso Beans,g,3726.0,0.0,3726.0
+actual (approved sales),2026-11-29,ING01,Espresso Beans,g,3978.0,0.0,3978.0
+projected (next 7 days),2026-11-30,ING01,Espresso Beans,g,2475.3454,0.0,2475.3454
+projected (next 7 days),2026-12-01,ING01,Espresso Beans,g,2441.413,0.0,2441.413
+projected (next 7 days),2026-12-02,ING01,Espresso Beans,g,2678.3383,0.0,2678.3383
+projected (next 7 days),2026-12-03,ING01,Espresso Beans,g,2935.7089,0.0,2935.7089
+projected (next 7 days),2026-12-04,ING01,Espresso Beans,g,3068.0022,0.0,3068.0022
+projected (next 7 days),2026-12-05,ING01,Espresso Beans,g,3897.8421,0.0,3897.8421
+projected (next 7 days),2026-12-06,ING01,Espresso Beans,g,3630.8501,0.0,3630.8501
+actual (approved sales),2026-11-26,ING02,Whole Milk,ml,24850.0,0.0,24850.0
+actual (approved sales),2026-11-27,ING02,Whole Milk,ml,31290.0,0.0,31290.0
+actual (approved sales),2026-11-28,ING02,Whole Milk,ml,35180.0,0.0,35180.0
+actual (approved sales),2026-11-29,ING02,Whole Milk,ml,35080.0,0.0,35080.0
+projected (next 7 days),2026-11-30,ING02,Whole Milk,ml,23517.7825,0.0,23517.7825
+projected (next 7 days),2026-12-01,ING02,Whole Milk,ml,23356.5557,0.0,23356.5557
+projected (next 7 days),2026-12-02,ING02,Whole Milk,ml,25569.4586,0.0,25569.4586
+projected (next 7 days),2026-12-03,ING02,Whole Milk,ml,27956.0934,0.0,27956.0934
+projected (next 7 days),2026-12-04,ING02,Whole Milk,ml,29622.9815,0.0,29622.9815
+projected (next 7 days),2026-12-05,ING02,Whole Milk,ml,37475.1308,0.0,37475.1308
+projected (next 7 days),2026-12-06,ING02,Whole Milk,ml,34599.4975,0.0,34599.4975
+actual (approved sales),2026-11-24,ING03,Oat Milk,ml,4500.0,4080.0,420.0
+actual (approved sales),2026-11-25,ING03,Oat Milk,ml,2500.0,0.0,2500.0
+actual (approved sales),2026-11-26,ING03,Oat Milk,ml,3750.0,0.0,3750.0
+actual (approved sales),2026-11-27,ING03,Oat Milk,ml,4500.0,0.0,4500.0
+actual (approved sales),2026-11-28,ING03,Oat Milk,ml,7000.0,0.0,7000.0
+actual (approved sales),2026-11-29,ING03,Oat Milk,ml,5500.0,0.0,5500.0
+projected (next 7 days),2026-11-30,ING03,Oat Milk,ml,3161.8594,0.0,3161.8594
+projected (next 7 days),2026-12-01,ING03,Oat Milk,ml,3346.7428,0.0,3346.7428
+projected (next 7 days),2026-12-02,ING03,Oat Milk,ml,3594.0391,0.0,3594.0391
+projected (next 7 days),2026-12-03,ING03,Oat Milk,ml,3841.3354,0.0,3841.3354
+projected (next 7 days),2026-12-04,ING03,Oat Milk,ml,3610.5255,0.0,3610.5255
+projected (next 7 days),2026-12-05,ING03,Oat Milk,ml,5325.113,0.0,5325.113
+projected (next 7 days),2026-12-06,ING03,Oat Milk,ml,4995.3846,0.0,4995.3846
+actual (approved sales),2026-11-29,ING04,Heavy Cream,ml,320.0,0.0,320.0
+projected (next 7 days),2026-11-30,ING04,Heavy Cream,ml,253.3095,0.0,253.3095
+projected (next 7 days),2026-12-01,ING04,Heavy Cream,ml,256.3454,0.0,256.3454
+projected (next 7 days),2026-12-02,ING04,Heavy Cream,ml,290.879,0.0,290.879
+projected (next 7 days),2026-12-03,ING04,Heavy Cream,ml,280.2533,0.0,280.2533
+projected (next 7 days),2026-12-04,ING04,Heavy Cream,ml,297.5201,0.0,297.5201
+projected (next 7 days),2026-12-05,ING04,Heavy Cream,ml,385.1822,0.0,385.1822
+projected (next 7 days),2026-12-06,ING04,Heavy Cream,ml,386.5105,0.0,386.5105
+actual (approved sales),2026-11-27,ING10,Matcha Powder,g,48.0,22.0,26.0
+actual (approved sales),2026-11-28,ING10,Matcha Powder,g,40.0,0.0,40.0
+actual (approved sales),2026-11-29,ING10,Matcha Powder,g,28.0,0.0,28.0
+projected (next 7 days),2026-11-30,ING10,Matcha Powder,g,31.044,0.0,31.044
+projected (next 7 days),2026-12-01,ING10,Matcha Powder,g,31.6084,0.0,31.6084
+projected (next 7 days),2026-12-02,ING10,Matcha Powder,g,31.345,0.0,31.345
+projected (next 7 days),2026-12-03,ING10,Matcha Powder,g,38.7203,0.0,38.7203
+projected (next 7 days),2026-12-04,ING10,Matcha Powder,g,34.5059,0.0,34.5059
+projected (next 7 days),2026-12-05,ING10,Matcha Powder,g,55.0514,0.0,55.0514
+projected (next 7 days),2026-12-06,ING10,Matcha Powder,g,43.725,0.0,43.725
+projected (next 7 days),2026-12-01,ING12,Chai Concentrate,ml,1291.392,575.5993,715.7927
+projected (next 7 days),2026-12-02,ING12,Chai Concentrate,ml,1486.3191,0.0,1486.3191
+projected (next 7 days),2026-12-03,ING12,Chai Concentrate,ml,1494.4411,0.0,1494.4411
+projected (next 7 days),2026-12-04,ING12,Chai Concentrate,ml,1729.978,0.0,1729.978
+projected (next 7 days),2026-12-05,ING12,Chai Concentrate,ml,2054.8565,0.0,2054.8565
+projected (next 7 days),2026-12-06,ING12,Chai Concentrate,ml,2038.6126,0.0,2038.6126
+actual (approved sales),2026-11-29,ING14,Butter,g,790.0,450.0,340.0
+projected (next 7 days),2026-11-30,ING14,Butter,g,488.1122,0.0,488.1122
+projected (next 7 days),2026-12-01,ING14,Butter,g,506.8564,0.0,506.8564
+projected (next 7 days),2026-12-02,ING14,Butter,g,474.8865,0.0,474.8865
+projected (next 7 days),2026-12-03,ING14,Butter,g,544.1547,0.0,544.1547
+projected (next 7 days),2026-12-04,ING14,Butter,g,566.134,0.0,566.134
+projected (next 7 days),2026-12-05,ING14,Butter,g,801.9121,0.0,801.9121
+projected (next 7 days),2026-12-06,ING14,Butter,g,767.9441,0.0,767.9441
+projected (next 7 days),2026-11-30,ING15,Eggs,each,6.6504,4.0,2.6504
+projected (next 7 days),2026-12-01,ING15,Eggs,each,7.0535,0.0,7.0535
+projected (next 7 days),2026-12-02,ING15,Eggs,each,6.6146,0.0,6.6146
+projected (next 7 days),2026-12-03,ING15,Eggs,each,7.9312,0.0,7.9312
+projected (next 7 days),2026-12-04,ING15,Eggs,each,8.0566,0.0,8.0566
+projected (next 7 days),2026-12-05,ING15,Eggs,each,10.7526,0.0,10.7526
+projected (next 7 days),2026-12-06,ING15,Eggs,each,11.0661,0.0,11.0661
+actual (approved sales),2026-11-23,ING16,Blueberries,g,480.0,0.0,480.0
+actual (approved sales),2026-11-24,ING16,Blueberries,g,480.0,0.0,480.0
+actual (approved sales),2026-11-25,ING16,Blueberries,g,360.0,0.0,360.0
+actual (approved sales),2026-11-26,ING16,Blueberries,g,570.0,0.0,570.0
+actual (approved sales),2026-11-27,ING16,Blueberries,g,480.0,0.0,480.0
+actual (approved sales),2026-11-28,ING16,Blueberries,g,810.0,0.0,810.0
+actual (approved sales),2026-11-29,ING16,Blueberries,g,570.0,0.0,570.0
+projected (next 7 days),2026-11-30,ING16,Blueberries,g,399.0244,0.0,399.0244
+projected (next 7 days),2026-12-01,ING16,Blueberries,g,423.2077,0.0,423.2077
+projected (next 7 days),2026-12-02,ING16,Blueberries,g,396.8748,0.0,396.8748
+projected (next 7 days),2026-12-03,ING16,Blueberries,g,475.8735,0.0,475.8735
+projected (next 7 days),2026-12-04,ING16,Blueberries,g,483.3972,0.0,483.3972
+projected (next 7 days),2026-12-05,ING16,Blueberries,g,645.1566,0.0,645.1566
+projected (next 7 days),2026-12-06,ING16,Blueberries,g,663.9658,0.0,663.9658
+actual (approved sales),2026-11-23,ING17,Croissant Dough,each,18.0,5.0,13.0
+actual (approved sales),2026-11-24,ING17,Croissant Dough,each,20.0,0.0,20.0
+actual (approved sales),2026-11-25,ING17,Croissant Dough,each,18.0,0.0,18.0
+actual (approved sales),2026-11-26,ING17,Croissant Dough,each,24.0,0.0,24.0
+actual (approved sales),2026-11-27,ING17,Croissant Dough,each,35.0,0.0,35.0
+actual (approved sales),2026-11-28,ING17,Croissant Dough,each,28.0,0.0,28.0
+actual (approved sales),2026-11-29,ING17,Croissant Dough,each,41.0,0.0,41.0
+projected (next 7 days),2026-11-30,ING17,Croissant Dough,each,22.3242,0.0,22.3242
+projected (next 7 days),2026-12-01,ING17,Croissant Dough,each,22.4999,0.0,22.4999
+projected (next 7 days),2026-12-02,ING17,Croissant Dough,each,21.0529,0.0,21.0529
+projected (next 7 days),2026-12-03,ING17,Croissant Dough,each,22.4999,0.0,22.4999
+projected (next 7 days),2026-12-04,ING17,Croissant Dough,each,24.3085,0.0,24.3085
+projected (next 7 days),2026-12-05,ING17,Croissant Dough,each,37.4756,0.0,37.4756
+projected (next 7 days),2026-12-06,ING17,Croissant Dough,each,32.339,0.0,32.339
+actual (approved sales),2026-11-21,ING18,Bagels,each,21.0,0.0,21.0
+actual (approved sales),2026-11-22,ING18,Bagels,each,25.0,0.0,25.0
+actual (approved sales),2026-11-23,ING18,Bagels,each,8.0,0.0,8.0
+actual (approved sales),2026-11-24,ING18,Bagels,each,7.0,0.0,7.0
+actual (approved sales),2026-11-25,ING18,Bagels,each,10.0,0.0,10.0
+actual (approved sales),2026-11-26,ING18,Bagels,each,13.0,0.0,13.0
+actual (approved sales),2026-11-27,ING18,Bagels,each,11.0,0.0,11.0
+actual (approved sales),2026-11-28,ING18,Bagels,each,16.0,0.0,16.0
+actual (approved sales),2026-11-29,ING18,Bagels,each,31.0,0.0,31.0
+projected (next 7 days),2026-11-30,ING18,Bagels,each,12.5207,0.0,12.5207
+projected (next 7 days),2026-12-01,ING18,Bagels,each,8.0473,0.0,8.0473
+projected (next 7 days),2026-12-02,ING18,Bagels,each,12.3158,0.0,12.3158
+projected (next 7 days),2026-12-03,ING18,Bagels,each,12.7357,0.0,12.7357
+projected (next 7 days),2026-12-04,ING18,Bagels,each,13.7153,0.0,13.7153
+projected (next 7 days),2026-12-05,ING18,Bagels,each,22.1125,0.0,22.1125
+projected (next 7 days),2026-12-06,ING18,Bagels,each,21.5527,0.0,21.5527
+actual (approved sales),2026-11-29,ING19,Cream Cheese,g,1240.0,1110.0,130.0
+projected (next 7 days),2026-11-30,ING19,Cream Cheese,g,500.8298,0.0,500.8298
+projected (next 7 days),2026-12-01,ING19,Cream Cheese,g,321.8906,0.0,321.8906
+projected (next 7 days),2026-12-02,ING19,Cream Cheese,g,492.6326,0.0,492.6326
+projected (next 7 days),2026-12-03,ING19,Cream Cheese,g,509.4269,0.0,509.4269
+projected (next 7 days),2026-12-04,ING19,Cream Cheese,g,548.6136,0.0,548.6136
+projected (next 7 days),2026-12-05,ING19,Cream Cheese,g,884.4994,0.0,884.4994
+projected (next 7 days),2026-12-06,ING19,Cream Cheese,g,862.1071,0.0,862.1071

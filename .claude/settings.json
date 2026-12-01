@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(./data/raw/**)",
+      "Write(./data/raw/**)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./.streamlit/secrets.toml)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "PowerShell|Bash|Read|Grep|Glob|Edit|Write|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".venv/Scripts/python.exe .claude/hooks/reviewer_guard.py --only-agents reviewer",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

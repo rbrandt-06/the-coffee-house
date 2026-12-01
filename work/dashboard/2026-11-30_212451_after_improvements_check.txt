@@ -1,0 +1,107 @@
+﻿After-improvements check - 2026-11-30T21:24:51
+
+==== 1. Displayed values vs database (headless render of app/app.py)
+Item                                Dashboard shows       Database value
+Inventory as of (info line)         Mon 16 Nov 2026       2026-11-16
+Latest approved batch (info line)   None yet              none
+Ingredients to order now            0                     0
+Estimated ordering cost             $0.00                 0
+Projected stockouts (next 7 days)   1                     1
+Stockouts so far (actual)           0                     0
+Projected waste cost (7 days)       $155.59               155.59
+Inventory table rows                20                    20
+Expiring lots rows                  7                     7
+
+Stockout Watch (dashboard) vs stockouts table (database):
+  Bagels: Projected (next 7 days) | Sat 21 Nov 2026 | 42 each   vs   projected (next 7 days) | Sat 21 Nov 2026 | 42 each
+
+Inventory spot check (dashboard text vs database value):
+  Espresso Beans   usable     27,950 g vs 27,950.0 g | ROP     21,324 g vs 21,323.6 | days 9.2 vs 9.25 | Monitor vs Monitor
+  Caramel Syrup    usable    37,880 ml vs 37,880.0 ml | ROP     2,665 ml vs 2,665.0 | days 130.3 vs 130.30 | Overstocked vs Overstocked
+  Blueberries      usable      4,810 g vs 4,810.0 g | ROP      2,094 g vs 2,094.3 | days 9.4 vs 9.39 | Monitor vs Monitor
+  Bagels           usable     115 each vs 115.0 each | ROP      43 each vs 43.4 | days 8.0 vs 8.01 | Monitor vs Monitor
+
+Inventory order (urgency): Monitor > Sufficient Stock > Overstocked
+Exceptions: none
+
+==== 2. All automated tests (validation, analysis, database, dashboard)
+test_batches_approved_in_order (checks.test_validation.CleaningTests.test_batches_approved_in_order) ... ok
+test_broken_batch_cannot_change_approved_data (checks.test_validation.CleaningTests.test_broken_batch_cannot_change_approved_data) ... ok
+test_duplicate_of_approved_batch_rejected (checks.test_validation.CleaningTests.test_duplicate_of_approved_batch_rejected) ... ok
+test_out_of_order_batch_rejected (checks.test_validation.CleaningTests.test_out_of_order_batch_rejected) ... ok
+test_reference_and_history_cleaned_with_snapshot_rule (checks.test_validation.CleaningTests.test_reference_and_history_cleaned_with_snapshot_rule) ... ok
+test_tampered_raw_blocks_cleaning_and_writes_nothing (checks.test_validation.CleaningTests.test_tampered_raw_blocks_cleaning_and_writes_nothing) ... ok
+test_dataset_size_matches_proposal (checks.test_validation.DatasetProfileTests.test_dataset_size_matches_proposal) ... ok
+test_generator_reproduces_raw_files_exactly (checks.test_validation.DatasetProfileTests.test_generator_reproduces_raw_files_exactly) ... ok
+test_weekend_demand_is_higher (checks.test_validation.DatasetProfileTests.test_weekend_demand_is_higher) ... ok
+test_duplicates_and_conflicts_across_files (checks.test_validation.MutationTests.test_duplicates_and_conflicts_across_files) ... ok
+test_embedded_instruction_in_reference_data (checks.test_validation.MutationTests.test_embedded_instruction_in_reference_data) ... ok
+test_expired_lot_is_a_warning_not_an_error (checks.test_validation.MutationTests.test_expired_lot_is_a_warning_not_an_error) ... ok
+test_history_sale_on_or_after_snapshot_is_rejected (checks.test_validation.MutationTests.test_history_sale_on_or_after_snapshot_is_rejected) ... ok
+test_instruction_patterns_catch_common_injections (checks.test_validation.MutationTests.test_instruction_patterns_catch_common_injections) ... ok
+test_invalid_calendar_date_and_bad_expiration (checks.test_validation.MutationTests.test_invalid_calendar_date_and_bad_expiration) ... ok
+test_invalid_ingredient_id_in_recipe_supplier_and_inventory (checks.test_validation.MutationTests.test_invalid_ingredient_id_in_recipe_supplier_and_inventory) ... ok
+test_invalid_quantities (checks.test_validation.MutationTests.test_invalid_quantities) ... ok
+test_missing_raw_file_detected (checks.test_validation.MutationTests.test_missing_raw_file_detected) ... ok
+test_new_sale_before_snapshot_is_rejected (checks.test_validation.MutationTests.test_new_sale_before_snapshot_is_rejected) ... ok
+test_ordinary_notes_are_not_flagged (checks.test_validation.MutationTests.test_ordinary_notes_are_not_flagged) ... ok
+test_relationships_missing_recipe_and_supplier (checks.test_validation.MutationTests.test_relationships_missing_recipe_and_supplier) ... ok
+test_schema_change_detected (checks.test_validation.MutationTests.test_schema_change_detected) ... ok
+test_snapshot_date_mismatch (checks.test_validation.MutationTests.test_snapshot_date_mismatch) ... ok
+test_tampered_raw_file_detected_by_hash (checks.test_validation.MutationTests.test_tampered_raw_file_detected_by_hash) ... ok
+test_transaction_id_date_mismatch (checks.test_validation.MutationTests.test_transaction_id_date_mismatch) ... ok
+test_unit_mismatch_between_files (checks.test_validation.MutationTests.test_unit_mismatch_between_files) ... ok
+test_unknown_unit (checks.test_validation.MutationTests.test_unknown_unit) ... ok
+test_all_valid_files_pass_with_no_errors (checks.test_validation.RealDataTests.test_all_valid_files_pass_with_no_errors) ... ok
+test_broken_file_fails_with_every_planted_problem (checks.test_validation.RealDataTests.test_broken_file_fails_with_every_planted_problem) ... ok
+test_raw_files_match_recorded_hashes (checks.test_validation.RealDataTests.test_raw_files_match_recorded_hashes) ... ok
+test_snapshot_rule_holds_in_real_data (checks.test_validation.RealDataTests.test_snapshot_rule_holds_in_real_data) ... ok
+test_average_refuses_incomplete_window (checks.test_analysis.ModelTests.test_average_refuses_incomplete_window) ... ok
+test_average_uses_only_the_last_28_days (checks.test_analysis.ModelTests.test_average_uses_only_the_last_28_days) ... ok
+test_classification (checks.test_analysis.ModelTests.test_classification) ... ok
+test_consumption_is_quantity_times_recipe (checks.test_analysis.ModelTests.test_consumption_is_quantity_times_recipe) ... ok
+test_expiration_risk_is_separate_from_status (checks.test_analysis.ModelTests.test_expiration_risk_is_separate_from_status) ... ok
+test_fefo_uses_earliest_expiry_first (checks.test_analysis.ModelTests.test_fefo_uses_earliest_expiry_first) ... ok
+test_lot_usable_on_expiry_date_then_wasted_never_used (checks.test_analysis.ModelTests.test_lot_usable_on_expiry_date_then_wasted_never_used) ... ok
+test_order_now_with_hand_calculated_quantity (checks.test_analysis.ModelTests.test_order_now_with_hand_calculated_quantity) ... ok
+test_order_quantity_capped_by_shelf_life (checks.test_analysis.ModelTests.test_order_quantity_capped_by_shelf_life) ... ok
+test_order_quantity_moq_and_packs (checks.test_analysis.ModelTests.test_order_quantity_moq_and_packs) ... ok
+test_reorder_point (checks.test_analysis.ModelTests.test_reorder_point) ... ok
+test_stockout_before_delivery_is_high_risk (checks.test_analysis.ModelTests.test_stockout_before_delivery_is_high_risk) ... ok
+test_unmet_demand_recorded_and_stock_never_negative (checks.test_analysis.ModelTests.test_unmet_demand_recorded_and_stock_never_negative) ... ok
+test_weekday_index_averages_one_and_captures_weekends (checks.test_analysis.ModelTests.test_weekday_index_averages_one_and_captures_weekends) ... ok
+test_independent_verification_matches_in_run1 (checks.test_analysis.ScenarioTests.test_independent_verification_matches_in_run1) ... ok
+test_no_approved_batches_means_snapshot_is_untouched (checks.test_analysis.ScenarioTests.test_no_approved_batches_means_snapshot_is_untouched) ... ok
+test_run1_scenario_deducts_week1_and_flags_shortages (checks.test_analysis.ScenarioTests.test_run1_scenario_deducts_week1_and_flags_shortages) ... ok
+test_run2_scenario_records_stockouts_without_negative_stock (checks.test_analysis.ScenarioTests.test_run2_scenario_records_stockouts_without_negative_stock) ... ok
+test_approved_batch_loaded_after_reanalysis (checks.test_database.DatabaseTests.test_approved_batch_loaded_after_reanalysis) ... ok
+test_bad_value_rejected_before_writing (checks.test_database.DatabaseTests.test_bad_value_rejected_before_writing) ... ok
+test_duplicate_transaction_rolls_back (checks.test_database.DatabaseTests.test_duplicate_transaction_rolls_back) ... ok
+test_late_foreign_key_failure_rolls_back_everything (checks.test_database.DatabaseTests.test_late_foreign_key_failure_rolls_back_everything) ... ok
+test_load_matches_sources_cell_by_cell (checks.test_database.DatabaseTests.test_load_matches_sources_cell_by_cell) ... ok
+test_primary_and_foreign_keys_enforced (checks.test_database.DatabaseTests.test_primary_and_foreign_keys_enforced) ... ok
+test_repeated_load_creates_no_duplicates (checks.test_database.DatabaseTests.test_repeated_load_creates_no_duplicates) ... ok
+test_schema_compiles_for_mysql (checks.test_database.DatabaseTests.test_schema_compiles_for_mysql) ... ok
+test_stale_analysis_rejected (checks.test_database.DatabaseTests.test_stale_analysis_rejected) ... ok
+test_url_switching_and_phase1_guard (checks.test_database.DatabaseTests.test_url_switching_and_phase1_guard) ... ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+
+----------------------------------------------------------------------
+Ran 69 tests in 25.267s
+
+OK
+
+==== 3. Integrity
+raw data unchanged: True
+database unchanged by dashboard: True
+approved_batches.csv exists: False
+calculation scripts modified today after analysis stage: inventory_model.py 20:39; analyze_inventory.py 20:38

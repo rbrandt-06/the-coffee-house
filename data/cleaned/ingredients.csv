@@ -1,0 +1,21 @@
+ingredient_id,ingredient_name,unit,unit_cost,shelf_life_days,safety_stock
+ING01,Espresso Beans,g,0.025,60,6210
+ING02,Whole Milk,ml,0.0011,10,58910
+ING03,Oat Milk,ml,0.003,30,8460
+ING04,Heavy Cream,ml,0.005,14,630
+ING05,Chocolate Syrup,ml,0.012,180,950
+ING06,Vanilla Syrup,ml,0.011,180,1040
+ING07,Caramel Syrup,ml,0.011,180,630
+ING08,Black Tea Bags,each,0.15,365,19
+ING09,Green Tea Bags,each,0.18,365,14
+ING10,Matcha Powder,g,0.12,120,80
+ING11,Granulated Sugar,g,0.002,730,1180
+ING12,Chai Concentrate,ml,0.008,30,3250
+ING13,All-Purpose Flour,g,0.0015,180,2140
+ING14,Butter,g,0.012,45,1190
+ING15,Eggs,each,0.3,28,18
+ING16,Blueberries,g,0.02,7,1070
+ING17,Croissant Dough,each,0.55,90,48
+ING18,Bagels,each,0.45,5,29
+ING19,Cream Cheese,g,0.011,30,1140
+ING20,Honey,ml,0.015,730,140

@@ -1,0 +1,13 @@
+ingredient_id,ingredient_name,supplier_id,supplier_name,order_date,expected_arrival,order_qty,unit,pack_size,packs,unit_cost,order_cost,reason,notes
+ING01,Espresso Beans,SUP01,Roast & Co. Coffee,2026-11-30,2026-12-05,28000.0,g,1000.0,28.0,0.025,700.0,effective usable 0 g <= reorder point 21301 g,
+ING02,Whole Milk,SUP02,Valley Fresh Dairy,2026-11-30,2026-12-02,262000.0,ml,1000.0,262.0,0.0011,288.2,effective usable 0 ml <= reorder point 116652 ml,
+ING03,Oat Milk,SUP02,Valley Fresh Dairy,2026-11-30,2026-12-02,37000.0,ml,1000.0,37.0,0.003,111.0,effective usable 0 ml <= reorder point 16424 ml,
+ING04,Heavy Cream,SUP02,Valley Fresh Dairy,2026-11-30,2026-12-02,3000.0,ml,1000.0,3.0,0.005,15.0,effective usable 0 ml <= reorder point 1244 ml,
+ING10,Matcha Powder,SUP04,Leaf & Kettle Tea Co.,2026-11-30,2026-12-06,500.0,g,250.0,2.0,0.12,60.0,effective usable 0 g <= reorder point 308 g,
+ING12,Chai Concentrate,SUP04,Leaf & Kettle Tea Co.,2026-11-30,2026-12-06,15000.0,ml,1000.0,15.0,0.008,120.0,effective usable 1820 ml <= reorder point 12970 ml,
+ING14,Butter,SUP02,Valley Fresh Dairy,2026-11-30,2026-12-02,5500.0,g,500.0,11.0,0.012,66.0,effective usable 0 g <= reorder point 2376 g,
+ING15,Eggs,SUP02,Valley Fresh Dairy,2026-11-30,2026-12-02,90.0,each,30.0,3.0,0.3,27.0,effective usable 4 each <= reorder point 35 each,
+ING16,Blueberries,SUP05,Hometown Bakery Supply,2026-11-30,2026-12-02,3000.0,g,500.0,6.0,0.02,60.0,effective usable 0 g <= reorder point 2066 g,reduced from 5000 to 3000 so it can be used within the 7-day shelf life; covers less than the full requirement; reorder again sooner
+ING17,Croissant Dough,SUP05,Hometown Bakery Supply,2026-11-30,2026-12-03,240.0,each,24.0,10.0,0.55,132.0,effective usable 0 each <= reorder point 126 each,
+ING18,Bagels,SUP05,Hometown Bakery Supply,2026-11-30,2026-12-01,72.0,each,12.0,6.0,0.45,32.4,effective usable 0 each <= reorder point 44 each,reduced from 132 to 72 so it can be used within the 5-day shelf life; covers less than the full requirement; reorder again sooner
+ING19,Cream Cheese,SUP02,Valley Fresh Dairy,2026-11-30,2026-12-02,6000.0,g,1000.0,6.0,0.011,66.0,effective usable 0 g <= reorder point 2317 g,

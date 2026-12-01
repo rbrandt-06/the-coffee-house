@@ -1,0 +1,8 @@
+ingredient_id,ingredient_name,supplier_id,supplier_name,order_date,expected_arrival,order_qty,unit,pack_size,packs,unit_cost,order_cost,reason,notes
+ING01,Espresso Beans,SUP01,Roast & Co. Coffee,2026-11-23,2026-11-28,28000.0,g,1000.0,28.0,0.025,700.0,effective usable 6836 g <= reorder point 21160 g,
+ING02,Whole Milk,SUP02,Valley Fresh Dairy,2026-11-23,2026-11-25,235000.0,ml,1000.0,235.0,0.0011,258.5,effective usable 71625 ml <= reorder point 116254 ml,
+ING03,Oat Milk,SUP02,Valley Fresh Dairy,2026-11-23,2026-11-25,36000.0,ml,1000.0,36.0,0.003,108.0,effective usable 7330 ml <= reorder point 16514 ml,
+ING10,Matcha Powder,SUP04,Leaf & Kettle Tea Co.,2026-11-23,2026-11-29,500.0,g,250.0,2.0,0.12,60.0,effective usable 154 g <= reorder point 321 g,
+ING16,Blueberries,SUP05,Hometown Bakery Supply,2026-11-23,2026-11-25,3000.0,g,500.0,6.0,0.02,60.0,effective usable 0 g <= reorder point 2045 g,reduced from 4500 to 3000 so it can be used within the 7-day shelf life; covers less than the full requirement; reorder again sooner
+ING17,Croissant Dough,SUP05,Hometown Bakery Supply,2026-11-23,2026-11-26,240.0,each,24.0,10.0,0.55,132.0,effective usable 5 each <= reorder point 126 each,
+ING18,Bagels,SUP05,Hometown Bakery Supply,2026-11-23,2026-11-24,72.0,each,12.0,6.0,0.45,32.4,effective usable 0 each <= reorder point 44 each,reduced from 132 to 72 so it can be used within the 5-day shelf life; covers less than the full requirement; reorder again sooner

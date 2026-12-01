@@ -1,0 +1,12 @@
+{
+  "target": {
+    "assigned_database": true,
+    "tls": true,
+    "server_version": "8.4.11"
+  },
+  "tables_before": [],
+  "table_count_before": 0,
+  "unrelated_tables": [],
+  "project_tables_already_present": [],
+  "name_collisions_with_different_schema": []
+}

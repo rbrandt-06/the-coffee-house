@@ -1,0 +1,64 @@
+{
+  "run_id": "2026-12-01_085538_new_sales_02",
+  "batch": "new_sales_02.csv",
+  "time": "2026-12-01T10:09:17",
+  "dry_run": true,
+  "gates": [
+    {
+      "gate": "G1 reviewed (PASS), approved and promoted",
+      "ok": true,
+      "detail": "status PROMOTED; history STARTED > STAGED > REVIEW_PASSED > APPROVED > PROMOTED; reviewer report present"
+    },
+    {
+      "gate": "G2 local live state is this run",
+      "ok": true,
+      "detail": "ledger ends with new_sales_02.csv; latest batch new_sales_02.csv; figures = reviewed figures: True; fingerprint vs promotion: not recorded (run promoted before this step existed); post-promotion checks re-run: PASS"
+    },
+    {
+      "gate": "G3 explicit publish approval",
+      "ok": true,
+      "detail": "not needed for --dry-run (nothing is written)"
+    }
+  ],
+  "target": {
+    "label": "assigned cloud MySQL database (connection details not shown)",
+    "assigned_database": true,
+    "tls": true,
+    "server_version": "8.4.11"
+  },
+  "guard": {
+    "verdict": "identical",
+    "local_ledger": [
+      "new_sales_01.csv",
+      "new_sales_02.csv"
+    ],
+    "cloud_ledger": [
+      "new_sales_01.csv",
+      "new_sales_02.csv"
+    ],
+    "cloud_as_of": "2026-11-30",
+    "local_as_of": "2026-11-30"
+  },
+  "backup": {
+    "file": "work/cloud/backups/2026-12-01_100917_2026-12-01_085538_new_sales_02_cloud_before.db",
+    "rows": 22616,
+    "matches_cloud": true,
+    "table_sha256": {
+      "approved_batches": "62c150dae7cf09b71465b304b38392439545e24940ddf4469c9b230350f9d73a",
+      "ingredients": "a977a21766b2809bb11e31dca9a0cfcc4952d445486cf21ed17c7d0065a0d8a5",
+      "menu_items": "2130bfaa0395366acbf3022eb5709ad4018d0354c6ad39d3a2afe359d6d2122a",
+      "pipeline_status": "96c171c83e888d3eba3217614906ec92162d50477bc9e2c129d104fff4678de3",
+      "suppliers": "e0f2df7a582eadde2178765546272611d37d0239a04bd45243c59628e2c62422",
+      "forecast_daily": "e4cad26c7683f2d629378b629eebcb44c15695b5ce03329bb6f728d5408b9f3c",
+      "ingredient_status": "213178f088d551a09d6dd9c48470759a8b327bf94b435d9c7c95ca129e18a49d",
+      "inventory_batches": "daa767c5ebdc637d42947c92272eff55c1df2d3c804b89f9a98a633575edaf77",
+      "order_recommendations": "98662116b09d026cdff51170bd886d3fa7a0ed87180e6d165a3fc191dbd25ca7",
+      "recipes": "d46b70a5ff23c76e374a4d4ac01ff9528931ecd454ec30c7f876451d503f5580",
+      "sales": "97c32d2c05bd648bb01290d9b326fa147657ea900fefe4600545d6a0cddd75ec",
+      "stockouts": "9884f14a5eb559c2f8748d45aa546697f665a4c98e2aefb6de5545af2e84721f",
+      "supplier_ingredients": "7a8a7cf6e326f5938d996050f3720ab9e41c1744d6dff50f2b6eb9bf95a7d801",
+      "expiring_inventory": "18740eb3d420f0ca1ba6b34d8c9eec8c97218e2981ed2f22fd4266dadc12c35d"
+    }
+  },
+  "outcome": "NOTHING TO PUBLISH: the cloud already holds exactly this run's state"
+}

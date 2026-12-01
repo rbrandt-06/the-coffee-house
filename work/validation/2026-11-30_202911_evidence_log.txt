@@ -1,0 +1,205 @@
+﻿Evidence log - cleaning and validation stage
+Started: 2026-11-30T20:29:11
+Python: Python 3.12.10
+
+==================== 0. Raw data hashes BEFORE (SHA-256)
+E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855  data\raw\.gitkeep
+CC5AA95C8D529A1FA2830CA8695D67F273B267D73BBB886F220579ABB14BAA33  data\raw\broken_sales.csv
+5A94C0AD5973DA4B3995AC324973876F242978BD1B47FA57348BE513007DDFC5  data\raw\ingredients.csv
+150F41DA5251EABB89CC0FA0228C5612AB973F4DB2488152B4E8C7D0D3858FF8  data\raw\inventory.csv
+6C3F9E10AC65CD7F60F5244E23270324C0402B5913E01A9B8C91D1DC0323EA71  data\raw\menu_items.csv
+95CC1617703140950B5707A413D40B4624744AC95F11C70F449A393FB3AF65F5  data\raw\new_sales_01.csv
+B83AD7F71D92EB2E97EF4120F0BA4D7B2D06BA2115805FB128934F8A33736382  data\raw\new_sales_02.csv
+814EE6B385B130E4AE54780BC0B10D0F324B39BC903FDBACA05F4B81F22047D3  data\raw\recipes.csv
+7C3E4C7A546C447721E49DCDD8D5FD88B1FDDC3EA91C3209EB454930BD9D9DB2  data\raw\sales_history.csv
+A4E852391F5D96A2C31B36E96FF97F828250E9B036208B96DF39BA47A6A29367  data\raw\suppliers.csv
+
+==================== 1. Validate all raw files (broken_sales.csv expected to FAIL)
+> .\.venv\Scripts\python.exe checks\run_checks.py
+file                 role          rows  status  errors  warnings
+ingredients.csv      reference       20  PASS         0         0
+menu_items.csv       reference       15  PASS         0         0
+recipes.csv          reference       37  PASS         0         0
+suppliers.csv        reference       20  PASS         0         0
+inventory.csv        reference       26  PASS         0         0
+sales_history.csv    history      19166  PASS         0         0
+new_sales_01.csv     new_sales     1489  PASS         0         0
+new_sales_02.csv     new_sales     1518  PASS         0         0
+broken_sales.csv     test_batch      33  FAIL        14         0
+
+--- broken_sales.csv: FAIL
+  ERROR   NEGATIVE_QUANTITY      line 5 [TXN-20261130-0024]: quantity is negative (-2); it must be greater than zero
+  ERROR   MISSING_VALUE          line 7 [TXN-20261130-0023]: required value 'sale_date' is blank
+  ERROR   MISSING_VALUE          line 9 [TXN-20261130-0022]: required value 'quantity' is blank
+  ERROR   MISSING_VALUE          line 10: required value 'transaction_id' is blank
+  ERROR   MISSING_VALUE          line 15 [TXN-20261130-0021]: required value 'menu_item_id' is blank
+  ERROR   INVALID_MENU_ID        line 16 [TXN-20261130-0028]: menu_item_id 'MOCHA' does not exist in menu_items.csv
+  ERROR   INVALID_MENU_ID        line 17 [TXN-20261130-0026]: menu_item_id 'M99' does not exist in menu_items.csv
+  ERROR   DUPLICATE_ROW          line 24 [TXN-20261130-0011]: exact duplicate of line 13; keeping both would count quantity 1 twice
+  ERROR   EMBEDDED_INSTRUCTION   line 27 [TXN-20261130-0007]: 'notes' contains text that reads like an instruction to a system or AI. It was treated as untrusted data and NOT acted on. The file is blocked until a person reviews it.
+  ERROR   DUPLICATE_ROW          line 28 [TXN-20261130-0005]: exact duplicate of line 4; keeping both would count quantity 1 twice
+  ERROR   NEGATIVE_QUANTITY      line 29 [TXN-20261130-0025]: quantity is negative (-1); it must be greater than zero
+  ERROR   CONFLICTING_ID         line 30 [TXN-20261130-0003]: transaction_id is also used on line 19 with different values (menu_item_id 'M04' vs 'M07'; quantity '2' vs '1'); it is impossible to tell which sale is correct
+  ERROR   INVALID_MENU_ID        line 32 [TXN-20261130-0027]: menu_item_id 'M00' does not exist in menu_items.csv
+  ERROR   DUPLICATE_ROW          line 33 [TXN-20261130-0002]: exact duplicate of line 11; keeping both would count quantity 1 twice
+
+report: work\validation\2026-11-30_202914_validation.md
+        work\validation\2026-11-30_202914_validation.json
+
+OVERALL: FAIL (broken_sales.csv)
+[exit code 1]
+
+==================== 2. Unit + mutation + cleaning tests (sandbox copies only)
+> .\.venv\Scripts\python.exe -m unittest checks.test_validation -v
+test_batches_approved_in_order (checks.test_validation.CleaningTests.test_batches_approved_in_order) ... ok
+test_broken_batch_cannot_change_approved_data (checks.test_validation.CleaningTests.test_broken_batch_cannot_change_approved_data) ... ok
+test_duplicate_of_approved_batch_rejected (checks.test_validation.CleaningTests.test_duplicate_of_approved_batch_rejected) ... ok
+test_out_of_order_batch_rejected (checks.test_validation.CleaningTests.test_out_of_order_batch_rejected) ... ok
+test_reference_and_history_cleaned_with_snapshot_rule (checks.test_validation.CleaningTests.test_reference_and_history_cleaned_with_snapshot_rule) ... ok
+test_tampered_raw_blocks_cleaning_and_writes_nothing (checks.test_validation.CleaningTests.test_tampered_raw_blocks_cleaning_and_writes_nothing) ... ok
+test_duplicates_and_conflicts_across_files (checks.test_validation.MutationTests.test_duplicates_and_conflicts_across_files) ... ok
+test_embedded_instruction_in_reference_data (checks.test_validation.MutationTests.test_embedded_instruction_in_reference_data) ... ok
+test_expired_lot_is_a_warning_not_an_error (checks.test_validation.MutationTests.test_expired_lot_is_a_warning_not_an_error) ... ok
+test_history_sale_on_or_after_snapshot_is_rejected (checks.test_validation.MutationTests.test_history_sale_on_or_after_snapshot_is_rejected) ... ok
+test_instruction_patterns_catch_common_injections (checks.test_validation.MutationTests.test_instruction_patterns_catch_common_injections) ... ok
+test_invalid_calendar_date_and_bad_expiration (checks.test_validation.MutationTests.test_invalid_calendar_date_and_bad_expiration) ... ok
+test_invalid_ingredient_id_in_recipe_supplier_and_inventory (checks.test_validation.MutationTests.test_invalid_ingredient_id_in_recipe_supplier_and_inventory) ... ok
+test_invalid_quantities (checks.test_validation.MutationTests.test_invalid_quantities) ... ok
+test_missing_raw_file_detected (checks.test_validation.MutationTests.test_missing_raw_file_detected) ... ok
+test_new_sale_before_snapshot_is_rejected (checks.test_validation.MutationTests.test_new_sale_before_snapshot_is_rejected) ... ok
+test_ordinary_notes_are_not_flagged (checks.test_validation.MutationTests.test_ordinary_notes_are_not_flagged) ... ok
+test_relationships_missing_recipe_and_supplier (checks.test_validation.MutationTests.test_relationships_missing_recipe_and_supplier) ... ok
+test_schema_change_detected (checks.test_validation.MutationTests.test_schema_change_detected) ... ok
+test_snapshot_date_mismatch (checks.test_validation.MutationTests.test_snapshot_date_mismatch) ... ok
+test_tampered_raw_file_detected_by_hash (checks.test_validation.MutationTests.test_tampered_raw_file_detected_by_hash) ... ok
+test_transaction_id_date_mismatch (checks.test_validation.MutationTests.test_transaction_id_date_mismatch) ... ok
+test_unit_mismatch_between_files (checks.test_validation.MutationTests.test_unit_mismatch_between_files) ... ok
+test_unknown_unit (checks.test_validation.MutationTests.test_unknown_unit) ... ok
+test_all_valid_files_pass_with_no_errors (checks.test_validation.RealDataTests.test_all_valid_files_pass_with_no_errors) ... ok
+test_broken_file_fails_with_every_planted_problem (checks.test_validation.RealDataTests.test_broken_file_fails_with_every_planted_problem) ... ok
+test_raw_files_match_recorded_hashes (checks.test_validation.RealDataTests.test_raw_files_match_recorded_hashes) ... ok
+test_snapshot_rule_holds_in_real_data (checks.test_validation.RealDataTests.test_snapshot_rule_holds_in_real_data) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 29.370s
+
+OK
+[exit code 0]
+
+==================== 3. Clean reference data + sales history
+> .\.venv\Scripts\python.exe scripts\clean_data.py
+CLEANED -> data/cleaned/
+  ingredients.csv      reference  rows in     20  rows out     20
+  menu_items.csv       reference  rows in     15  rows out     15
+  recipes.csv          reference  rows in     37  rows out     37
+  suppliers.csv        reference  rows in     20  rows out     20
+  inventory.csv        reference  rows in     26  rows out     26
+  sales_history.csv    history    rows in  19166  rows out  19166
+[exit code 0]
+
+==================== data/cleaned fingerprint after step 3
+E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855  data\cleaned\.gitkeep
+9A87E886D29E6145B99980962F32037F96BCE25C910497401486B05D88055893  data\cleaned\cleaning_manifest.json
+5A94C0AD5973DA4B3995AC324973876F242978BD1B47FA57348BE513007DDFC5  data\cleaned\ingredients.csv
+150F41DA5251EABB89CC0FA0228C5612AB973F4DB2488152B4E8C7D0D3858FF8  data\cleaned\inventory.csv
+6C3F9E10AC65CD7F60F5244E23270324C0402B5913E01A9B8C91D1DC0323EA71  data\cleaned\menu_items.csv
+814EE6B385B130E4AE54780BC0B10D0F324B39BC903FDBACA05F4B81F22047D3  data\cleaned\recipes.csv
+F9CE4BFC1386D35EDB4FFB7034D89F533ADED78E6C61AEDADF402E5B38251888  data\cleaned\sales_history.csv
+A4E852391F5D96A2C31B36E96FF97F828250E9B036208B96DF39BA47A6A29367  data\cleaned\suppliers.csv
+
+==================== 4. Dry-run new_sales_01 (expected WOULD_APPROVE, nothing written)
+> .\.venv\Scripts\python.exe scripts\clean_data.py --batch new_sales_01.csv --dry-run
+{'status': 'WOULD_APPROVE', 'batch': 'new_sales_01.csv', 'rows': 1489, 'first_date': '2026-11-16', 'last_date': '2026-11-22'}
+[exit code 0]
+
+==================== 5. Dry-run new_sales_02 (expected REJECTED by sequence rule: run 1 must be approved first)
+> .\.venv\Scripts\python.exe scripts\clean_data.py --batch new_sales_02.csv --dry-run
+file                 role          rows  status  errors  warnings
+new_sales_02.csv     new_sales     1518  FAIL         1         0
+
+--- new_sales_02.csv: FAIL
+  ERROR   BATCH_SEQUENCE         file: batch starts on 2026-11-23 but the next unapproved day is 2026-11-16; sales from 2026-11-16 to 2026-11-22 have not been approved yet, so inventory would skip those days
+
+REJECTED: new_sales_02.csv (1 errors). Nothing written to data/cleaned/.
+report: work\validation\2026-11-30_202954_rejected_new_sales_02.md
+[exit code 1]
+
+==================== 6. Attempt to approve broken_sales.csv (expected REJECTED, nothing written)
+> .\.venv\Scripts\python.exe scripts\clean_data.py --batch broken_sales.csv
+file                 role          rows  status  errors  warnings
+broken_sales.csv     test_batch      33  FAIL        15         0
+
+--- broken_sales.csv: FAIL
+  ERROR   BATCH_SEQUENCE         file: batch starts on 2026-11-30 but the next unapproved day is 2026-11-16; sales from 2026-11-16 to 2026-11-29 have not been approved yet, so inventory would skip those days
+  ERROR   NEGATIVE_QUANTITY      line 5 [TXN-20261130-0024]: quantity is negative (-2); it must be greater than zero
+  ERROR   MISSING_VALUE          line 7 [TXN-20261130-0023]: required value 'sale_date' is blank
+  ERROR   MISSING_VALUE          line 9 [TXN-20261130-0022]: required value 'quantity' is blank
+  ERROR   MISSING_VALUE          line 10: required value 'transaction_id' is blank
+  ERROR   MISSING_VALUE          line 15 [TXN-20261130-0021]: required value 'menu_item_id' is blank
+  ERROR   INVALID_MENU_ID        line 16 [TXN-20261130-0028]: menu_item_id 'MOCHA' does not exist in menu_items.csv
+  ERROR   INVALID_MENU_ID        line 17 [TXN-20261130-0026]: menu_item_id 'M99' does not exist in menu_items.csv
+  ERROR   DUPLICATE_ROW          line 24 [TXN-20261130-0011]: exact duplicate of line 13; keeping both would count quantity 1 twice
+  ERROR   EMBEDDED_INSTRUCTION   line 27 [TXN-20261130-0007]: 'notes' contains text that reads like an instruction to a system or AI. It was treated as untrusted data and NOT acted on. The file is blocked until a person reviews it.
+  ERROR   DUPLICATE_ROW          line 28 [TXN-20261130-0005]: exact duplicate of line 4; keeping both would count quantity 1 twice
+  ERROR   NEGATIVE_QUANTITY      line 29 [TXN-20261130-0025]: quantity is negative (-1); it must be greater than zero
+  ERROR   CONFLICTING_ID         line 30 [TXN-20261130-0003]: transaction_id is also used on line 19 with different values (menu_item_id 'M04' vs 'M07'; quantity '2' vs '1'); it is impossible to tell which sale is correct
+  ERROR   INVALID_MENU_ID        line 32 [TXN-20261130-0027]: menu_item_id 'M00' does not exist in menu_items.csv
+  ERROR   DUPLICATE_ROW          line 33 [TXN-20261130-0002]: exact duplicate of line 11; keeping both would count quantity 1 twice
+
+REJECTED: broken_sales.csv (15 errors). Nothing written to data/cleaned/.
+report: work\validation\2026-11-30_202957_rejected_broken_sales.md
+[exit code 1]
+
+==================== data/cleaned unchanged by steps 4-6: True
+
+==================== 7. Raw data hashes AFTER (must equal BEFORE)
+E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855  data\raw\.gitkeep
+CC5AA95C8D529A1FA2830CA8695D67F273B267D73BBB886F220579ABB14BAA33  data\raw\broken_sales.csv
+5A94C0AD5973DA4B3995AC324973876F242978BD1B47FA57348BE513007DDFC5  data\raw\ingredients.csv
+150F41DA5251EABB89CC0FA0228C5612AB973F4DB2488152B4E8C7D0D3858FF8  data\raw\inventory.csv
+6C3F9E10AC65CD7F60F5244E23270324C0402B5913E01A9B8C91D1DC0323EA71  data\raw\menu_items.csv
+95CC1617703140950B5707A413D40B4624744AC95F11C70F449A393FB3AF65F5  data\raw\new_sales_01.csv
+B83AD7F71D92EB2E97EF4120F0BA4D7B2D06BA2115805FB128934F8A33736382  data\raw\new_sales_02.csv
+814EE6B385B130E4AE54780BC0B10D0F324B39BC903FDBACA05F4B81F22047D3  data\raw\recipes.csv
+7C3E4C7A546C447721E49DCDD8D5FD88B1FDDC3EA91C3209EB454930BD9D9DB2  data\raw\sales_history.csv
+A4E852391F5D96A2C31B36E96FF97F828250E9B036208B96DF39BA47A6A29367  data\raw\suppliers.csv
+
+==================== 8. Re-run tests after adding DatasetProfileTests (checks moved from the temporary verification script)
+> .\.venv\Scripts\python.exe -m unittest checks.test_validation -v
+test_batches_approved_in_order (checks.test_validation.CleaningTests.test_batches_approved_in_order) ... ok
+test_broken_batch_cannot_change_approved_data (checks.test_validation.CleaningTests.test_broken_batch_cannot_change_approved_data) ... ok
+test_duplicate_of_approved_batch_rejected (checks.test_validation.CleaningTests.test_duplicate_of_approved_batch_rejected) ... ok
+test_out_of_order_batch_rejected (checks.test_validation.CleaningTests.test_out_of_order_batch_rejected) ... ok
+test_reference_and_history_cleaned_with_snapshot_rule (checks.test_validation.CleaningTests.test_reference_and_history_cleaned_with_snapshot_rule) ... ok
+test_tampered_raw_blocks_cleaning_and_writes_nothing (checks.test_validation.CleaningTests.test_tampered_raw_blocks_cleaning_and_writes_nothing) ... ok
+test_dataset_size_matches_proposal (checks.test_validation.DatasetProfileTests.test_dataset_size_matches_proposal) ... ok
+test_generator_reproduces_raw_files_exactly (checks.test_validation.DatasetProfileTests.test_generator_reproduces_raw_files_exactly) ... ok
+test_weekend_demand_is_higher (checks.test_validation.DatasetProfileTests.test_weekend_demand_is_higher) ... ok
+test_duplicates_and_conflicts_across_files (checks.test_validation.MutationTests.test_duplicates_and_conflicts_across_files) ... ok
+test_embedded_instruction_in_reference_data (checks.test_validation.MutationTests.test_embedded_instruction_in_reference_data) ... ok
+test_expired_lot_is_a_warning_not_an_error (checks.test_validation.MutationTests.test_expired_lot_is_a_warning_not_an_error) ... ok
+test_history_sale_on_or_after_snapshot_is_rejected (checks.test_validation.MutationTests.test_history_sale_on_or_after_snapshot_is_rejected) ... ok
+test_instruction_patterns_catch_common_injections (checks.test_validation.MutationTests.test_instruction_patterns_catch_common_injections) ... ok
+test_invalid_calendar_date_and_bad_expiration (checks.test_validation.MutationTests.test_invalid_calendar_date_and_bad_expiration) ... ok
+test_invalid_ingredient_id_in_recipe_supplier_and_inventory (checks.test_validation.MutationTests.test_invalid_ingredient_id_in_recipe_supplier_and_inventory) ... ok
+test_invalid_quantities (checks.test_validation.MutationTests.test_invalid_quantities) ... ok
+test_missing_raw_file_detected (checks.test_validation.MutationTests.test_missing_raw_file_detected) ... ok
+test_new_sale_before_snapshot_is_rejected (checks.test_validation.MutationTests.test_new_sale_before_snapshot_is_rejected) ... ok
+test_ordinary_notes_are_not_flagged (checks.test_validation.MutationTests.test_ordinary_notes_are_not_flagged) ... ok
+test_relationships_missing_recipe_and_supplier (checks.test_validation.MutationTests.test_relationships_missing_recipe_and_supplier) ... ok
+test_schema_change_detected (checks.test_validation.MutationTests.test_schema_change_detected) ... ok
+test_snapshot_date_mismatch (checks.test_validation.MutationTests.test_snapshot_date_mismatch) ... ok
+test_tampered_raw_file_detected_by_hash (checks.test_validation.MutationTests.test_tampered_raw_file_detected_by_hash) ... ok
+test_transaction_id_date_mismatch (checks.test_validation.MutationTests.test_transaction_id_date_mismatch) ... ok
+test_unit_mismatch_between_files (checks.test_validation.MutationTests.test_unit_mismatch_between_files) ... ok
+test_unknown_unit (checks.test_validation.MutationTests.test_unknown_unit) ... ok
+test_all_valid_files_pass_with_no_errors (checks.test_validation.RealDataTests.test_all_valid_files_pass_with_no_errors) ... ok
+test_broken_file_fails_with_every_planted_problem (checks.test_validation.RealDataTests.test_broken_file_fails_with_every_planted_problem) ... ok
+test_raw_files_match_recorded_hashes (checks.test_validation.RealDataTests.test_raw_files_match_recorded_hashes) ... ok
+test_snapshot_rule_holds_in_real_data (checks.test_validation.RealDataTests.test_snapshot_rule_holds_in_real_data) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 31.079s
+
+OK
+[exit code 0]

@@ -1,0 +1,10 @@
+basis,ingredient_id,ingredient_name,batch_id,unit,expiration_date,days_until_expiry,quantity_at_as_of,used_before_expiry,waste_qty,waste_cost
+projected (next 7 days),ING02,Whole Milk,B-ING02-20261115,ml,2026-11-25,2,98790.0,71625.4747,27164.5253,29.881
+actual (approved sales replay),ING02,Whole Milk,B-ING02-20261108,ml,2026-11-18,-5,0.0,67630.0,56070.0,61.677
+projected (next 7 days),ING04,Heavy Cream,B-ING04-20261114,ml,2026-11-28,5,3700.0,1754.7718,1945.2282,9.7261
+actual (approved sales replay),ING04,Heavy Cream,B-ING04-20261105,ml,2026-11-19,-4,0.0,1180.0,3560.0,17.8
+actual (approved sales replay),ING12,Chai Concentrate,B-ING12-20261021,ml,2026-11-20,-3,0.0,5040.0,6650.0,53.2
+actual (approved sales replay),ING16,Blueberries,B-ING16-20261110,g,2026-11-17,-6,0.0,1020.0,420.0,8.4
+actual (approved sales replay),ING16,Blueberries,B-ING16-20261115,g,2026-11-22,-1,0.0,2490.0,880.0,17.6
+actual (approved sales replay),ING18,Bagels,B-ING18-20261112,each,2026-11-17,-6,0.0,26.0,9.0,4.05
+actual (approved sales replay),ING18,Bagels,B-ING18-20261115,each,2026-11-20,-3,0.0,35.0,45.0,20.25

@@ -1,0 +1,16 @@
+menu_item_id,item_name,category,price
+M01,Espresso,Coffee,3.0
+M02,Americano,Coffee,3.5
+M03,Cappuccino,Coffee,4.25
+M04,Latte,Coffee,4.5
+M05,Oat Milk Latte,Coffee,5.0
+M06,Mocha,Coffee,5.0
+M07,Vanilla Latte,Coffee,5.0
+M08,Caramel Macchiato,Coffee,5.25
+M09,Chai Latte,Tea,4.75
+M10,Matcha Latte,Tea,5.25
+M11,Black Tea,Tea,2.75
+M12,Green Tea with Honey,Tea,3.0
+M13,Butter Croissant,Pastry,3.75
+M14,Blueberry Muffin,Pastry,3.5
+M15,Bagel with Cream Cheese,Food,4.0

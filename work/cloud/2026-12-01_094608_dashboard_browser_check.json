@@ -1,0 +1,39 @@
+﻿{
+    "ok":  true,
+    "method":  "Chrome DevTools MCP against http://localhost:8501 (secrets from .streamlit/secrets.toml, not read by the agent); figures compared with direct MySQL queries",
+    "checks":  {
+                   "footer: Data source: Cloud MySQL (encrypted connection)":  true,
+                   "header says read-only view of the cloud database":  true,
+                   "MySQL session encrypted (TLS cipher present)":  true,
+                   "Run 2 latest batch new_sales_02.csv (page and MySQL)":  true,
+                   "inventory as of 2026-11-30 (page and MySQL)":  true,
+                   "Ingredients to order now = MySQL (12)":  true,
+                   "Estimated ordering cost = MySQL ($1,677.60)":  true,
+                   "order total caption = MySQL (12 orders)":  true,
+                   "projected stockouts = MySQL (12)":  true,
+                   "actual stockouts = MySQL (10)":  true,
+                   "projected waste = MySQL ($0.00)":  true,
+                   "inventory table shows all ingredients (20 of 20)":  true,
+                   "no credential, host, user or database name on the page":  true,
+                   "no error banner on the page":  true
+               },
+    "mysql":  {
+                  "latest_approved_batch":  "new_sales_02.csv",
+                  "analysis_as_of_date":  "2026-11-30",
+                  "order_now":  12,
+                  "orders":  12,
+                  "total_order_cost":  1677.6,
+                  "projected_stockouts":  12,
+                  "actual_stockouts":  10,
+                  "projected_waste_cost_7d":  0.0
+              },
+    "console":  {
+                    "issues":  [
+                                   "No label associated with a form field (count: 5): Streamlit data-grid internals, seen in earlier local testing"
+                               ],
+                    "errors":  0,
+                    "warnings":  0
+                },
+    "screenshot":  "2026-12-01_094608_dashboard_cloud_mysql.png",
+    "timestamp":  "2026-12-01 09:46"
+}

@@ -1,0 +1,154 @@
+{
+  "generated_at": "2026-12-01T09:05:22",
+  "goal1": {
+    "events_detected": 11,
+    "events_total": 11,
+    "detection_rate": 1.0,
+    "missed": [],
+    "false_alarms": 0,
+    "precision": 1.0,
+    "day_detected": 43,
+    "day_total": 44,
+    "day_rate": 0.9772727272727273,
+    "day_false_alarms": 0,
+    "mean_abs_first_date_error_days": 0.09090909090909091,
+    "not_yet_verifiable": {
+      "window": "30 Nov - 6 Dec (Run 2 predictions)",
+      "ingredients": [
+        "Bagels",
+        "Blueberries",
+        "Butter",
+        "Chai Concentrate",
+        "Cream Cheese",
+        "Croissant Dough",
+        "Eggs",
+        "Espresso Beans",
+        "Heavy Cream",
+        "Matcha Powder",
+        "Oat Milk",
+        "Whole Milk"
+      ]
+    }
+  },
+  "goal2": {
+    "table": [
+      {
+        "policy": "recommended",
+        "orders_cost": 1350.9,
+        "waste_cost_16_29_nov": 215.71,
+        "projected_waste_next_7d_from_end_stock": 0.0,
+        "waste_total_incl_projected": 215.71,
+        "unmet_demand_value": 270.64,
+        "ingredients_with_unmet_demand": 9,
+        "end_stock_value": 1826.92
+      },
+      {
+        "policy": "baseline (par x1.0)",
+        "orders_cost": 1490.2,
+        "waste_cost_16_29_nov": 230.11,
+        "projected_waste_next_7d_from_end_stock": 9.82,
+        "waste_total_incl_projected": 239.93,
+        "unmet_demand_value": 46.75,
+        "ingredients_with_unmet_demand": 4,
+        "end_stock_value": 1727.93
+      },
+      {
+        "policy": "baseline (par x1.25)",
+        "orders_cost": 1967.6,
+        "waste_cost_16_29_nov": 246.31,
+        "projected_waste_next_7d_from_end_stock": 10.62,
+        "waste_total_incl_projected": 256.93,
+        "unmet_demand_value": 9.7,
+        "ingredients_with_unmet_demand": 2,
+        "end_stock_value": 2152.08
+      },
+      {
+        "policy": "baseline (par x1.5)",
+        "orders_cost": 2581.3,
+        "waste_cost_16_29_nov": 287.01,
+        "projected_waste_next_7d_from_end_stock": 17.02,
+        "waste_total_incl_projected": 304.03,
+        "unmet_demand_value": 3.6,
+        "ingredients_with_unmet_demand": 1,
+        "end_stock_value": 2649.98
+      }
+    ],
+    "recommended_waste_by_ingredient": {
+      "Whole Milk": 85.01,
+      "Heavy Cream": 27.2,
+      "Chai Concentrate": 53.2,
+      "Blueberries": 26.0,
+      "Bagels": 24.3
+    },
+    "baseline_waste_by_ingredient": {
+      "Whole Milk": 85.01,
+      "Heavy Cream": 27.2,
+      "Chai Concentrate": 53.2,
+      "Blueberries": 26.0,
+      "Bagels": 54.9
+    },
+    "reduction_observed_primary": 0.12423469802036471,
+    "reduction_incl_projected_primary": 0.16042706995238806,
+    "reductions_by_buffer": {
+      "1.0": {
+        "observed": 0.06257931058459495,
+        "incl_projected": 0.10093894472786742
+      },
+      "1.25": {
+        "observed": 0.12423469802036471,
+        "incl_projected": 0.16042706995238806
+      },
+      "1.5": {
+        "observed": 0.24842513100680122,
+        "incl_projected": 0.2904945732683202
+      }
+    },
+    "unmet": {
+      "recommended": [
+        "Bagels",
+        "Blueberries",
+        "Butter",
+        "Cream Cheese",
+        "Croissant Dough",
+        "Espresso Beans",
+        "Heavy Cream",
+        "Matcha Powder",
+        "Oat Milk"
+      ],
+      "baseline_1.25": [
+        "Bagels",
+        "Heavy Cream"
+      ]
+    }
+  },
+  "goal3": {
+    "runs": [
+      {
+        "run": "2026-12-01_084306_new_sales_01",
+        "stage_seconds": 2.0,
+        "reviewer_seconds_measured": 49.7,
+        "prep_to_recommendation_seconds": 85.0,
+        "human_review_and_approval_seconds_upper_bound": 132.0,
+        "promotion_seconds": 3.0,
+        "end_to_end_seconds": 220.0
+      },
+      {
+        "run": "2026-12-01_085538_new_sales_02",
+        "stage_seconds": 3.0,
+        "reviewer_seconds_measured": 48.4,
+        "prep_to_recommendation_seconds": 88.0,
+        "human_review_and_approval_seconds_upper_bound": 65.0,
+        "promotion_seconds": 4.0,
+        "end_to_end_seconds": 157.0
+      }
+    ],
+    "run3_rejection_seconds": 0.0,
+    "manual_baseline_minutes": 30,
+    "manual_baseline_status": "ASSUMPTION from the project proposal; not measured",
+    "fresh_sandbox_timing_seconds": {
+      "stage": 2.32,
+      "summary": 0.03,
+      "promote_incl_checks_and_dashboard_render": 2.46
+    }
+  }
+}
